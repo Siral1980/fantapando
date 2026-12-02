@@ -415,11 +415,17 @@ def render_player_profile_content(player_name_or_row, df_master, calendar=None, 
                 fm_u3 = float(p_row.get('FM_Ultime3', 0.0) or 0.0)
                 mv_3y = float(p_row.get('MV_Triennio', 0.0) or 0.0)
                 fm_3y = float(p_row.get('FM_Triennio', 0.0) or 0.0)
+                forma_b = str(p_row.get('Forma_Badge', '') or '')
+                voti_u5 = str(p_row.get('Ultime5_Voti_Str', '') or '')
+                fv_u5 = str(p_row.get('Ultime5_FV_Str', '') or '')
+                striscia_html = f"<div><b>Striscia Ultime 5:</b> <span style='color:#cbd5e1;'>Voti</span> <b style='color:#ffffff;'>{voti_u5}</b> &nbsp;|&nbsp; <span style='color:#cbd5e1;'>FV</span> <b style='color:#00f0ff;'>{fv_u5}</b></div>" if voti_u5 else ""
+                badge_html = f" &nbsp;<span style='font-size:0.88rem; color:#e2e8f0;'>({forma_b})</span>" if forma_b and forma_b != '⚪ N/D' else ""
                 st.markdown(clean_html(f"""
                 <div class="profile-card-subtab">
                     <div>🟡 <b>Cartellini:</b> <span style="color: #fde047; font-weight:800; font-size: 1.15rem;">{p_row.get('AMM', 0)} Amm.</span> / <span style="color: #f87171; font-weight:800; font-size: 1.15rem;">{p_row.get('ESP', 0)} Esp.</span></div>
-                    <div> <b>Forma Ultime 3 (U3):</b> MV <b style="color:#ffffff; font-size: 1.15rem;">{mv_u3:.2f}</b> | FM <b style="color:#00f0ff; font-size: 1.15rem;">{fm_u3:.2f}</b></div>
-                    <div> <b>Storico Triennio:</b> MV <b style="color:#ffffff; font-size: 1.15rem;">{mv_3y:.2f}</b> | FM <b style="color:#00f0ff; font-size: 1.15rem;">{fm_3y:.2f}</b></div>
+                    <div><b>Forma Ultime 3 (U3):</b> MV <b style="color:#ffffff; font-size: 1.15rem;">{mv_u3:.2f}</b> | FM <b style="color:#00f0ff; font-size: 1.15rem;">{fm_u3:.2f}</b>{badge_html}</div>
+                    {striscia_html}
+                    <div><b>Storico Triennio:</b> MV <b style="color:#ffffff; font-size: 1.15rem;">{mv_3y:.2f}</b> | FM <b style="color:#00f0ff; font-size: 1.15rem;">{fm_3y:.2f}</b></div>
                 </div>
                 """), unsafe_allow_html=True)
 

@@ -1,2975 +1,3680 @@
 Giornata,Squadra,Giocatore,Ruolo,Voto,FantaVoto,GolSubiti
-1,Atalanta,Carnesecchi,P,6.5,6.5,1
-1,Atalanta,Zappacosta,D,6.5,6.5,0
-1,Atalanta,Kolasinac,D,6.0,6.0,0
-1,Atalanta,Scalvini,D,6.0,6.0,0
-1,Atalanta,Kossounou,D,5.5,5.5,0
 1,Atalanta,Bernasconi,D,5.5,5.5,0
-1,Atalanta,Pasalic,C,5.5,5.5,0
-1,Atalanta,Gaetano,C,6.5,7.5,0
-1,Atalanta,Samardzic,C,6.0,6.0,0
-1,Atalanta,Zalewski,C,6.0,6.0,0
-1,Atalanta,Ederson D.S.,C,6.0,6.0,0
-1,Atalanta,Scamacca,A,6.0,6.0,0
-1,Atalanta,Raspadori,A,7.0,10.0,0
+1,Atalanta,Carnesecchi,P,6.5,6.5,1
 1,Atalanta,De Ketelaere,A,6.0,6.0,0
+1,Atalanta,Ederson D.S.,C,6.0,6.0,0
+1,Atalanta,Gaetano,C,6.5,7.5,0
+1,Atalanta,Kolasinac,D,6.0,6.0,0
+1,Atalanta,Kossounou,D,5.5,5.5,0
 1,Atalanta,Krstovic,A,7.0,10.0,0
-1,Bologna,Skorupski,P,6.0,5.0,1
-1,Bologna,Zortea,D,6.0,6.0,0
-1,Bologna,Miranda J.,D,6.0,6.0,0
-1,Bologna,Holm,D,6.0,6.0,0
+1,Atalanta,Pasalic,C,5.5,5.5,0
+1,Atalanta,Raspadori,A,7.0,10.0,0
+1,Atalanta,Samardzic,C,6.0,6.0,0
+1,Atalanta,Scalvini,D,6.0,6.0,0
+1,Atalanta,Scamacca,A,6.0,6.0,0
+1,Atalanta,Zalewski,C,6.0,6.0,0
+1,Atalanta,Zappacosta,D,6.5,6.5,0
+1,Bologna,Bernardeschi,C,6.5,6.5,0
+1,Bologna,Cambiaghi,C,5.5,5.0,0
+1,Bologna,Dovbyk,A,5.0,5.0,0
+1,Bologna,El Azzouzi O.,C,5.0,4.5,0
+1,Bologna,Ferguson,C,6.0,6.0,0
 1,Bologna,Heggem,D,5.5,5.0,0
 1,Bologna,Helland,D,6.0,6.0,0
-1,Bologna,Bernardeschi,C,6.5,6.5,0
-1,Bologna,Orsolini,C,5.5,5.5,0
+1,Bologna,Holm,D,6.0,6.0,0
+1,Bologna,Miranda J.,D,6.0,6.0,0
 1,Bologna,Odgaard,C,5.5,5.0,0
-1,Bologna,Cambiaghi,C,5.5,5.0,0
-1,Bologna,Ferguson,C,6.0,6.0,0
-1,Bologna,El Azzouzi O.,C,5.0,4.5,0
-1,Bologna,Rowe,C,5.5,5.5,0
+1,Bologna,Orsolini,C,5.5,5.5,0
 1,Bologna,Piccoli,A,6.0,6.0,0
-1,Bologna,Dovbyk,A,5.0,5.0,0
-1,Cagliari,Caprile,P,6.0,7.0,0
-1,Cagliari,Zappa,D,6.0,6.0,0
-1,Cagliari,Obert,D,6.0,6.0,0
-1,Cagliari,Rodriguez Ju.,D,6.5,6.5,0
-1,Cagliari,Zè Pedro,D,5.5,5.0,0
-1,Cagliari,Deiola,C,6.0,6.0,0
-1,Cagliari,Winks,C,6.0,6.0,0
+1,Bologna,Rowe,C,5.5,5.5,0
+1,Bologna,Skorupski,P,6.0,5.0,1
+1,Bologna,Zortea,D,6.0,6.0,0
 1,Cagliari,Adopo,C,6.5,7.5,0
+1,Cagliari,Borrelli,A,6.0,6.0,0
+1,Cagliari,Caprile,P,6.0,7.0,0
+1,Cagliari,Deiola,C,6.0,6.0,0
 1,Cagliari,Fazzini,C,5.5,5.0,0
 1,Cagliari,Felici,C,6.0,6.0,0
-1,Cagliari,Romano,C,7.0,10.0,0
 1,Cagliari,Maldini,A,6.0,6.0,0
-1,Cagliari,Borrelli,A,6.0,6.0,0
 1,Cagliari,Mendy P.,A,5.5,5.5,0
+1,Cagliari,Obert,D,6.0,6.0,0
+1,Cagliari,Rodriguez Ju.,D,6.5,6.5,0
+1,Cagliari,Romano,C,7.0,10.0,0
+1,Cagliari,Winks,C,6.0,6.0,0
+1,Cagliari,Zappa,D,6.0,6.0,0
+1,Cagliari,Zè Pedro,D,5.5,5.0,0
+1,Como,Baturina,C,5.5,5.5,0
 1,Como,Butez,P,6.0,5.0,1
 1,Como,Chalobah T.,D,6.5,6.5,0
 1,Como,Couto,D,5.0,5.0,0
-1,Como,Valle,D,5.5,5.5,0
-1,Como,Ramon,D,6.0,6.0,0
 1,Como,Da Cunha,C,6.0,6.0,0
-1,Como,Perrone,C,6.0,6.0,0
-1,Como,Liberali,C,6.0,6.0,0
-1,Como,Paz N.,C,5.5,5.5,0
-1,Como,Baturina,C,5.5,5.5,0
-1,Como,Rodriguez Je.,C,5.5,5.5,0
-1,Como,Milla,C,6.5,6.5,0
 1,Como,Diao,A,6.0,6.0,0
 1,Como,Douvikas,A,6.5,9.5,0
+1,Como,Liberali,C,6.0,6.0,0
+1,Como,Milla,C,6.5,6.5,0
+1,Como,Paz N.,C,5.5,5.5,0
+1,Como,Perrone,C,6.0,6.0,0
+1,Como,Ramon,D,6.0,6.0,0
+1,Como,Rodriguez Je.,C,5.5,5.5,0
+1,Como,Valle,D,5.5,5.5,0
+1,Fiorentina,Atta,C,5.0,5.0,0
+1,Fiorentina,Brescianini,C,5.5,5.5,0
 1,Fiorentina,De Gea,P,5.5,1.5,4
-1,Fiorentina,Ranieri L.,D,5.0,5.0,0
-1,Fiorentina,Dragusin,D,4.0,4.0,0
 1,Fiorentina,Dodò,D,5.0,5.0,0
+1,Fiorentina,Dragusin,D,4.0,4.0,0
+1,Fiorentina,Fagioli,C,5.5,5.0,0
 1,Fiorentina,Jimenez A.,D,5.5,5.5,0
 1,Fiorentina,Joao Mario,D,5.0,5.0,0
-1,Fiorentina,Mandragora,C,5.0,5.0,0
-1,Fiorentina,Fagioli,C,5.5,5.0,0
-1,Fiorentina,Brescianini,C,5.5,5.5,0
-1,Fiorentina,Ndour,C,5.5,5.5,0
-1,Fiorentina,Atta,C,5.0,5.0,0
-1,Fiorentina,Mastantuono,C,5.5,5.5,0
-1,Fiorentina,Oulai,C,6.0,6.0,0
 1,Fiorentina,Kean,A,6.0,6.0,0
+1,Fiorentina,Mandragora,C,5.0,5.0,0
+1,Fiorentina,Mastantuono,C,5.5,5.5,0
+1,Fiorentina,Ndour,C,5.5,5.5,0
+1,Fiorentina,Oulai,C,6.0,6.0,0
 1,Fiorentina,Pellegrino M.,A,5.0,4.5,0
-1,Frosinone,Palmisani,P,6.5,5.5,1
-1,Frosinone,Terzic,D,5.5,5.5,0
-1,Frosinone,Monterisi,D,5.0,5.0,0
-1,Frosinone,Cittadini,D,5.5,5.5,0
-1,Frosinone,Oyono A.,D,6.0,6.0,0
-1,Frosinone,Calvani,D,6.5,6.0,0
+1,Fiorentina,Ranieri L.,D,5.0,5.0,0
 1,Frosinone,Bracaglia,D,6.0,6.0,0
-1,Frosinone,Zerbin,C,6.0,6.0,0
-1,Frosinone,Fini ,C,6.0,6.0,0
-1,Frosinone,Hasa,C,6.0,6.0,0
-1,Frosinone,Masini,C,6.0,6.0,0
+1,Frosinone,Calvani,D,6.5,6.0,0
 1,Frosinone,Calò,C,5.5,5.5,0
 1,Frosinone,Cichella,C,5.5,5.5,0
-1,Frosinone,Schmid,C,5.0,4.5,0
-1,Frosinone,Raimondo,A,5.5,5.5,0
+1,Frosinone,Cittadini,D,5.5,5.5,0
+1,Frosinone,Fini,C,6.0,6.0,0
+1,Frosinone,Hasa,C,6.0,6.0,0
 1,Frosinone,Kvernadze,A,6.0,6.0,0
-1,Genoa,Bijlow,P,6.0,4.0,2
-1,Genoa,Vasquez,D,5.5,5.5,0
-1,Genoa,Ostigard,D,7.0,6.5,0
-1,Genoa,Marcandalli,D,6.0,6.0,0
-1,Genoa,Norton-Cuffy,D,6.0,6.0,0
-1,Genoa,Otoa,D,4.5,4.5,0
-1,Genoa,Messias,C,6.0,6.0,0
-1,Genoa,Frendrup,C,6.0,6.0,0
-1,Genoa,Baldanzi,C,6.0,6.0,0
-1,Genoa,Sow,C,5.5,5.5,0
-1,Genoa,Ellertsson,C,5.5,5.5,0
+1,Frosinone,Masini,C,6.0,6.0,0
+1,Frosinone,Monterisi,D,5.0,5.0,0
+1,Frosinone,Oyono A.,D,6.0,6.0,0
+1,Frosinone,Palmisani,P,6.5,5.5,1
+1,Frosinone,Raimondo,A,5.5,5.5,0
+1,Frosinone,Schmid,C,5.0,4.5,0
+1,Frosinone,Terzic,D,5.5,5.5,0
+1,Frosinone,Zerbin,C,6.0,6.0,0
 1,Genoa,Amorim,C,6.5,6.5,0
-1,Genoa,Meichtry,C,5.5,5.5,0
+1,Genoa,Baldanzi,C,6.0,6.0,0
+1,Genoa,Bijlow,P,6.0,4.0,2
 1,Genoa,Colombo,A,6.0,6.0,0
+1,Genoa,Ellertsson,C,5.5,5.5,0
+1,Genoa,Frendrup,C,6.0,6.0,0
+1,Genoa,Marcandalli,D,6.0,6.0,0
+1,Genoa,Meichtry,C,5.5,5.5,0
+1,Genoa,Messias,C,6.0,6.0,0
+1,Genoa,Norton-Cuffy,D,6.0,6.0,0
+1,Genoa,Ostigard,D,7.0,6.5,0
+1,Genoa,Otoa,D,4.5,4.5,0
+1,Genoa,Sow,C,5.5,5.5,0
+1,Genoa,Vasquez,D,5.5,5.5,0
 1,Genoa,Vitinha O.,A,5.5,5.5,0
-1,Inter,Martinez Jo.,P,6.0,5.0,1
-1,Inter,Dimarco,D,6.0,6.0,0
-1,Inter,Bastoni,D,6.0,6.0,0
-1,Inter,Stones,D,6.0,6.0,0
 1,Inter,Akanji,D,5.5,5.5,0
-1,Inter,Bisseck,D,7.0,10.0,0
-1,Inter,Zielinski,C,7.0,10.0,0
 1,Inter,Barella,C,6.0,6.0,0
-1,Inter,Calhanoglu,C,7.0,9.5,0
-1,Inter,Luis Henrique,C,6.0,6.0,0
-1,Inter,Diouf,C,7.0,9.0,0
-1,Inter,Sucic P.,C,6.5,6.5,0
-1,Inter,Martinez L.,A,5.5,5.0,0
+1,Inter,Bastoni,D,6.0,6.0,0
+1,Inter,Bisseck,D,7.0,10.0,0
 1,Inter,Bonny,A,6.0,6.0,0
+1,Inter,Calhanoglu,C,7.0,9.5,0
+1,Inter,Dimarco,D,6.0,6.0,0
+1,Inter,Diouf,C,7.0,9.0,0
 1,Inter,Esposito F.P.,A,7.5,11.5,0
-1,Juventus,Vicario,P,6.0,7.0,0
-1,Juventus,Bremer,D,7.5,10.5,0
-1,Juventus,Celik,D,6.0,5.5,0
-1,Juventus,Kalulu,D,6.5,6.5,0
-1,Juventus,Cambiaso,D,6.0,5.5,0
-1,Juventus,Kelly L.,D,5.5,5.5,0
-1,Juventus,Locatelli,C,6.0,6.0,0
-1,Juventus,Douglas Luiz,C,5.5,5.5,0
-1,Juventus,McKennie,C,6.0,6.0,0
-1,Juventus,Zhegrova,C,6.0,6.0,0
-1,Juventus,Conceicao,C,6.5,7.5,0
+1,Inter,Luis Henrique,C,6.0,6.0,0
+1,Inter,Martinez Jo.,P,6.0,5.0,1
+1,Inter,Martinez L.,A,5.5,5.0,0
+1,Inter,Stones,D,6.0,6.0,0
+1,Inter,Sucic P.,C,6.5,6.5,0
+1,Inter,Zielinski,C,7.0,10.0,0
 1,Juventus,Boga,A,6.0,6.0,0
+1,Juventus,Bremer,D,7.5,10.5,0
+1,Juventus,Cambiaso,D,6.0,5.5,0
+1,Juventus,Celik,D,6.0,5.5,0
+1,Juventus,Conceicao,C,6.5,7.5,0
+1,Juventus,Douglas Luiz,C,5.5,5.5,0
+1,Juventus,Kalulu,D,6.5,6.5,0
+1,Juventus,Kelly L.,D,5.5,5.5,0
 1,Juventus,Kolo Muani,A,5.0,5.0,0
+1,Juventus,Locatelli,C,6.0,6.0,0
+1,Juventus,McKennie,C,6.0,6.0,0
+1,Juventus,Vicario,P,6.0,7.0,0
 1,Juventus,Yildiz,A,5.5,5.5,0
+1,Juventus,Zhegrova,C,6.0,6.0,0
+1,Lazio,Cancellieri,C,5.5,5.0,0
+1,Lazio,Dele-Bashiru,C,5.5,5.5,0
+1,Lazio,Dia,A,6.5,7.0,0
+1,Lazio,Doekhi,D,6.5,6.5,0
+1,Lazio,Floriani Mussolini,D,6.0,5.5,0
+1,Lazio,Frattesi,C,7.5,10.5,0
+1,Lazio,Isaksen,C,6.0,6.0,0
 1,Lazio,Mandas,P,6.5,7.5,0
 1,Lazio,Marusic,D,6.0,6.0,0
 1,Lazio,Pedraza,D,6.0,6.0,0
-1,Lazio,Doekhi,D,6.5,6.5,0
 1,Lazio,Provstgaard,D,6.0,5.5,0
-1,Lazio,Floriani Mussolini,D,6.0,5.5,0
-1,Lazio,Zaccagni,C,6.0,6.0,0
-1,Lazio,Frattesi,C,7.5,10.5,0
 1,Lazio,Rovella,C,6.5,6.5,0
-1,Lazio,Cancellieri,C,5.5,5.0,0
-1,Lazio,Isaksen,C,6.0,6.0,0
-1,Lazio,Dele-Bashiru,C,5.5,5.5,0
 1,Lazio,Taylor K.,C,6.0,6.0,0
-1,Lazio,Dia,A,6.5,7.0,0
+1,Lazio,Zaccagni,C,6.0,6.0,0
+1,Lecce,Coulibaly L.,C,7.0,8.0,0
 1,Lecce,Falcone,P,7.0,8.0,0
 1,Lecce,Gallo,D,5.5,5.5,0
 1,Lecce,Gaspar K.,D,7.0,6.5,0
+1,Lecce,Geubbels,A,5.5,5.5,0
+1,Lecce,Gorter,C,7.0,10.0,0
+1,Lecce,Maleh,C,6.5,6.5,0
+1,Lecce,N'Dri,A,5.5,5.5,0
+1,Lecce,Ndaba,D,6.0,6.0,0
+1,Lecce,Ngom,C,6.0,5.5,0
+1,Lecce,Pierotti,C,6.0,6.0,0
+1,Lecce,Siebert,D,6.5,6.5,0
+1,Lecce,Stulic,A,5.5,5.5,0
 1,Lecce,Tiago Gabriel,D,7.0,10.0,0
 1,Lecce,Veiga D.,D,6.5,7.0,0
-1,Lecce,Ndaba,D,6.0,6.0,0
-1,Lecce,Siebert,D,6.5,6.5,0
-1,Lecce,Maleh,C,6.5,6.5,0
-1,Lecce,Coulibaly L.,C,7.0,8.0,0
-1,Lecce,Pierotti,C,6.0,6.0,0
-1,Lecce,Gorter,C,7.0,10.0,0
-1,Lecce,Ngom,C,6.0,5.5,0
-1,Lecce,Geubbels,A,5.5,5.5,0
-1,Lecce,N'Dri,A,5.5,5.5,0
-1,Lecce,Stulic,A,5.5,5.5,0
-1,Milan,Maignan,P,6.0,5.0,1
-1,Milan,Gabbia,D,6.0,6.0,0
-1,Milan,Pavlovic,D,6.0,6.0,0
-1,Milan,Estupinan,D,6.0,6.0,0
-1,Milan,De Winter,D,7.0,7.0,0
-1,Milan,Gila,D,6.5,6.5,0
 1,Milan,Bartesaghi,D,6.0,6.0,0
-1,Milan,Rabiot,C,7.5,11.5,0
-1,Milan,Modric,C,6.0,6.0,0
-1,Milan,Loftus-Cheek,C,6.0,5.5,0
 1,Milan,Chukwueze,C,7.0,8.0,0
-1,Milan,Saelemaekers,C,6.0,6.0,0
-1,Milan,Musah,C,6.0,6.0,0
 1,Milan,Cissè A.,C,7.0,10.0,0
+1,Milan,De Winter,D,7.0,7.0,0
+1,Milan,Estupinan,D,6.0,6.0,0
+1,Milan,Gabbia,D,6.0,6.0,0
+1,Milan,Gila,D,6.5,6.5,0
 1,Milan,Jashari,C,6.5,6.5,0
+1,Milan,Loftus-Cheek,C,6.0,5.5,0
+1,Milan,Maignan,P,6.0,5.0,1
+1,Milan,Modric,C,6.0,6.0,0
+1,Milan,Musah,C,6.0,6.0,0
+1,Milan,Pavlovic,D,6.0,6.0,0
+1,Milan,Rabiot,C,7.5,11.5,0
 1,Milan,Ramos G.,A,6.0,6.0,0
-1,Monza,Pizzignacco,P,5.0,1.0,4
-1,Monza,Carboni A.,D,5.5,5.5,0
-1,Monza,Birindelli,D,5.5,5.5,0
-1,Monza,Lucchesi,D,5.0,4.5,0
-1,Monza,Kouadio,D,5.5,5.0,0
+1,Milan,Saelemaekers,C,6.0,6.0,0
 1,Monza,Bakoune,D,6.0,6.0,0
-1,Monza,Mangas,D,5.5,5.5,0
-1,Monza,Galazzi,C,6.0,6.0,0
+1,Monza,Birindelli,D,5.5,5.5,0
+1,Monza,Carboni A.,D,5.5,5.5,0
 1,Monza,Colpani,C,5.0,5.0,0
-1,Monza,Forson O.,C,6.0,6.0,0
-1,Monza,Foe Ondoa,C,6.0,6.0,0
-1,Monza,Mout,C,6.0,7.0,0
 1,Monza,Cutrone,A,6.0,6.0,0
+1,Monza,Foe Ondoa,C,6.0,6.0,0
+1,Monza,Forson O.,C,6.0,6.0,0
+1,Monza,Galazzi,C,6.0,6.0,0
+1,Monza,Kouadio,D,5.5,5.0,0
+1,Monza,Lucchesi,D,5.0,4.5,0
+1,Monza,Mangas,D,5.5,5.5,0
+1,Monza,Mout,C,6.0,7.0,0
+1,Monza,Pizzignacco,P,5.0,1.0,4
 1,Monza,Varela G.,A,7.0,10.0,0
-1,Napoli,Meret,P,6.0,7.0,0
-1,Napoli,Spinazzola,D,5.5,5.5,0
-1,Napoli,Di Lorenzo,D,6.5,6.5,0
-1,Napoli,Rrahmani,D,6.5,6.5,0
-1,Napoli,Marin R.,D,5.5,5.5,0
-1,Napoli,Politano,C,5.5,5.0,0
 1,Napoli,De Bruyne,C,7.5,11.5,0
-1,Napoli,Zambo Anguissa,C,5.5,5.5,0
-1,Napoli,Lobotka,C,6.5,6.5,0
-1,Napoli,McTominay,C,6.0,6.0,0
-1,Napoli,Vergara,C,7.5,11.5,0
+1,Napoli,Di Lorenzo,D,6.5,6.5,0
 1,Napoli,Hojlund,A,5.5,5.5,0
-1,Napoli,Lucca,A,6.5,6.5,0
 1,Napoli,Lang,A,6.0,6.0,0
+1,Napoli,Lobotka,C,6.5,6.5,0
+1,Napoli,Lucca,A,6.5,6.5,0
+1,Napoli,Marin R.,D,5.5,5.5,0
+1,Napoli,McTominay,C,6.0,6.0,0
+1,Napoli,Meret,P,6.0,7.0,0
+1,Napoli,Politano,C,5.5,5.0,0
+1,Napoli,Rrahmani,D,6.5,6.5,0
 1,Napoli,Santos A.,A,6.0,6.0,0
-1,Parma,Corvi,P,5.5,4.5,1
-1,Parma,Valeri,D,6.0,6.0,0
-1,Parma,Delprato,D,6.0,6.0,0
-1,Parma,Ndiaye,D,6.0,6.0,0
-1,Parma,Troilo,D,6.0,6.0,0
+1,Napoli,Spinazzola,D,5.5,5.5,0
+1,Napoli,Vergara,C,7.5,11.5,0
+1,Napoli,Zambo Anguissa,C,5.5,5.5,0
 1,Parma,Almqvist,C,6.0,6.0,0
 1,Parma,Bernabè,C,6.0,6.0,0
-1,Parma,Kouda,C,5.5,5.5,0
-1,Parma,Keita M.,C,6.0,6.0,0
-1,Parma,Ordonez C.,C,6.0,6.0,0
+1,Parma,Corvi,P,5.5,4.5,1
+1,Parma,Delprato,D,6.0,6.0,0
 1,Parma,Diallo O.,C,6.0,6.0,0
-1,Parma,Konate A.,C,5.5,5.5,0
-1,Parma,Tourè E.,A,5.5,5.5,0
 1,Parma,Elphege,A,5.5,5.5,0
+1,Parma,Keita M.,C,6.0,6.0,0
+1,Parma,Konate A.,C,5.5,5.5,0
+1,Parma,Kouda,C,5.5,5.5,0
 1,Parma,Lontani,A,6.5,6.5,0
-1,Roma,Svilar,P,6.0,7.0,0
-1,Roma,Mancini,D,6.5,6.5,0
-1,Roma,N'Dicka,D,6.0,6.0,0
+1,Parma,Ndiaye,D,6.0,6.0,0
+1,Parma,Ordonez C.,C,6.0,6.0,0
+1,Parma,Tourè E.,A,5.5,5.5,0
+1,Parma,Troilo,D,6.0,6.0,0
+1,Parma,Valeri,D,6.0,6.0,0
+1,Roma,Castro S.,A,6.0,6.0,0
+1,Roma,Cristante,C,6.5,6.5,0
+1,Roma,Dybala,A,8.0,11.0,0
 1,Roma,Hermoso,D,6.5,6.0,0
-1,Roma,Wesley,D,6.5,6.5,0
+1,Roma,Konè M.,C,6.0,5.5,0
 1,Roma,Koulierakis,D,6.0,6.0,0
 1,Roma,Lulli,D,6.5,6.5,0
-1,Roma,Cristante,C,6.5,6.5,0
-1,Roma,Konè M.,C,6.0,5.5,0
-1,Roma,Pisilli,C,6.5,9.5,0
-1,Roma,Mora,C,6.5,6.5,0
-1,Roma,Dybala,A,8.0,11.0,0
 1,Roma,Malen,A,8.5,17.5,0
+1,Roma,Mancini,D,6.5,6.5,0
+1,Roma,Mora,C,6.5,6.5,0
+1,Roma,N'Dicka,D,6.0,6.0,0
+1,Roma,Pisilli,C,6.5,9.5,0
 1,Roma,Soulè,A,6.0,6.0,0
-1,Roma,Castro S.,A,6.0,6.0,0
-1,Sassuolo,Muric,P,6.0,4.0,2
-1,Sassuolo,Doig,D,6.0,6.0,0
-1,Sassuolo,Odenthal,D,7.0,10.0,0
-1,Sassuolo,Macchioni,D,5.0,5.0,0
-1,Sassuolo,Leysen F.,D,5.5,5.5,0
-1,Sassuolo,Cinquegrano,D,5.5,5.5,0
-1,Sassuolo,Matic,C,6.5,6.5,0
-1,Sassuolo,Volpato,C,6.5,6.5,0
-1,Sassuolo,Thorstvedt,C,6.0,6.0,0
+1,Roma,Svilar,P,6.0,7.0,0
+1,Roma,Wesley,D,6.5,6.5,0
 1,Sassuolo,Adzic,C,5.5,5.5,0
-1,Sassuolo,Dominguez B.,C,6.0,6.0,0
 1,Sassuolo,Bakola,C,6.0,6.0,0
-1,Sassuolo,Laurientè,A,6.0,6.0,0
 1,Sassuolo,Bowie,A,5.5,5.5,0
-1,Torino,Mascardi,P,6.0,4.0,2
-1,Torino,Ismajli,D,6.0,6.0,0
-1,Torino,Pedersen,D,6.0,6.0,0
-1,Torino,Comuzzo,D,6.0,6.0,0
-1,Torino,Coco,D,5.5,5.5,0
-1,Torino,Fortini,D,6.0,6.0,0
-1,Torino,Vlasic,C,5.0,5.0,0
-1,Torino,Casadei,C,5.0,5.0,0
-1,Torino,Gineitis,C,5.5,6.5,0
-1,Torino,Njie,C,6.5,6.5,0
-1,Torino,Cacciamani,C,5.5,5.5,0
+1,Sassuolo,Cinquegrano,D,5.5,5.5,0
+1,Sassuolo,Doig,D,6.0,6.0,0
+1,Sassuolo,Dominguez B.,C,6.0,6.0,0
+1,Sassuolo,Laurientè,A,6.0,6.0,0
+1,Sassuolo,Leysen F.,D,5.5,5.5,0
+1,Sassuolo,Macchioni,D,5.0,5.0,0
+1,Sassuolo,Matic,C,6.5,6.5,0
+1,Sassuolo,Muric,P,6.0,4.0,2
+1,Sassuolo,Odenthal,D,7.0,10.0,0
+1,Sassuolo,Thorstvedt,C,6.0,6.0,0
+1,Sassuolo,Volpato,C,6.5,6.5,0
 1,Torino,Aboukhlal,C,5.5,5.5,0
-1,Torino,Fitz-Jim,C,6.0,6.0,0
-1,Torino,Simeone,A,5.5,5.5,0
 1,Torino,Adams C.,A,7.0,10.0,0
-1,Udinese,Okoye,P,6.5,5.5,1
-1,Udinese,Vojvoda,D,6.5,6.5,0
-1,Udinese,Kamara H.,D,7.0,10.0,0
-1,Udinese,Ebosse,D,6.0,6.0,0
+1,Torino,Cacciamani,C,5.5,5.5,0
+1,Torino,Casadei,C,5.0,5.0,0
+1,Torino,Coco,D,5.5,5.5,0
+1,Torino,Comuzzo,D,6.0,6.0,0
+1,Torino,Fitz-Jim,C,6.0,6.0,0
+1,Torino,Fortini,D,6.0,6.0,0
+1,Torino,Gineitis,C,5.5,6.5,0
+1,Torino,Ismajli,D,6.0,6.0,0
+1,Torino,Mascardi,P,6.0,4.0,2
+1,Torino,Njie,C,6.5,6.5,0
+1,Torino,Pedersen,D,6.0,6.0,0
+1,Torino,Simeone,A,5.5,5.5,0
+1,Torino,Vlasic,C,5.0,5.0,0
 1,Udinese,Abankwah,D,6.0,5.5,0
-1,Udinese,Palma,D,6.5,6.5,0
-1,Udinese,Solet,D,6.0,6.0,0
-1,Udinese,Zaniolo,C,6.5,6.5,0
-1,Udinese,Karlstrom,C,6.5,6.5,0
-1,Udinese,Ekkelenkamp,C,6.5,7.5,0
-1,Udinese,Piotrowski,C,6.0,5.5,0
-1,Udinese,Miller L.,C,6.0,6.0,0
 1,Udinese,Bayo V.,A,5.0,5.0,0
+1,Udinese,Ebosse,D,6.0,6.0,0
+1,Udinese,Ekkelenkamp,C,6.5,7.5,0
 1,Udinese,Gueye,A,5.5,5.5,0
-1,Venezia,Stankovic F.,P,5.5,3.5,2
-1,Venezia,Correia T.,D,6.5,6.5,0
-1,Venezia,Haps,D,5.5,5.5,0
-1,Venezia,Hainaut,D,5.5,5.5,0
-1,Venezia,Schingtienne,D,5.0,5.0,0
-1,Venezia,Bella-Kotchap,D,5.0,5.0,0
-1,Venezia,Franjic,D,5.5,5.5,0
-1,Venezia,Busio,C,6.0,6.0,0
-1,Venezia,Basic,C,5.5,5.5,0
-1,Venezia,Perez K.,C,5.5,5.5,0
-1,Venezia,Dagasso,C,5.0,4.5,0
-1,Venezia,Yeboah J.,A,6.0,6.0,0
+1,Udinese,Kamara H.,D,7.0,10.0,0
+1,Udinese,Karlstrom,C,6.5,6.5,0
+1,Udinese,Miller L.,C,6.0,6.0,0
+1,Udinese,Okoye,P,6.5,5.5,1
+1,Udinese,Palma,D,6.5,6.5,0
+1,Udinese,Piotrowski,C,6.0,5.5,0
+1,Udinese,Solet,D,6.0,6.0,0
+1,Udinese,Vojvoda,D,6.5,6.5,0
+1,Udinese,Zaniolo,C,6.5,6.5,0
 1,Venezia,Adams A.,A,5.5,5.5,0
+1,Venezia,Basic,C,5.5,5.5,0
+1,Venezia,Bella-Kotchap,D,5.0,5.0,0
+1,Venezia,Busio,C,6.0,6.0,0
+1,Venezia,Correia T.,D,6.5,6.5,0
+1,Venezia,Dagasso,C,5.0,4.5,0
+1,Venezia,Franjic,D,5.5,5.5,0
+1,Venezia,Hainaut,D,5.5,5.5,0
+1,Venezia,Haps,D,5.5,5.5,0
+1,Venezia,Perez K.,C,5.5,5.5,0
+1,Venezia,Schingtienne,D,5.0,5.0,0
+1,Venezia,Stankovic F.,P,5.5,3.5,2
+1,Venezia,Yeboah J.,A,6.0,6.0,0
 2,Atalanta,Carnesecchi,P,7.0,8.0,0
-2,Atalanta,Zappacosta,D,5.5,5.5,0
-2,Atalanta,Kolasinac,D,6.0,6.0,0
-2,Atalanta,Scalvini,D,6.0,6.0,0
-2,Atalanta,Kossounou,D,6.0,6.0,0
-2,Atalanta,Pasalic,C,5.5,5.5,0
-2,Atalanta,Gaetano,C,5.0,5.0,0
-2,Atalanta,Elmas,C,5.5,5.5,0
-2,Atalanta,Samardzic,C,7.0,10.0,0
-2,Atalanta,Zalewski,C,6.5,7.5,0
-2,Atalanta,Ederson D.S.,C,5.5,5.5,0
-2,Atalanta,Scamacca,A,5.5,5.5,0
-2,Atalanta,Raspadori,A,5.5,5.5,0
 2,Atalanta,De Ketelaere,A,5.5,5.5,0
+2,Atalanta,Ederson D.S.,C,5.5,5.5,0
+2,Atalanta,Elmas,C,5.5,5.5,0
+2,Atalanta,Gaetano,C,5.0,5.0,0
+2,Atalanta,Kolasinac,D,6.0,6.0,0
+2,Atalanta,Kossounou,D,6.0,6.0,0
 2,Atalanta,Krstovic,A,5.5,5.0,0
-2,Bologna,Skorupski,P,5.0,4.0,1
-2,Bologna,Zortea,D,6.0,6.0,0
-2,Bologna,Holm,D,6.5,6.5,0
+2,Atalanta,Pasalic,C,5.5,5.5,0
+2,Atalanta,Raspadori,A,5.5,5.5,0
+2,Atalanta,Samardzic,C,7.0,10.0,0
+2,Atalanta,Scalvini,D,6.0,6.0,0
+2,Atalanta,Scamacca,A,5.5,5.5,0
+2,Atalanta,Zalewski,C,6.5,7.5,0
+2,Atalanta,Zappacosta,D,5.5,5.5,0
+2,Bologna,Alhassane,D,6.0,6.0,0
+2,Bologna,Amondarain,C,5.5,5.5,0
+2,Bologna,Bernardeschi,C,6.5,6.5,0
+2,Bologna,Cambiaghi,C,6.5,6.5,0
+2,Bologna,Dovbyk,A,5.5,5.5,0
+2,Bologna,Ferguson,C,6.0,6.0,0
 2,Bologna,Heggem,D,5.5,5.5,0
 2,Bologna,Helland,D,6.0,6.0,0
-2,Bologna,Alhassane,D,6.0,6.0,0
-2,Bologna,Bernardeschi,C,6.5,6.5,0
-2,Bologna,Orsolini,C,6.0,6.0,0
+2,Bologna,Holm,D,6.5,6.5,0
 2,Bologna,Odgaard,C,6.0,6.0,0
-2,Bologna,Cambiaghi,C,6.5,6.5,0
-2,Bologna,Pobega,C,6.0,6.0,0
-2,Bologna,Ferguson,C,6.0,6.0,0
-2,Bologna,Amondarain,C,5.5,5.5,0
+2,Bologna,Orsolini,C,6.0,6.0,0
 2,Bologna,Piccoli,A,5.0,5.0,0
-2,Bologna,Dovbyk,A,5.5,5.5,0
-2,Cagliari,Caprile,P,7.0,6.0,1
-2,Cagliari,Obert,D,5.5,5.5,0
-2,Cagliari,Rodriguez Ju.,D,6.0,6.0,0
-2,Cagliari,Zè Pedro,D,6.0,6.0,0
-2,Cagliari,Kofler,D,6.0,6.0,0
-2,Cagliari,Deiola,C,5.5,5.0,0
-2,Cagliari,Winks,C,5.0,5.0,0
+2,Bologna,Pobega,C,6.0,6.0,0
+2,Bologna,Skorupski,P,5.0,4.0,1
+2,Bologna,Zortea,D,6.0,6.0,0
 2,Cagliari,Adopo,C,5.5,5.5,0
-2,Cagliari,Fazzini,C,5.5,5.5,0
+2,Cagliari,Caprile,P,7.0,6.0,1
+2,Cagliari,Deiola,C,5.5,5.0,0
 2,Cagliari,Fadera,C,6.0,6.0,0
-2,Cagliari,Romano,C,6.0,6.0,0
+2,Cagliari,Fazzini,C,5.5,5.5,0
+2,Cagliari,Kevin Carlos,A,5.5,5.0,0
+2,Cagliari,Kofler,D,6.0,6.0,0
 2,Cagliari,Maldini,A,5.5,5.5,0
 2,Cagliari,Mendy P.,A,6.0,6.0,0
-2,Cagliari,Kevin Carlos,A,5.5,5.0,0
+2,Cagliari,Obert,D,5.5,5.5,0
+2,Cagliari,Rodriguez Ju.,D,6.0,6.0,0
+2,Cagliari,Romano,C,6.0,6.0,0
+2,Cagliari,Winks,C,5.0,5.0,0
+2,Cagliari,Zè Pedro,D,6.0,6.0,0
+2,Como,Baturina,C,7.5,10.5,0
 2,Como,Butez,P,5.5,4.5,1
+2,Como,Caqueret,C,6.0,6.0,0
 2,Como,Chalobah T.,D,6.5,6.5,0
 2,Como,Couto,D,6.0,6.0,0
-2,Como,Valle,D,6.5,6.5,0
-2,Como,Ramon,D,6.0,6.0,0
-2,Como,Kempf,D,6.5,6.5,0
-2,Como,Smolcic I.,D,5.5,5.5,0
-2,Como,Caqueret,C,6.0,6.0,0
 2,Como,Da Cunha,C,6.5,6.5,0
-2,Como,Perrone,C,6.0,6.0,0
-2,Como,Paz N.,C,6.0,6.0,0
-2,Como,Baturina,C,7.5,10.5,0
-2,Como,Milla,C,7.0,7.0,0
 2,Como,Diao,A,6.5,7.5,0
 2,Como,Douvikas,A,7.0,10.0,0
+2,Como,Kempf,D,6.5,6.5,0
+2,Como,Milla,C,7.0,7.0,0
+2,Como,Paz N.,C,6.0,6.0,0
+2,Como,Perrone,C,6.0,6.0,0
+2,Como,Ramon,D,6.0,6.0,0
+2,Como,Smolcic I.,D,5.5,5.5,0
+2,Como,Valle,D,6.5,6.5,0
+2,Fiorentina,Atta,C,4.0,4.0,0
+2,Fiorentina,Brescianini,C,5.5,5.5,0
 2,Fiorentina,De Gea,P,5.0,2.0,3
 2,Fiorentina,Dragusin,D,4.0,3.5,0
-2,Fiorentina,Pongracic,D,5.0,5.0,0
-2,Fiorentina,Jimenez A.,D,4.5,4.0,0
-2,Fiorentina,Valdepenas,D,5.0,5.0,0
-2,Fiorentina,Viery,D,5.5,5.5,0
-2,Fiorentina,Mandragora,C,5.5,5.5,0
 2,Fiorentina,Fagioli,C,5.5,5.5,0
-2,Fiorentina,Brescianini,C,5.5,5.5,0
 2,Fiorentina,Gudmundsson A.,C,4.5,4.0,0
-2,Fiorentina,Ndour,C,4.5,4.5,0
-2,Fiorentina,Atta,C,4.0,4.0,0
+2,Fiorentina,Jimenez A.,D,4.5,4.0,0
+2,Fiorentina,Mandragora,C,5.5,5.5,0
 2,Fiorentina,Mastantuono,C,5.0,5.0,0
+2,Fiorentina,Ndour,C,4.5,4.5,0
 2,Fiorentina,Oulai,C,5.0,5.0,0
 2,Fiorentina,Pellegrino M.,A,4.5,4.5,0
-2,Frosinone,Palmisani,P,6.0,7.0,0
-2,Frosinone,Terzic,D,6.0,6.0,0
-2,Frosinone,Monterisi,D,7.0,7.0,0
-2,Frosinone,Cittadini,D,6.0,6.0,0
-2,Frosinone,Oyono A.,D,6.5,6.5,0
-2,Frosinone,Calvani,D,6.5,6.0,0
+2,Fiorentina,Pongracic,D,5.0,5.0,0
+2,Fiorentina,Valdepenas,D,5.0,5.0,0
+2,Fiorentina,Viery,D,5.5,5.5,0
 2,Frosinone,Bracaglia,D,7.5,11.0,0
-2,Frosinone,Zerbin,C,6.5,6.5,0
-2,Frosinone,Fini ,C,6.0,6.0,0
-2,Frosinone,Masini,C,6.5,6.5,0
+2,Frosinone,Calvani,D,6.5,6.0,0
 2,Frosinone,Calò,C,7.0,8.0,0
-2,Frosinone,Schmid,C,6.5,6.5,0
-2,Frosinone,Raimondo,A,8.0,13.5,0
+2,Frosinone,Cittadini,D,6.0,6.0,0
+2,Frosinone,Fini,C,6.0,6.0,0
 2,Frosinone,Kvernadze,A,7.5,8.5,0
-2,Genoa,Bijlow,P,5.0,4.0,1
-2,Genoa,Vasquez,D,6.0,6.0,0
-2,Genoa,Ostigard,D,6.0,5.5,0
-2,Genoa,Marcandalli,D,5.5,5.5,0
-2,Genoa,Norton-Cuffy,D,5.5,5.5,0
-2,Genoa,Messias,C,6.0,6.0,0
-2,Genoa,Frendrup,C,6.0,6.0,0
+2,Frosinone,Masini,C,6.5,6.5,0
+2,Frosinone,Monterisi,D,7.0,7.0,0
+2,Frosinone,Oyono A.,D,6.5,6.5,0
+2,Frosinone,Palmisani,P,6.0,7.0,0
+2,Frosinone,Raimondo,A,8.0,13.5,0
+2,Frosinone,Schmid,C,6.5,6.5,0
+2,Frosinone,Terzic,D,6.0,6.0,0
+2,Frosinone,Zerbin,C,6.5,6.5,0
 2,Genoa,Baldanzi,C,5.5,5.5,0
-2,Genoa,Sow,C,6.0,6.0,0
-2,Genoa,Ellertsson,C,5.5,5.5,0
-2,Genoa,Meichtry,C,5.5,5.5,0
+2,Genoa,Bijlow,P,5.0,4.0,1
 2,Genoa,Colombo,A,5.5,5.5,0
-2,Genoa,Vitinha O.,A,5.5,5.5,0
+2,Genoa,Ellertsson,C,5.5,5.5,0
+2,Genoa,Frendrup,C,6.0,6.0,0
+2,Genoa,Marcandalli,D,5.5,5.5,0
+2,Genoa,Meichtry,C,5.5,5.5,0
+2,Genoa,Messias,C,6.0,6.0,0
+2,Genoa,Norton-Cuffy,D,5.5,5.5,0
 2,Genoa,Osmajic,A,5.5,5.5,0
-2,Inter,Martinez Jo.,P,6.0,7.0,0
-2,Inter,Dimarco,D,6.5,6.5,0
-2,Inter,Bastoni,D,6.5,6.5,0
-2,Inter,Stones,D,6.0,6.0,0
+2,Genoa,Ostigard,D,6.0,5.5,0
+2,Genoa,Sow,C,6.0,6.0,0
+2,Genoa,Vasquez,D,6.0,6.0,0
+2,Genoa,Vitinha O.,A,5.5,5.5,0
 2,Inter,Akanji,D,5.5,5.0,0
-2,Inter,Pavard,D,6.0,6.0,0
-2,Inter,Bisseck,D,6.5,6.5,0
-2,Inter,Zielinski,C,6.5,6.5,0
 2,Inter,Barella,C,7.0,8.0,0
+2,Inter,Bastoni,D,6.5,6.5,0
+2,Inter,Bisseck,D,6.5,6.5,0
 2,Inter,Calhanoglu,C,7.0,10.0,0
+2,Inter,Dimarco,D,6.5,6.5,0
+2,Inter,Esposito F.P.,A,6.5,6.5,0
 2,Inter,Jones C.,C,6.0,6.0,0
 2,Inter,Luis Henrique,C,6.0,6.0,0
-2,Inter,Sucic P.,C,6.5,6.5,0
+2,Inter,Martinez Jo.,P,6.0,7.0,0
 2,Inter,Martinez L.,A,6.0,6.0,0
+2,Inter,Pavard,D,6.0,6.0,0
+2,Inter,Stones,D,6.0,6.0,0
+2,Inter,Sucic P.,C,6.5,6.5,0
 2,Inter,Thuram,A,5.5,5.5,0
-2,Inter,Esposito F.P.,A,6.5,6.5,0
-2,Juventus,Vicario,P,6.5,7.5,0
-2,Juventus,Bremer,D,6.5,6.5,0
-2,Juventus,Celik,D,6.0,6.0,0
-2,Juventus,Kalulu,D,6.5,6.5,0
-2,Juventus,Lucumì,D,5.5,5.0,0
-2,Juventus,Kelly L.,D,6.0,6.0,0
-2,Juventus,Locatelli,C,7.0,7.5,0
-2,Juventus,Gonzalez N.,C,7.5,10.5,0
-2,Juventus,Douglas Luiz,C,6.0,6.0,0
-2,Juventus,Koopmeiners,C,7.0,10.0,0
-2,Juventus,Conceicao,C,6.5,6.5,0
+2,Inter,Zielinski,C,6.5,6.5,0
 2,Juventus,Alajbegovic,C,5.5,5.5,0
 2,Juventus,Boga,A,6.0,6.0,0
+2,Juventus,Bremer,D,6.5,6.5,0
+2,Juventus,Celik,D,6.0,6.0,0
+2,Juventus,Conceicao,C,6.5,6.5,0
 2,Juventus,David,A,5.0,5.0,0
+2,Juventus,Douglas Luiz,C,6.0,6.0,0
+2,Juventus,Gonzalez N.,C,7.5,10.5,0
+2,Juventus,Kalulu,D,6.5,6.5,0
+2,Juventus,Kelly L.,D,6.0,6.0,0
 2,Juventus,Kolo Muani,A,6.0,6.0,0
+2,Juventus,Koopmeiners,C,7.0,10.0,0
+2,Juventus,Locatelli,C,7.0,7.5,0
+2,Juventus,Lucumì,D,5.5,5.0,0
+2,Juventus,Vicario,P,6.5,7.5,0
+2,Lazio,Belahyane,C,6.0,6.0,0
+2,Lazio,Cancellieri,C,6.0,6.0,0
+2,Lazio,Dia,A,5.5,5.5,0
+2,Lazio,Doekhi,D,6.0,6.0,0
+2,Lazio,Floriani Mussolini,D,6.5,6.5,0
+2,Lazio,Frattesi,C,7.0,10.0,0
+2,Lazio,Isaksen,C,6.0,6.0,0
 2,Lazio,Mandas,P,6.0,7.0,0
 2,Lazio,Pedraza,D,6.0,6.0,0
-2,Lazio,Tavares N.,D,6.5,7.5,0
-2,Lazio,Doekhi,D,6.0,6.0,0
 2,Lazio,Provstgaard,D,6.0,6.0,0
-2,Lazio,Floriani Mussolini,D,6.5,6.5,0
-2,Lazio,Zaccagni,C,6.0,5.5,0
-2,Lazio,Frattesi,C,7.0,10.0,0
 2,Lazio,Rovella,C,6.0,6.0,0
-2,Lazio,Cancellieri,C,6.0,6.0,0
-2,Lazio,Belahyane,C,6.0,6.0,0
-2,Lazio,Isaksen,C,6.0,6.0,0
+2,Lazio,Tavares N.,D,6.5,7.5,0
 2,Lazio,Taylor K.,C,6.0,6.0,0
-2,Lazio,Dia,A,5.5,5.5,0
+2,Lazio,Zaccagni,C,6.0,5.5,0
+2,Lecce,Coulibaly L.,C,5.0,5.0,0
 2,Lecce,Falcone,P,5.5,1.5,4
+2,Lecce,Fatah,A,5.5,5.5,0
 2,Lecce,Gaspar K.,D,4.0,4.0,0
-2,Lecce,Tiago Gabriel,D,5.0,5.0,0
-2,Lecce,Veiga D.,D,5.0,5.0,0
-2,Lecce,Ndaba,D,5.0,5.0,0
-2,Lecce,Siebert,D,4.5,4.5,0
+2,Lecce,Geubbels,A,5.0,5.0,0
+2,Lecce,Gorter,C,5.0,5.0,0
 2,Lecce,Ilic,C,5.5,5.0,0
 2,Lecce,Maleh,C,5.5,5.5,0
-2,Lecce,Coulibaly L.,C,5.0,5.0,0
-2,Lecce,Pierotti,C,5.5,5.5,0
-2,Lecce,Gorter,C,5.0,5.0,0
-2,Lecce,Ngom,C,5.0,5.0,0
-2,Lecce,Geubbels,A,5.0,5.0,0
 2,Lecce,N'Dri,A,6.0,6.0,0
+2,Lecce,Ndaba,D,5.0,5.0,0
+2,Lecce,Ngom,C,5.0,5.0,0
+2,Lecce,Pierotti,C,5.5,5.5,0
+2,Lecce,Siebert,D,4.5,4.5,0
 2,Lecce,Stulic,A,5.0,5.0,0
-2,Lecce,Fatah,A,5.5,5.5,0
-2,Milan,Maignan,P,6.0,7.0,0
-2,Milan,Pavlovic,D,6.5,6.0,0
+2,Lecce,Tiago Gabriel,D,5.0,5.0,0
+2,Lecce,Veiga D.,D,5.0,5.0,0
+2,Milan,Bartesaghi,D,6.0,6.0,0
+2,Milan,Chukwueze,C,6.5,6.5,0
+2,Milan,Cissè A.,C,5.5,5.5,0
 2,Milan,De Winter,D,6.5,6.5,0
 2,Milan,Gila,D,6.5,6.5,0
-2,Milan,Bartesaghi,D,6.0,6.0,0
-2,Milan,Rabiot,C,6.0,6.0,0
-2,Milan,Modric,C,6.0,6.0,0
-2,Milan,Loftus-Cheek,C,6.0,6.0,0
-2,Milan,Chukwueze,C,6.5,6.5,0
-2,Milan,Saelemaekers,C,7.0,8.0,0
-2,Milan,Musah,C,6.5,6.5,0
-2,Milan,Cissè A.,C,5.5,5.5,0
 2,Milan,Jashari,C,6.0,6.0,0
+2,Milan,Loftus-Cheek,C,6.0,6.0,0
+2,Milan,Maignan,P,6.0,7.0,0
+2,Milan,Modric,C,6.0,6.0,0
+2,Milan,Musah,C,6.5,6.5,0
+2,Milan,Pavlovic,D,6.5,6.0,0
+2,Milan,Rabiot,C,6.0,6.0,0
 2,Milan,Ramos G.,A,7.0,10.0,0
-2,Monza,Thiam,P,4.5,1.5,3
-2,Monza,Delli Carri,D,6.0,6.0,0
-2,Monza,Carboni A.,D,5.5,5.5,0
-2,Monza,Birindelli,D,6.0,6.0,0
-2,Monza,Lucchesi,D,5.5,5.0,0
-2,Monza,Kouadio,D,6.0,6.0,0
-2,Monza,Mangas,D,6.5,7.5,0
-2,Monza,Colpani,C,6.5,9.5,0
-2,Monza,Folorunsho,C,6.0,6.0,0
+2,Milan,Saelemaekers,C,7.0,8.0,0
 2,Monza,Akinsanmiro,C,6.5,7.5,0
-2,Monza,Foe Ondoa,C,5.5,5.5,0
-2,Monza,Mout,C,5.0,5.0,0
+2,Monza,Birindelli,D,6.0,6.0,0
+2,Monza,Carboni A.,D,5.5,5.5,0
+2,Monza,Colpani,C,6.5,9.5,0
 2,Monza,Cutrone,A,6.0,6.0,0
+2,Monza,Delli Carri,D,6.0,6.0,0
+2,Monza,Foe Ondoa,C,5.5,5.5,0
+2,Monza,Folorunsho,C,6.0,6.0,0
+2,Monza,Kouadio,D,6.0,6.0,0
+2,Monza,Lucchesi,D,5.5,5.0,0
+2,Monza,Mangas,D,6.5,7.5,0
+2,Monza,Mout,C,5.0,5.0,0
+2,Monza,Thiam,P,4.5,1.5,3
 2,Monza,Varela G.,A,7.0,10.0,0
-2,Napoli,Meret,P,6.0,4.0,2
-2,Napoli,Spinazzola,D,6.0,6.0,0
-2,Napoli,Di Lorenzo,D,5.5,5.0,0
-2,Napoli,Rrahmani,D,6.0,7.0,0
-2,Napoli,Olivera,D,5.0,5.0,0
-2,Napoli,Marin R.,D,5.0,5.0,0
-2,Napoli,Politano,C,5.5,5.5,0
 2,Napoli,De Bruyne,C,6.5,6.5,0
-2,Napoli,Zambo Anguissa,C,5.0,5.0,0
-2,Napoli,Lobotka,C,6.0,6.0,0
-2,Napoli,McTominay,C,5.5,5.5,0
+2,Napoli,Di Lorenzo,D,5.5,5.0,0
 2,Napoli,Hojlund,A,7.0,10.0,0
 2,Napoli,Lang,A,5.5,5.5,0
+2,Napoli,Lobotka,C,6.0,6.0,0
+2,Napoli,Marin R.,D,5.0,5.0,0
+2,Napoli,McTominay,C,5.5,5.5,0
+2,Napoli,Meret,P,6.0,4.0,2
+2,Napoli,Olivera,D,5.0,5.0,0
+2,Napoli,Politano,C,5.5,5.5,0
+2,Napoli,Rrahmani,D,6.0,7.0,0
 2,Napoli,Santos A.,A,6.0,6.0,0
-2,Parma,Corvi,P,6.0,4.0,2
-2,Parma,Valeri,D,6.0,6.0,0
-2,Parma,Delprato,D,6.0,5.5,0
-2,Parma,Troilo,D,5.0,4.5,0
-2,Parma,Britschgi,D,6.0,6.0,0
-2,Parma,Drobnic,D,5.5,5.5,0
+2,Napoli,Spinazzola,D,6.0,6.0,0
+2,Napoli,Zambo Anguissa,C,5.0,5.0,0
 2,Parma,Bernabè,C,5.5,5.5,0
-2,Parma,Keita M.,C,5.0,5.0,0
-2,Parma,Ordonez C.,C,6.0,6.0,0
+2,Parma,Britschgi,D,6.0,6.0,0
+2,Parma,Corvi,P,6.0,4.0,2
 2,Parma,Cremaschi,C,5.5,5.5,0
+2,Parma,Delprato,D,6.0,5.5,0
+2,Parma,Drobnic,D,5.5,5.5,0
+2,Parma,Keita M.,C,5.0,5.0,0
 2,Parma,Konate A.,C,4.5,4.0,0
-2,Parma,Tourè E.,A,5.5,5.5,0
-2,Parma,Romero D.,A,6.5,6.5,0
 2,Parma,Lontani,A,6.0,6.0,0
-2,Roma,Svilar,P,6.5,7.5,0
-2,Roma,Mancini,D,6.5,7.5,0
-2,Roma,Hermoso,D,6.5,6.5,0
-2,Roma,Molina N.,D,6.0,6.0,0
-2,Roma,Ghilardi,D,7.0,7.0,0
-2,Roma,Wesley,D,7.0,8.0,0
-2,Roma,Lulli,D,6.5,6.5,0
-2,Roma,Cristante,C,6.5,6.5,0
-2,Roma,Konè M.,C,7.0,7.0,0
-2,Roma,Pisilli,C,6.5,6.5,0
-2,Roma,Mora,C,7.0,10.0,0
-2,Roma,Dybala,A,7.0,7.0,0
-2,Roma,Malen,A,8.0,13.5,0
-2,Roma,Soulè,A,7.0,10.0,0
+2,Parma,Ordonez C.,C,6.0,6.0,0
+2,Parma,Romero D.,A,6.5,6.5,0
+2,Parma,Tourè E.,A,5.5,5.5,0
+2,Parma,Troilo,D,5.0,4.5,0
+2,Parma,Valeri,D,6.0,6.0,0
 2,Roma,Castro S.,A,6.0,6.0,0
-2,Sassuolo,Muric,P,6.5,5.5,1
-2,Sassuolo,Doig,D,6.0,6.0,0
-2,Sassuolo,Idzes,D,6.0,6.0,0
-2,Sassuolo,Obrador,D,6.0,6.0,0
-2,Sassuolo,Leysen F.,D,6.5,7.5,0
-2,Sassuolo,Cinquegrano,D,6.0,6.0,0
-2,Sassuolo,Matic,C,6.0,5.5,0
-2,Sassuolo,Volpato,C,7.0,9.5,0
-2,Sassuolo,Thorstvedt,C,6.0,6.0,0
+2,Roma,Cristante,C,6.5,6.5,0
+2,Roma,Dybala,A,7.0,7.0,0
+2,Roma,Ghilardi,D,7.0,7.0,0
+2,Roma,Hermoso,D,6.5,6.5,0
+2,Roma,Konè M.,C,7.0,7.0,0
+2,Roma,Lulli,D,6.5,6.5,0
+2,Roma,Malen,A,8.0,13.5,0
+2,Roma,Mancini,D,6.5,7.5,0
+2,Roma,Molina N.,D,6.0,6.0,0
+2,Roma,Mora,C,7.0,10.0,0
+2,Roma,Pisilli,C,6.5,6.5,0
+2,Roma,Soulè,A,7.0,10.0,0
+2,Roma,Svilar,P,6.5,7.5,0
+2,Roma,Wesley,D,7.0,8.0,0
 2,Sassuolo,Adzic,C,6.5,7.5,0
-2,Sassuolo,Dominguez B.,C,5.5,5.5,0
 2,Sassuolo,Bakola,C,6.0,6.0,0
 2,Sassuolo,Berardi,A,7.0,10.0,0
-2,Sassuolo,Laurientè,A,6.5,6.0,0
 2,Sassuolo,Bowie,A,5.5,5.5,0
-2,Torino,Mascardi,P,5.5,3.5,2
-2,Torino,Ismajli,D,6.0,6.0,0
-2,Torino,Comuzzo,D,6.5,9.5,0
-2,Torino,Coco,D,6.0,6.0,0
-2,Torino,Fortini,D,6.0,6.0,0
-2,Torino,Comert,D,6.0,6.0,0
-2,Torino,Vlasic,C,5.5,5.5,0
-2,Torino,Ilkhan,C,5.5,5.5,0
-2,Torino,Gineitis,C,5.5,5.0,0
-2,Torino,Cacciamani,C,6.5,7.5,0
+2,Sassuolo,Cinquegrano,D,6.0,6.0,0
+2,Sassuolo,Doig,D,6.0,6.0,0
+2,Sassuolo,Dominguez B.,C,5.5,5.5,0
+2,Sassuolo,Idzes,D,6.0,6.0,0
+2,Sassuolo,Laurientè,A,6.5,6.0,0
+2,Sassuolo,Leysen F.,D,6.5,7.5,0
+2,Sassuolo,Matic,C,6.0,5.5,0
+2,Sassuolo,Muric,P,6.5,5.5,1
+2,Sassuolo,Obrador,D,6.0,6.0,0
+2,Sassuolo,Thorstvedt,C,6.0,6.0,0
+2,Sassuolo,Volpato,C,7.0,9.5,0
 2,Torino,Aboukhlal,C,5.5,5.5,0
-2,Torino,Fitz-Jim,C,6.0,6.0,0
-2,Torino,Simeone,A,5.5,5.5,0
 2,Torino,Adams C.,A,6.0,6.0,0
+2,Torino,Cacciamani,C,6.5,7.5,0
+2,Torino,Coco,D,6.0,6.0,0
+2,Torino,Comert,D,6.0,6.0,0
+2,Torino,Comuzzo,D,6.5,9.5,0
+2,Torino,Fitz-Jim,C,6.0,6.0,0
+2,Torino,Fortini,D,6.0,6.0,0
+2,Torino,Gineitis,C,5.5,5.0,0
+2,Torino,Ilkhan,C,5.5,5.5,0
+2,Torino,Ismajli,D,6.0,6.0,0
 2,Torino,Kulenovic,A,5.5,5.5,0
-2,Udinese,Okoye,P,6.0,4.0,2
-2,Udinese,Vojvoda,D,6.5,6.5,0
-2,Udinese,Kamara H.,D,7.0,10.0,0
-2,Udinese,Bertola,D,6.0,6.0,0
-2,Udinese,Ebosse,D,5.5,5.5,0
+2,Torino,Mascardi,P,5.5,3.5,2
+2,Torino,Simeone,A,5.5,5.5,0
+2,Torino,Vlasic,C,5.5,5.5,0
 2,Udinese,Abankwah,D,6.5,6.5,0
-2,Udinese,Solet,D,6.0,6.0,0
-2,Udinese,Zarraga,C,6.0,6.0,0
-2,Udinese,Karlstrom,C,6.5,6.5,0
-2,Udinese,Ekkelenkamp,C,7.5,10.5,0
-2,Udinese,Unai Gomez,C,5.5,5.5,0
-2,Udinese,Piotrowski,C,6.5,9.5,0
-2,Udinese,Miller L.,C,6.0,6.0,0
+2,Udinese,Bertola,D,6.0,6.0,0
 2,Udinese,Davis K.,A,6.5,6.5,0
+2,Udinese,Ebosse,D,5.5,5.5,0
+2,Udinese,Ekkelenkamp,C,7.5,10.5,0
 2,Udinese,Gueye,A,6.0,6.0,0
-2,Venezia,Stankovic F.,P,6.5,4.5,2
-2,Venezia,Correia T.,D,6.0,6.0,0
-2,Venezia,Haps,D,6.5,6.0,0
-2,Venezia,Hainaut,D,6.0,6.0,0
-2,Venezia,Schingtienne,D,6.0,5.5,0
-2,Venezia,Bella-Kotchap,D,5.0,5.0,0
-2,Venezia,Franjic,D,6.0,6.0,0
-2,Venezia,Halhal,D,5.0,3.0,0
-2,Venezia,Sohm,C,6.0,6.0,0
-2,Venezia,Busio,C,5.5,5.5,0
-2,Venezia,Basic,C,6.0,6.0,0
-2,Venezia,Perez K.,C,6.0,5.5,0
-2,Venezia,Yeboah J.,A,6.5,6.5,0
+2,Udinese,Kamara H.,D,7.0,10.0,0
+2,Udinese,Karlstrom,C,6.5,6.5,0
+2,Udinese,Miller L.,C,6.0,6.0,0
+2,Udinese,Okoye,P,6.0,4.0,2
+2,Udinese,Piotrowski,C,6.5,9.5,0
+2,Udinese,Solet,D,6.0,6.0,0
+2,Udinese,Unai Gomez,C,5.5,5.5,0
+2,Udinese,Vojvoda,D,6.5,6.5,0
+2,Udinese,Zarraga,C,6.0,6.0,0
 2,Venezia,Adams A.,A,5.5,5.5,0
-3,Atalanta,Carnesecchi,P,7.0,5.0,2
-3,Atalanta,Zappacosta,D,5.5,5.5,0
-3,Atalanta,Kolasinac,D,6.5,6.5,0
+2,Venezia,Basic,C,6.0,6.0,0
+2,Venezia,Bella-Kotchap,D,5.0,5.0,0
+2,Venezia,Busio,C,5.5,5.5,0
+2,Venezia,Correia T.,D,6.0,6.0,0
+2,Venezia,Franjic,D,6.0,6.0,0
+2,Venezia,Hainaut,D,6.0,6.0,0
+2,Venezia,Halhal,D,5.0,3.0,0
+2,Venezia,Haps,D,6.5,6.0,0
+2,Venezia,Perez K.,C,6.0,5.5,0
+2,Venezia,Schingtienne,D,6.0,5.5,0
+2,Venezia,Sohm,C,6.0,6.0,0
+2,Venezia,Stankovic F.,P,6.5,4.5,2
+2,Venezia,Yeboah J.,A,6.5,6.5,0
 3,Atalanta,Bellanova,D,5.5,5.0,0
-3,Atalanta,Scalvini,D,6.5,6.5,0
-3,Atalanta,Kossounou,D,5.5,5.5,0
-3,Atalanta,Pasalic,C,5.5,5.5,0
-3,Atalanta,Gaetano,C,5.5,4.5,0
-3,Atalanta,Elmas,C,5.5,5.5,0
-3,Atalanta,Samardzic,C,6.0,6.0,0
-3,Atalanta,Zalewski,C,5.5,5.5,0
-3,Atalanta,Ederson D.S.,C,7.0,10.0,0
-3,Atalanta,Scamacca,A,6.0,6.0,0
+3,Atalanta,Carnesecchi,P,7.0,5.0,2
 3,Atalanta,De Ketelaere,A,6.0,6.0,0
+3,Atalanta,Ederson D.S.,C,7.0,10.0,0
+3,Atalanta,Elmas,C,5.5,5.5,0
+3,Atalanta,Gaetano,C,5.5,4.5,0
+3,Atalanta,Kolasinac,D,6.5,6.5,0
+3,Atalanta,Kossounou,D,5.5,5.5,0
 3,Atalanta,Krstovic,A,5.0,5.0,0
-3,Bologna,Skorupski,P,6.5,4.5,2
-3,Bologna,Miranda J.,D,6.5,7.5,0
-3,Bologna,Theate,D,5.5,5.5,0
-3,Bologna,Holm,D,6.0,5.5,0
-3,Bologna,Heggem,D,5.0,5.0,0
+3,Atalanta,Pasalic,C,5.5,5.5,0
+3,Atalanta,Samardzic,C,6.0,6.0,0
+3,Atalanta,Scalvini,D,6.5,6.5,0
+3,Atalanta,Scamacca,A,6.0,6.0,0
+3,Atalanta,Zalewski,C,5.5,5.5,0
+3,Atalanta,Zappacosta,D,5.5,5.5,0
 3,Bologna,Alhassane,D,5.5,5.5,0
 3,Bologna,Bernardeschi,C,6.0,6.0,0
-3,Bologna,Odgaard,C,5.5,5.5,0
 3,Bologna,Cambiaghi,C,6.0,6.0,0
-3,Bologna,Pobega,C,6.0,6.0,0
-3,Bologna,Ferguson,C,6.0,6.0,0
-3,Bologna,Moro N.,C,5.5,5.5,0
-3,Bologna,Libra,C,6.0,6.0,0
-3,Bologna,Piccoli,A,6.5,9.5,0
 3,Bologna,Dovbyk,A,7.0,9.5,0
-3,Cagliari,Caprile,P,6.0,7.0,0
-3,Cagliari,Obert,D,6.5,6.5,0
-3,Cagliari,Rodriguez Ju.,D,6.0,6.0,0
-3,Cagliari,Zè Pedro,D,6.5,6.5,0
-3,Cagliari,Kofler,D,6.0,6.0,0
-3,Cagliari,Gagliardini,C,5.5,5.5,0
-3,Cagliari,Deiola,C,6.5,6.0,0
-3,Cagliari,Winks,C,6.5,6.5,0
+3,Bologna,Ferguson,C,6.0,6.0,0
+3,Bologna,Heggem,D,5.0,5.0,0
+3,Bologna,Holm,D,6.0,5.5,0
+3,Bologna,Libra,C,6.0,6.0,0
+3,Bologna,Miranda J.,D,6.5,7.5,0
+3,Bologna,Moro N.,C,5.5,5.5,0
+3,Bologna,Odgaard,C,5.5,5.5,0
+3,Bologna,Piccoli,A,6.5,9.5,0
+3,Bologna,Pobega,C,6.0,6.0,0
+3,Bologna,Skorupski,P,6.5,4.5,2
+3,Bologna,Theate,D,5.5,5.5,0
 3,Cagliari,Adopo,C,6.5,6.5,0
-3,Cagliari,Fazzini,C,7.0,8.0,0
+3,Cagliari,Caprile,P,6.0,7.0,0
+3,Cagliari,Deiola,C,6.5,6.0,0
 3,Cagliari,Fadera,C,6.0,6.0,0
-3,Cagliari,Romano,C,6.5,6.5,0
+3,Cagliari,Fazzini,C,7.0,8.0,0
+3,Cagliari,Gagliardini,C,5.5,5.5,0
+3,Cagliari,Kofler,D,6.0,6.0,0
 3,Cagliari,Maldini,A,7.0,10.0,0
 3,Cagliari,Mendy P.,A,6.5,6.5,0
+3,Cagliari,Obert,D,6.5,6.5,0
+3,Cagliari,Rodriguez Ju.,D,6.0,6.0,0
+3,Cagliari,Romano,C,6.5,6.5,0
 3,Cagliari,Sugamele,A,6.5,6.5,0
+3,Cagliari,Winks,C,6.5,6.5,0
+3,Cagliari,Zè Pedro,D,6.5,6.5,0
+3,Como,Baturina,C,7.0,9.5,0
 3,Como,Butez,P,6.0,5.0,1
+3,Como,Caqueret,C,6.5,6.5,0
 3,Como,Chalobah T.,D,6.0,6.0,0
 3,Como,Couto,D,7.0,8.0,0
-3,Como,Valle,D,7.0,8.0,0
-3,Como,Ramon,D,6.0,6.0,0
-3,Como,Caqueret,C,6.5,6.5,0
 3,Como,Da Cunha,C,6.5,6.5,0
-3,Como,Perrone,C,6.5,6.5,0
-3,Como,Paz N.,C,7.0,10.0,0
-3,Como,Baturina,C,7.0,9.5,0
-3,Como,Kean,A,6.5,7.5,0
 3,Como,Diao,A,7.5,13.5,0
 3,Como,Douvikas,A,5.5,5.5,0
+3,Como,Kean,A,6.5,7.5,0
+3,Como,Paz N.,C,7.0,10.0,0
+3,Como,Perrone,C,6.5,6.5,0
+3,Como,Ramon,D,6.0,6.0,0
+3,Como,Valle,D,7.0,8.0,0
+3,Fiorentina,Atta,C,6.0,6.0,0
+3,Fiorentina,Beto,A,5.5,5.5,0
+3,Fiorentina,Brescianini,C,6.0,6.0,0
 3,Fiorentina,De Gea,P,6.0,4.0,2
 3,Fiorentina,Dragusin,D,5.5,6.5,0
-3,Fiorentina,Joao Mario,D,5.5,5.5,0
-3,Fiorentina,Valdepenas,D,5.0,5.0,0
-3,Fiorentina,Viery,D,5.5,5.5,0
 3,Fiorentina,Fagioli,C,5.5,5.5,0
-3,Fiorentina,Brescianini,C,6.0,6.0,0
+3,Fiorentina,Gnonto,A,5.5,5.5,0
+3,Fiorentina,Joao Mario,D,5.5,5.5,0
+3,Fiorentina,Mastantuono,C,5.5,5.5,0
 3,Fiorentina,Ndour,C,5.5,5.5,0
 3,Fiorentina,Njie,C,6.0,6.0,0
-3,Fiorentina,Atta,C,6.0,6.0,0
-3,Fiorentina,Mastantuono,C,5.5,5.5,0
 3,Fiorentina,Oulai,C,6.0,6.0,0
-3,Fiorentina,Beto,A,5.5,5.5,0
 3,Fiorentina,Pellegrino M.,A,6.5,9.5,0
-3,Fiorentina,Gnonto,A,5.5,5.5,0
-3,Frosinone,Palmisani,P,6.0,4.0,2
-3,Frosinone,Cittadini,D,6.0,6.0,0
-3,Frosinone,Oyono A.,D,7.0,7.5,0
-3,Frosinone,Calvani,D,6.5,6.5,0
+3,Fiorentina,Valdepenas,D,5.0,5.0,0
+3,Fiorentina,Viery,D,5.5,5.5,0
 3,Frosinone,Bracaglia,D,6.0,6.0,0
-3,Frosinone,Fini ,C,6.0,6.0,0
-3,Frosinone,Masini,C,6.5,7.5,0
+3,Frosinone,Calvani,D,6.5,6.5,0
 3,Frosinone,Calò,C,6.5,6.5,0
 3,Frosinone,Cichella,C,6.0,6.0,0
-3,Frosinone,Schmid,C,6.0,5.5,0
-3,Frosinone,Raimondo,A,7.5,13.5,0
-3,Frosinone,Kvernadze,A,7.0,10.0,0
+3,Frosinone,Cittadini,D,6.0,6.0,0
+3,Frosinone,Fini,C,6.0,6.0,0
 3,Frosinone,Ghedjemis,A,6.0,6.0,0
+3,Frosinone,Kvernadze,A,7.0,10.0,0
+3,Frosinone,Masini,C,6.5,7.5,0
+3,Frosinone,Oyono A.,D,7.0,7.5,0
+3,Frosinone,Palmisani,P,6.0,4.0,2
+3,Frosinone,Raimondo,A,7.5,13.5,0
+3,Frosinone,Schmid,C,6.0,5.5,0
+3,Genoa,Amorim,C,5.5,5.5,0
+3,Genoa,Baldanzi,C,6.0,6.0,0
 3,Genoa,Bijlow,P,5.5,1.5,4
-3,Genoa,Sabelli,D,5.0,5.0,0
-3,Genoa,Vasquez,D,5.0,5.0,0
-3,Genoa,Ostigard,D,4.5,4.0,0
+3,Genoa,Colombo,A,6.5,7.5,0
 3,Genoa,Ehizibue,D,5.5,5.5,0
+3,Genoa,Ellertsson,C,5.5,5.5,0
+3,Genoa,Frendrup,C,5.0,5.0,0
 3,Genoa,Marcandalli,D,4.5,4.5,0
 3,Genoa,Messias,C,6.0,6.0,0
-3,Genoa,Frendrup,C,5.0,5.0,0
-3,Genoa,Baldanzi,C,6.0,6.0,0
-3,Genoa,Sow,C,5.5,5.0,0
-3,Genoa,Ellertsson,C,5.5,5.5,0
-3,Genoa,Amorim,C,5.5,5.5,0
-3,Genoa,Colombo,A,6.5,7.5,0
-3,Genoa,Vitinha O.,A,5.5,5.5,0
 3,Genoa,Osmajic,A,6.5,9.5,0
-3,Inter,Martinez Jo.,P,6.5,4.5,2
-3,Inter,Dimarco,D,6.5,7.5,0
-3,Inter,Bastoni,D,5.5,5.5,0
+3,Genoa,Ostigard,D,4.5,4.0,0
+3,Genoa,Sabelli,D,5.0,5.0,0
+3,Genoa,Sow,C,5.5,5.0,0
+3,Genoa,Vasquez,D,5.0,5.0,0
+3,Genoa,Vitinha O.,A,5.5,5.5,0
 3,Inter,Akanji,D,6.5,7.5,0
-3,Inter,Carlos Augusto,D,6.5,7.5,0
-3,Inter,Bisseck,D,6.5,6.5,0
-3,Inter,Zielinski,C,6.5,6.5,0
 3,Inter,Barella,C,5.5,5.5,0
+3,Inter,Bastoni,D,5.5,5.5,0
+3,Inter,Bisseck,D,6.5,6.5,0
 3,Inter,Calhanoglu,C,6.0,6.0,0
-3,Inter,Jones C.,C,6.0,6.0,0
+3,Inter,Carlos Augusto,D,6.5,7.5,0
+3,Inter,Dimarco,D,6.5,7.5,0
 3,Inter,Diouf,C,6.0,6.0,0
-3,Inter,Sucic P.,C,5.5,5.5,0
-3,Inter,Martinez L.,A,7.5,13.0,0
-3,Inter,Thuram,A,7.0,10.0,0
 3,Inter,Esposito F.P.,A,6.0,6.0,0
-3,Juventus,Vicario,P,6.0,5.0,1
-3,Juventus,Bremer,D,6.0,6.0,0
-3,Juventus,Celik,D,5.5,5.5,0
-3,Juventus,Kalulu,D,6.5,6.5,0
-3,Juventus,Gatti,D,7.0,9.5,0
-3,Juventus,Lucumì,D,6.5,6.5,0
-3,Juventus,Locatelli,C,5.5,5.5,0
-3,Juventus,Gonzalez N.,C,6.5,6.5,0
-3,Juventus,Douglas Luiz,C,5.5,5.5,0
-3,Juventus,Koopmeiners,C,6.5,7.5,0
-3,Juventus,Conceicao,C,6.5,6.5,0
+3,Inter,Jones C.,C,6.0,6.0,0
+3,Inter,Martinez Jo.,P,6.5,4.5,2
+3,Inter,Martinez L.,A,7.5,13.0,0
+3,Inter,Sucic P.,C,5.5,5.5,0
+3,Inter,Thuram,A,7.0,10.0,0
+3,Inter,Zielinski,C,6.5,6.5,0
 3,Juventus,Alajbegovic,C,5.5,5.5,0
 3,Juventus,Boga,A,5.5,5.5,0
+3,Juventus,Bremer,D,6.0,6.0,0
+3,Juventus,Celik,D,5.5,5.5,0
+3,Juventus,Conceicao,C,6.5,6.5,0
+3,Juventus,Douglas Luiz,C,5.5,5.5,0
+3,Juventus,Gatti,D,7.0,9.5,0
+3,Juventus,Gonzalez N.,C,6.5,6.5,0
+3,Juventus,Kalulu,D,6.5,6.5,0
 3,Juventus,Kolo Muani,A,4.5,4.5,0
+3,Juventus,Koopmeiners,C,6.5,7.5,0
+3,Juventus,Locatelli,C,5.5,5.5,0
+3,Juventus,Lucumì,D,6.5,6.5,0
+3,Juventus,Vicario,P,6.0,5.0,1
 3,Juventus,Woltemade,A,6.0,6.0,0
-3,Lazio,Mandas,P,6.5,5.5,1
-3,Lazio,Tavares N.,D,6.5,6.5,0
-3,Lazio,Doekhi,D,6.5,7.5,0
-3,Lazio,Provstgaard,D,5.5,5.5,0
-3,Lazio,Floriani Mussolini,D,5.5,5.5,0
-3,Lazio,Zaccagni,C,6.5,7.5,0
-3,Lazio,Frattesi,C,7.0,10.0,0
-3,Lazio,Cancellieri,C,6.0,6.0,0
-3,Lazio,Gudmundsson A.,C,7.0,10.0,0
 3,Lazio,Belahyane,C,6.5,6.5,0
+3,Lazio,Cancellieri,C,6.0,6.0,0
+3,Lazio,Doekhi,D,6.5,7.5,0
+3,Lazio,Floriani Mussolini,D,5.5,5.5,0
+3,Lazio,Frattesi,C,7.0,10.0,0
+3,Lazio,Gudmundsson A.,C,7.0,10.0,0
 3,Lazio,Isaksen,C,5.5,5.0,0
-3,Lazio,Taylor K.,C,6.0,6.0,0
-3,Lazio,Pinamonti,A,5.0,5.0,0
+3,Lazio,Mandas,P,6.5,5.5,1
 3,Lazio,Noslin,A,6.0,6.0,0
+3,Lazio,Pinamonti,A,5.0,5.0,0
+3,Lazio,Provstgaard,D,5.5,5.5,0
+3,Lazio,Tavares N.,D,6.5,6.5,0
+3,Lazio,Taylor K.,C,6.0,6.0,0
+3,Lazio,Zaccagni,C,6.5,7.5,0
+3,Lecce,Coulibaly L.,C,6.0,6.0,0
 3,Lecce,Falcone,P,6.5,5.0,1
+3,Lecce,Fatah,A,5.5,5.5,0
 3,Lecce,Gallo,D,5.5,5.5,0
 3,Lecce,Gaspar K.,D,5.0,4.5,0
-3,Lecce,Tiago Gabriel,D,5.0,5.0,0
-3,Lecce,Veiga D.,D,5.5,5.5,0
-3,Lecce,Siebert,D,5.5,5.0,0
 3,Lecce,Ilic,C,5.0,5.0,0
 3,Lecce,Maleh,C,5.5,5.5,0
-3,Lecce,Coulibaly L.,C,6.0,6.0,0
-3,Lecce,Pierotti,C,5.5,5.5,0
-3,Lecce,Ngom,C,5.5,5.5,0
 3,Lecce,Monteiro J.,C,5.5,5.5,0
 3,Lecce,N'Dri,A,6.0,6.0,0
+3,Lecce,Ngom,C,5.5,5.5,0
+3,Lecce,Pierotti,C,5.5,5.5,0
+3,Lecce,Siebert,D,5.5,5.0,0
 3,Lecce,Stulic,A,5.5,5.5,0
-3,Lecce,Fatah,A,5.5,5.5,0
-3,Milan,Maignan,P,6.0,5.0,1
-3,Milan,Pavlovic,D,6.0,6.0,0
-3,Milan,Estupinan,D,6.0,5.5,0
-3,Milan,De Winter,D,6.5,6.0,0
-3,Milan,Gila,D,6.5,6.5,0
-3,Milan,Rabiot,C,5.0,5.0,0
-3,Milan,Modric,C,6.0,6.0,0
-3,Milan,Loftus-Cheek,C,5.5,5.5,0
+3,Lecce,Tiago Gabriel,D,5.0,5.0,0
+3,Lecce,Veiga D.,D,5.5,5.5,0
 3,Milan,Chukwueze,C,6.5,7.5,0
-3,Milan,Saelemaekers,C,5.5,5.5,0
-3,Milan,Musah,C,6.0,6.0,0
-3,Milan,Moreira,C,5.0,5.0,0
 3,Milan,Cissè A.,C,7.0,9.5,0
+3,Milan,De Winter,D,6.5,6.0,0
+3,Milan,Estupinan,D,6.0,5.5,0
+3,Milan,Gila,D,6.5,6.5,0
+3,Milan,Loftus-Cheek,C,5.5,5.5,0
+3,Milan,Maignan,P,6.0,5.0,1
+3,Milan,Modric,C,6.0,6.0,0
+3,Milan,Moreira,C,5.0,5.0,0
+3,Milan,Musah,C,6.0,6.0,0
+3,Milan,Pavlovic,D,6.0,6.0,0
+3,Milan,Rabiot,C,5.0,5.0,0
 3,Milan,Ramos G.,A,5.0,5.0,0
-3,Monza,Thiam,P,6.0,5.0,1
-3,Monza,Carboni A.,D,6.0,6.0,0
+3,Milan,Saelemaekers,C,5.5,5.5,0
+3,Monza,Akinsanmiro,C,6.0,6.0,0
 3,Monza,Birindelli,D,6.0,6.0,0
-3,Monza,Lucchesi,D,6.5,6.5,0
-3,Monza,Kouadio,D,6.0,6.0,0
-3,Monza,Mangas,D,6.0,7.0,0
+3,Monza,Carboni A.,D,6.0,6.0,0
+3,Monza,Colombo L.,C,5.5,5.0,0
 3,Monza,Colpani,C,6.0,6.0,0
 3,Monza,Folorunsho,C,5.5,5.0,0
 3,Monza,Forson O.,C,5.5,5.5,0
-3,Monza,Akinsanmiro,C,6.0,6.0,0
-3,Monza,Colombo L.,C,5.5,5.0,0
+3,Monza,Kouadio,D,6.0,6.0,0
+3,Monza,Lucchesi,D,6.5,6.5,0
+3,Monza,Mangas,D,6.0,7.0,0
 3,Monza,Mota,A,6.0,6.0,0
 3,Monza,Robinson J.,A,7.0,10.0,0
-3,Napoli,Meret,P,7.0,4.0,3
-3,Napoli,Spinazzola,D,5.5,5.5,0
-3,Napoli,Di Lorenzo,D,6.0,7.0,0
-3,Napoli,Rrahmani,D,5.5,5.5,0
+3,Monza,Thiam,P,6.0,5.0,1
 3,Napoli,Badiashile,D,5.0,5.0,0
-3,Napoli,Marin R.,D,5.5,5.0,0
-3,Napoli,Politano,C,6.5,9.5,0
 3,Napoli,De Bruyne,C,6.0,6.0,0
-3,Napoli,Zambo Anguissa,C,5.5,5.5,0
-3,Napoli,Lobotka,C,6.5,6.5,0
-3,Napoli,Vergara,C,5.5,5.0,0
+3,Napoli,Di Lorenzo,D,6.0,7.0,0
 3,Napoli,Hojlund,A,7.0,10.0,0
+3,Napoli,Lobotka,C,6.5,6.5,0
 3,Napoli,Lucca,A,5.5,5.5,0
+3,Napoli,Marin R.,D,5.5,5.0,0
+3,Napoli,Meret,P,7.0,4.0,3
 3,Napoli,Neres,A,5.5,5.5,0
+3,Napoli,Politano,C,6.5,9.5,0
+3,Napoli,Rrahmani,D,5.5,5.5,0
 3,Napoli,Santos A.,A,6.0,6.0,0
-3,Parma,Corvi,P,7.0,6.0,1
-3,Parma,Diego Carlos,D,5.5,5.5,0
-3,Parma,Valenti,D,6.0,6.0,0
-3,Parma,Valeri,D,6.5,6.5,0
-3,Parma,Delprato,D,6.0,6.0,0
-3,Parma,Troilo,D,6.0,6.0,0
-3,Parma,Britschgi,D,6.0,6.0,0
-3,Parma,Fabbian,C,5.5,5.5,0
+3,Napoli,Spinazzola,D,5.5,5.5,0
+3,Napoli,Vergara,C,5.5,5.0,0
+3,Napoli,Zambo Anguissa,C,5.5,5.5,0
 3,Parma,Almqvist,C,5.5,5.0,0
+3,Parma,Britschgi,D,6.0,6.0,0
+3,Parma,Corvi,P,7.0,6.0,1
+3,Parma,Delprato,D,6.0,6.0,0
+3,Parma,Diego Carlos,D,5.5,5.5,0
+3,Parma,Fabbian,C,5.5,5.5,0
+3,Parma,Frigan,A,5.5,5.5,0
 3,Parma,Keita M.,C,6.0,5.5,0
+3,Parma,Lontani,A,7.0,10.0,0
 3,Parma,Ordonez C.,C,5.5,5.5,0
+3,Parma,Romero D.,A,5.5,5.5,0
 3,Parma,Sierro,C,6.0,6.0,0
 3,Parma,Tourè E.,A,6.0,6.0,0
-3,Parma,Frigan,A,5.5,5.5,0
-3,Parma,Romero D.,A,5.5,5.5,0
-3,Parma,Lontani,A,7.0,10.0,0
-3,Roma,Svilar,P,6.0,5.0,1
-3,Roma,Mancini,D,5.0,5.0,0
-3,Roma,N'Dicka,D,5.5,5.5,0
+3,Parma,Troilo,D,6.0,6.0,0
+3,Parma,Valenti,D,6.0,6.0,0
+3,Parma,Valeri,D,6.5,6.5,0
 3,Roma,Balerdi,D,6.5,6.5,0
-3,Roma,Hermoso,D,7.0,10.0,0
-3,Roma,Molina N.,D,6.0,6.0,0
-3,Roma,Ghilardi,D,6.0,6.0,0
-3,Roma,Wesley,D,7.0,7.0,0
-3,Roma,Lulli,D,6.0,6.0,0
-3,Roma,Cristante,C,6.0,6.0,0
-3,Roma,Konè M.,C,6.0,6.0,0
-3,Roma,Mora,C,6.0,6.0,0
-3,Roma,Dybala,A,7.0,8.0,0
-3,Roma,Malen,A,6.0,6.0,0
-3,Roma,Soulè,A,7.5,11.5,0
 3,Roma,Castro S.,A,6.5,6.5,0
-3,Sassuolo,Muric,P,5.5,3.5,2
-3,Sassuolo,Doig,D,6.5,9.5,0
-3,Sassuolo,Idzes,D,6.0,5.5,0
-3,Sassuolo,Leysen F.,D,6.5,6.5,0
-3,Sassuolo,Cinquegrano,D,6.5,7.5,0
-3,Sassuolo,Matic,C,6.5,6.5,0
-3,Sassuolo,Volpato,C,6.5,6.5,0
-3,Sassuolo,Thorstvedt,C,6.0,6.0,0
-3,Sassuolo,Sulemana I.,C,6.0,6.0,0
-3,Sassuolo,Lipani,C,6.0,6.0,0
+3,Roma,Cristante,C,6.0,6.0,0
+3,Roma,Dybala,A,7.0,8.0,0
+3,Roma,Ghilardi,D,6.0,6.0,0
+3,Roma,Hermoso,D,7.0,10.0,0
+3,Roma,Konè M.,C,6.0,6.0,0
+3,Roma,Lulli,D,6.0,6.0,0
+3,Roma,Malen,A,6.0,6.0,0
+3,Roma,Mancini,D,5.0,5.0,0
+3,Roma,Molina N.,D,6.0,6.0,0
+3,Roma,Mora,C,6.0,6.0,0
+3,Roma,N'Dicka,D,5.5,5.5,0
+3,Roma,Soulè,A,7.5,11.5,0
+3,Roma,Svilar,P,6.0,5.0,1
+3,Roma,Wesley,D,7.0,7.0,0
 3,Sassuolo,Adzic,C,7.0,10.0,0
 3,Sassuolo,Berardi,A,6.5,6.5,0
-3,Sassuolo,Laurientè,A,6.5,6.5,0
 3,Sassuolo,Bowie,A,7.0,7.0,0
-3,Torino,Perri,P,5.5,4.5,1
-3,Torino,Ismajli,D,6.0,6.0,0
-3,Torino,Patterson,D,6.0,6.0,0
-3,Torino,Comuzzo,D,6.0,6.0,0
-3,Torino,Coco,D,6.0,6.0,0
-3,Torino,Fortini,D,6.5,6.5,0
-3,Torino,Belghali,D,6.5,7.5,0
-3,Torino,Comert,D,6.5,7.5,0
-3,Torino,Mandragora,C,7.5,10.5,0
-3,Torino,Vlasic,C,5.5,5.5,0
-3,Torino,Gineitis,C,5.5,5.5,0
-3,Torino,Cacciamani,C,6.5,6.5,0
-3,Torino,Fitz-Jim,C,6.5,6.5,0
-3,Torino,Braganca,C,6.0,6.0,0
-3,Torino,Simeone,A,6.0,6.0,0
+3,Sassuolo,Cinquegrano,D,6.5,7.5,0
+3,Sassuolo,Doig,D,6.5,9.5,0
+3,Sassuolo,Idzes,D,6.0,5.5,0
+3,Sassuolo,Laurientè,A,6.5,6.5,0
+3,Sassuolo,Leysen F.,D,6.5,6.5,0
+3,Sassuolo,Lipani,C,6.0,6.0,0
+3,Sassuolo,Matic,C,6.5,6.5,0
+3,Sassuolo,Muric,P,5.5,3.5,2
+3,Sassuolo,Sulemana I.,C,6.0,6.0,0
+3,Sassuolo,Thorstvedt,C,6.0,6.0,0
+3,Sassuolo,Volpato,C,6.5,6.5,0
 3,Torino,Adams C.,A,7.0,10.0,0
-3,Udinese,Okoye,P,6.0,4.0,2
-3,Udinese,Kabasele,D,5.5,5.5,0
-3,Udinese,Vojvoda,D,4.5,4.5,0
-3,Udinese,Kamara H.,D,6.5,6.5,0
-3,Udinese,Ebosse,D,6.0,6.0,0
+3,Torino,Belghali,D,6.5,7.5,0
+3,Torino,Braganca,C,6.0,6.0,0
+3,Torino,Cacciamani,C,6.5,6.5,0
+3,Torino,Coco,D,6.0,6.0,0
+3,Torino,Comert,D,6.5,7.5,0
+3,Torino,Comuzzo,D,6.0,6.0,0
+3,Torino,Fitz-Jim,C,6.5,6.5,0
+3,Torino,Fortini,D,6.5,6.5,0
+3,Torino,Gineitis,C,5.5,5.5,0
+3,Torino,Ismajli,D,6.0,6.0,0
+3,Torino,Mandragora,C,7.5,10.5,0
+3,Torino,Patterson,D,6.0,6.0,0
+3,Torino,Perri,P,5.5,4.5,1
+3,Torino,Simeone,A,6.0,6.0,0
+3,Torino,Vlasic,C,5.5,5.5,0
 3,Udinese,Abankwah,D,6.0,6.0,0
-3,Udinese,Solet,D,6.0,6.0,0
-3,Udinese,Zarraga,C,5.5,5.5,0
-3,Udinese,Karlstrom,C,7.0,9.5,0
-3,Udinese,Ekkelenkamp,C,5.5,5.5,0
-3,Udinese,Unai Gomez,C,5.5,5.5,0
-3,Udinese,Miller L.,C,6.0,5.5,0
-3,Udinese,Davis K.,A,6.5,7.5,0
 3,Udinese,Bayo V.,A,5.5,5.0,0
-3,Venezia,Stankovic F.,P,6.0,3.0,3
-3,Venezia,Haps,D,5.5,5.5,0
-3,Venezia,Sagrado,D,7.0,10.0,0
-3,Venezia,Hainaut,D,6.5,7.5,0
-3,Venezia,Moreno M.,D,5.5,5.0,0
-3,Venezia,Schingtienne,D,4.5,4.5,0
-3,Venezia,Halhal,D,4.5,4.0,0
-3,Venezia,Sohm,C,5.5,5.0,0
-3,Venezia,Busio,C,6.5,7.0,0
-3,Venezia,Perez K.,C,6.0,6.0,0
-3,Venezia,Fernandez T.,C,6.0,6.0,0
-3,Venezia,Yeboah J.,A,7.0,10.0,0
-3,Venezia,Rrahmani Al.,A,5.5,5.5,0
-3,Venezia,Lauberbach,A,5.5,5.5,0
+3,Udinese,Davis K.,A,6.5,7.5,0
+3,Udinese,Ebosse,D,6.0,6.0,0
+3,Udinese,Ekkelenkamp,C,5.5,5.5,0
+3,Udinese,Kabasele,D,5.5,5.5,0
+3,Udinese,Kamara H.,D,6.5,6.5,0
+3,Udinese,Karlstrom,C,7.0,9.5,0
+3,Udinese,Miller L.,C,6.0,5.5,0
+3,Udinese,Okoye,P,6.0,4.0,2
+3,Udinese,Solet,D,6.0,6.0,0
+3,Udinese,Unai Gomez,C,5.5,5.5,0
+3,Udinese,Vojvoda,D,4.5,4.5,0
+3,Udinese,Zarraga,C,5.5,5.5,0
 3,Venezia,Adams A.,A,5.5,5.5,0
-4,Atalanta,Carnesecchi,P,6.5,4.5,2
-4,Atalanta,Kolasinac,D,4.5,4.5,0
+3,Venezia,Busio,C,6.5,7.0,0
+3,Venezia,Fernandez T.,C,6.0,6.0,0
+3,Venezia,Hainaut,D,6.5,7.5,0
+3,Venezia,Halhal,D,4.5,4.0,0
+3,Venezia,Haps,D,5.5,5.5,0
+3,Venezia,Lauberbach,A,5.5,5.5,0
+3,Venezia,Moreno M.,D,5.5,5.0,0
+3,Venezia,Perez K.,C,6.0,6.0,0
+3,Venezia,Rrahmani Al.,A,5.5,5.5,0
+3,Venezia,Sagrado,D,7.0,10.0,0
+3,Venezia,Schingtienne,D,4.5,4.5,0
+3,Venezia,Sohm,C,5.5,5.0,0
+3,Venezia,Stankovic F.,P,6.0,3.0,3
+3,Venezia,Yeboah J.,A,7.0,10.0,0
 4,Atalanta,Bellanova,D,5.5,5.5,0
-4,Atalanta,Scalvini,D,5.5,5.5,0
-4,Atalanta,Kossounou,D,5.0,5.0,0
 4,Atalanta,Bernasconi,D,6.0,6.0,0
-4,Atalanta,Kessiè,C,5.5,5.5,0
-4,Atalanta,Samardzic,C,5.0,5.0,0
-4,Atalanta,Ederson D.S.,C,5.5,5.5,0
-4,Atalanta,Rowe,C,5.5,5.5,0
-4,Atalanta,Scamacca,A,7.0,10.0,0
-4,Atalanta,Raspadori,A,6.0,6.0,0
+4,Atalanta,Carnesecchi,P,6.5,4.5,2
 4,Atalanta,De Ketelaere,A,5.0,5.0,0
+4,Atalanta,Ederson D.S.,C,5.5,5.5,0
+4,Atalanta,Kessiè,C,5.5,5.5,0
+4,Atalanta,Kolasinac,D,4.5,4.5,0
+4,Atalanta,Kossounou,D,5.0,5.0,0
 4,Atalanta,Krstovic,A,5.5,5.5,0
-4,Bologna,Pessina Mas.,P,6.0,5.0,1
-4,Bologna,Miranda J.,D,5.5,5.5,0
-4,Bologna,Theate,D,6.0,6.0,0
-4,Bologna,Holm,D,6.0,6.0,0
-4,Bologna,Heggem,D,6.5,6.5,0
-4,Bologna,Bernardeschi,C,6.0,6.0,0
-4,Bologna,Odgaard,C,5.5,5.5,0
-4,Bologna,Cambiaghi,C,5.5,5.5,0
-4,Bologna,Pobega,C,6.0,6.0,0
-4,Bologna,Ferguson,C,6.5,6.5,0
-4,Bologna,Moro N.,C,6.0,6.0,0
+4,Atalanta,Raspadori,A,6.0,6.0,0
+4,Atalanta,Rowe,C,5.5,5.5,0
+4,Atalanta,Samardzic,C,5.0,5.0,0
+4,Atalanta,Scalvini,D,5.5,5.5,0
+4,Atalanta,Scamacca,A,7.0,10.0,0
 4,Bologna,Amondarain,C,5.5,5.0,0
+4,Bologna,Bernardeschi,C,6.0,6.0,0
+4,Bologna,Cambiaghi,C,5.5,5.5,0
+4,Bologna,Ferguson,C,6.5,6.5,0
+4,Bologna,Heggem,D,6.5,6.5,0
+4,Bologna,Holm,D,6.0,6.0,0
 4,Bologna,Libra,C,5.0,5.0,0
+4,Bologna,Miranda J.,D,5.5,5.5,0
+4,Bologna,Moro N.,C,6.0,6.0,0
+4,Bologna,Odgaard,C,5.5,5.5,0
+4,Bologna,Pessina Mas.,P,6.0,5.0,1
 4,Bologna,Piccoli,A,5.5,5.5,0
-4,Cagliari,Caprile,P,6.5,5.5,1
-4,Cagliari,Obert,D,6.0,6.0,0
-4,Cagliari,Rodriguez Ju.,D,6.5,6.5,0
-4,Cagliari,Zè Pedro,D,7.0,7.0,0
-4,Cagliari,Sugawara,D,6.0,6.0,0
-4,Cagliari,Deiola,C,7.0,7.0,0
-4,Cagliari,Winks,C,7.0,7.0,0
+4,Bologna,Pobega,C,6.0,6.0,0
+4,Bologna,Theate,D,6.0,6.0,0
 4,Cagliari,Adopo,C,6.5,7.5,0
-4,Cagliari,Fazzini,C,5.5,5.5,0
+4,Cagliari,Caprile,P,6.5,5.5,1
+4,Cagliari,Deiola,C,7.0,7.0,0
 4,Cagliari,Fadera,C,6.0,6.0,0
-4,Cagliari,Romano,C,7.0,7.0,0
+4,Cagliari,Fazzini,C,5.5,5.5,0
 4,Cagliari,Maldini,A,7.0,7.0,0
 4,Cagliari,Mendy P.,A,7.0,10.0,0
-4,Como,Sanchez Ro.,P,6.0,5.0,1
-4,Como,Couto,D,6.0,6.0,0
-4,Como,Ramon,D,7.0,10.0,0
-4,Como,Kempf,D,6.0,6.0,0
-4,Como,Kaiki,D,6.5,9.5,0
-4,Como,Caqueret,C,6.0,5.5,0
-4,Como,Da Cunha,C,6.5,6.5,0
-4,Como,Perrone,C,6.5,6.5,0
-4,Como,Paz N.,C,6.5,7.5,0
+4,Cagliari,Obert,D,6.0,6.0,0
+4,Cagliari,Rodriguez Ju.,D,6.5,6.5,0
+4,Cagliari,Romano,C,7.0,7.0,0
+4,Cagliari,Sugawara,D,6.0,6.0,0
+4,Cagliari,Winks,C,7.0,7.0,0
+4,Cagliari,Zè Pedro,D,7.0,7.0,0
 4,Como,Baturina,C,6.0,6.0,0
-4,Como,Rodriguez Je.,C,6.0,6.0,0
-4,Como,Kean,A,5.5,5.5,0
+4,Como,Caqueret,C,6.0,5.5,0
+4,Como,Couto,D,6.0,6.0,0
+4,Como,Da Cunha,C,6.5,6.5,0
 4,Como,Diao,A,6.5,6.5,0
 4,Como,Douvikas,A,6.0,6.0,0
+4,Como,Kaiki,D,6.5,9.5,0
+4,Como,Kean,A,5.5,5.5,0
+4,Como,Kempf,D,6.0,6.0,0
+4,Como,Paz N.,C,6.5,7.5,0
+4,Como,Perrone,C,6.5,6.5,0
+4,Como,Ramon,D,7.0,10.0,0
+4,Como,Rodriguez Je.,C,6.0,6.0,0
+4,Como,Sanchez Ro.,P,6.0,5.0,1
+4,Fiorentina,Atta,C,6.5,6.5,0
+4,Fiorentina,Beto,A,6.0,6.0,0
 4,Fiorentina,De Gea,P,6.0,4.0,2
-4,Fiorentina,Ranieri L.,D,6.0,6.0,0
 4,Fiorentina,Dragusin,D,6.5,6.5,0
-4,Fiorentina,Jimenez A.,D,6.5,7.5,0
-4,Fiorentina,Viery,D,6.0,6.0,0
 4,Fiorentina,Fagioli,C,7.0,8.0,0
+4,Fiorentina,Gnonto,A,6.0,6.0,0
+4,Fiorentina,Jimenez A.,D,6.5,7.5,0
+4,Fiorentina,Mastantuono,C,8.5,17.5,0
 4,Fiorentina,Ndour,C,6.5,6.5,0
 4,Fiorentina,Njie,C,6.5,6.0,0
-4,Fiorentina,Atta,C,6.5,6.5,0
-4,Fiorentina,Mastantuono,C,8.5,17.5,0
-4,Fiorentina,Beto,A,6.0,6.0,0
 4,Fiorentina,Pellegrino M.,A,7.0,10.0,0
-4,Fiorentina,Gnonto,A,6.0,6.0,0
-4,Frosinone,Palmisani,P,7.0,6.0,1
-4,Frosinone,Monterisi,D,5.5,5.5,0
-4,Frosinone,Cittadini,D,5.5,5.0,0
-4,Frosinone,Oyono A.,D,6.0,6.0,0
-4,Frosinone,Calvani,D,6.0,6.0,0
-4,Frosinone,Bracaglia,D,6.0,5.5,0
-4,Frosinone,Fini ,C,6.5,6.5,0
-4,Frosinone,Hasa,C,6.0,6.0,0
-4,Frosinone,Masini,C,6.5,6.5,0
-4,Frosinone,Calò,C,6.5,6.5,0
-4,Frosinone,Schmid,C,6.5,7.5,0
-4,Frosinone,Raimondo,A,6.0,6.0,0
-4,Frosinone,Kvernadze,A,7.0,10.0,0
-4,Frosinone,Ghedjemis,A,6.5,6.5,0
+4,Fiorentina,Ranieri L.,D,6.0,6.0,0
+4,Fiorentina,Viery,D,6.0,6.0,0
 4,Frosinone,Bobcek,A,6.0,6.0,0
-4,Genoa,Bijlow,P,6.5,5.5,1
-4,Genoa,Vasquez,D,6.0,8.0,0
-4,Genoa,Ostigard,D,6.0,6.0,0
-4,Genoa,Ehizibue,D,6.0,5.5,0
-4,Genoa,Marcandalli,D,5.5,5.5,0
-4,Genoa,El Shaarawy,C,6.0,6.0,0
-4,Genoa,Messias,C,6.5,6.5,0
-4,Genoa,Frendrup,C,5.5,5.5,0
+4,Frosinone,Bracaglia,D,6.0,5.5,0
+4,Frosinone,Calvani,D,6.0,6.0,0
+4,Frosinone,Calò,C,6.5,6.5,0
+4,Frosinone,Cittadini,D,5.5,5.0,0
+4,Frosinone,Fini,C,6.5,6.5,0
+4,Frosinone,Ghedjemis,A,6.5,6.5,0
+4,Frosinone,Hasa,C,6.0,6.0,0
+4,Frosinone,Kvernadze,A,7.0,10.0,0
+4,Frosinone,Masini,C,6.5,6.5,0
+4,Frosinone,Monterisi,D,5.5,5.5,0
+4,Frosinone,Oyono A.,D,6.0,6.0,0
+4,Frosinone,Palmisani,P,7.0,6.0,1
+4,Frosinone,Raimondo,A,6.0,6.0,0
+4,Frosinone,Schmid,C,6.5,7.5,0
 4,Genoa,Baldanzi,C,6.0,6.0,0
-4,Genoa,Sow,C,6.0,7.0,0
-4,Genoa,Ellertsson,C,6.0,6.0,0
+4,Genoa,Bijlow,P,6.5,5.5,1
 4,Genoa,Colombo,A,5.0,2.0,0
-4,Genoa,Vitinha O.,A,6.0,6.0,0
+4,Genoa,Ehizibue,D,6.0,5.5,0
+4,Genoa,El Shaarawy,C,6.0,6.0,0
+4,Genoa,Ellertsson,C,6.0,6.0,0
+4,Genoa,Frendrup,C,5.5,5.5,0
+4,Genoa,Marcandalli,D,5.5,5.5,0
+4,Genoa,Messias,C,6.5,6.5,0
 4,Genoa,Osmajic,A,5.0,5.0,0
-4,Inter,Martinez Jo.,P,5.0,2.0,3
-4,Inter,Dimarco,D,6.0,6.0,0
-4,Inter,Bastoni,D,6.5,6.5,0
-4,Inter,Stones,D,5.5,5.5,0
+4,Genoa,Ostigard,D,6.0,6.0,0
+4,Genoa,Sow,C,6.0,7.0,0
+4,Genoa,Vasquez,D,6.0,8.0,0
+4,Genoa,Vitinha O.,A,6.0,6.0,0
 4,Inter,Akanji,D,5.5,5.5,0
-4,Inter,Pavard,D,5.5,5.5,0
-4,Inter,Carlos Augusto,D,7.5,10.5,0
-4,Inter,Zielinski,C,7.0,8.0,0
 4,Inter,Barella,C,7.5,10.5,0
-4,Inter,Mkhitaryan,C,6.0,5.5,0
-4,Inter,Jones C.,C,6.5,6.5,0
-4,Inter,Diouf,C,6.5,7.5,0
-4,Inter,Thuram,A,7.5,11.5,0
+4,Inter,Bastoni,D,6.5,6.5,0
 4,Inter,Bonny,A,7.0,10.0,0
+4,Inter,Carlos Augusto,D,7.5,10.5,0
+4,Inter,Dimarco,D,6.0,6.0,0
+4,Inter,Diouf,C,6.5,7.5,0
 4,Inter,Esposito F.P.,A,7.0,10.0,0
-4,Juventus,Vicario,P,6.0,3.0,3
+4,Inter,Jones C.,C,6.5,6.5,0
+4,Inter,Martinez Jo.,P,5.0,2.0,3
+4,Inter,Mkhitaryan,C,6.0,5.5,0
+4,Inter,Pavard,D,5.5,5.5,0
+4,Inter,Stones,D,5.5,5.5,0
+4,Inter,Thuram,A,7.5,11.5,0
+4,Inter,Zielinski,C,7.0,8.0,0
+4,Juventus,Alajbegovic,C,6.0,6.0,0
 4,Juventus,Bremer,D,5.0,5.0,0
 4,Juventus,Celik,D,5.5,5.5,0
-4,Juventus,Kalulu,D,5.0,5.0,0
-4,Juventus,Lucumì,D,6.0,5.5,0
-4,Juventus,Kelly L.,D,5.0,5.0,0
-4,Juventus,Gonzalez N.,C,6.5,6.5,0
-4,Juventus,Douglas Luiz,C,4.5,4.0,0
-4,Juventus,Sarr P.,C,5.5,5.5,0
-4,Juventus,Koopmeiners,C,5.5,5.5,0
-4,Juventus,Zhegrova,C,7.5,13.5,0
 4,Juventus,Conceicao,C,5.5,5.5,0
-4,Juventus,Alajbegovic,C,6.0,6.0,0
+4,Juventus,Douglas Luiz,C,4.5,4.0,0
+4,Juventus,Gonzalez N.,C,6.5,6.5,0
+4,Juventus,Kalulu,D,5.0,5.0,0
+4,Juventus,Kelly L.,D,5.0,5.0,0
 4,Juventus,Kolo Muani,A,5.0,6.0,0
+4,Juventus,Koopmeiners,C,5.5,5.5,0
+4,Juventus,Lucumì,D,6.0,5.5,0
+4,Juventus,Sarr P.,C,5.5,5.5,0
+4,Juventus,Vicario,P,6.0,3.0,3
 4,Juventus,Woltemade,A,5.5,5.5,0
-4,Lazio,Mandas,P,6.5,4.5,2
-4,Lazio,Tavares N.,D,6.0,6.0,0
-4,Lazio,Provstgaard,D,6.0,6.0,0
-4,Lazio,Floriani Mussolini,D,5.5,5.5,0
-4,Lazio,Sutalo J.,D,5.5,5.5,0
-4,Lazio,Zaccagni,C,6.5,7.0,0
-4,Lazio,Frattesi,C,6.0,6.0,0
-4,Lazio,Cancellieri,C,7.0,10.0,0
-4,Lazio,Gudmundsson A.,C,6.0,6.0,0
+4,Juventus,Zhegrova,C,7.5,13.5,0
 4,Lazio,Belahyane,C,6.5,6.0,0
+4,Lazio,Cancellieri,C,7.0,10.0,0
+4,Lazio,Floriani Mussolini,D,5.5,5.5,0
+4,Lazio,Frattesi,C,6.0,6.0,0
+4,Lazio,Gudmundsson A.,C,6.0,6.0,0
 4,Lazio,Isaksen,C,5.5,5.5,0
-4,Lazio,Taylor K.,C,6.0,6.0,0
-4,Lazio,Pinamonti,A,5.5,5.5,0
+4,Lazio,Mandas,P,6.5,4.5,2
 4,Lazio,Noslin,A,7.0,10.0,0
+4,Lazio,Pinamonti,A,5.5,5.5,0
+4,Lazio,Provstgaard,D,6.0,6.0,0
+4,Lazio,Sutalo J.,D,5.5,5.5,0
+4,Lazio,Tavares N.,D,6.0,6.0,0
+4,Lazio,Taylor K.,C,6.0,6.0,0
+4,Lazio,Zaccagni,C,6.5,7.0,0
+4,Lecce,Coulibaly L.,C,7.5,13.5,0
+4,Lecce,Esteban,A,6.0,6.0,0
 4,Lecce,Falcone,P,5.5,3.5,2
+4,Lecce,Fatah,A,6.0,6.0,0
 4,Lecce,Gallo,D,6.5,6.5,0
-4,Lecce,Tiago Gabriel,D,7.0,10.0,0
-4,Lecce,Veiga D.,D,6.5,7.0,0
-4,Lecce,Siebert,D,6.0,6.0,0
 4,Lecce,Ilic,C,7.0,9.0,0
 4,Lecce,Maleh,C,6.5,6.5,0
-4,Lecce,Coulibaly L.,C,7.5,13.5,0
-4,Lecce,Pierotti,C,6.0,6.0,0
-4,Lecce,Ngom,C,6.0,6.0,0
 4,Lecce,Monteiro J.,C,5.5,5.5,0
 4,Lecce,N'Dri,A,6.0,5.5,0
+4,Lecce,Ngom,C,6.0,6.0,0
+4,Lecce,Pierotti,C,6.0,6.0,0
+4,Lecce,Siebert,D,6.0,6.0,0
 4,Lecce,Stulic,A,6.0,6.0,0
-4,Lecce,Fatah,A,6.0,6.0,0
-4,Lecce,Esteban,A,6.0,6.0,0
-4,Milan,Maignan,P,6.5,4.5,2
-4,Milan,Pavlovic,D,5.5,5.0,0
-4,Milan,Estupinan,D,5.0,5.0,0
-4,Milan,De Winter,D,5.5,5.5,0
-4,Milan,Gila,D,5.5,5.0,0
-4,Milan,Rabiot,C,6.5,7.5,0
-4,Milan,Pulisic,C,6.5,7.0,0
-4,Milan,Modric,C,5.5,5.5,0
-4,Milan,Loftus-Cheek,C,5.5,5.5,0
+4,Lecce,Tiago Gabriel,D,7.0,10.0,0
+4,Lecce,Veiga D.,D,6.5,7.0,0
 4,Milan,Chukwueze,C,6.0,6.0,0
-4,Milan,Musah,C,6.5,6.5,0
-4,Milan,Moreira,C,8.0,14.0,0
 4,Milan,Cissè A.,C,5.5,5.5,0
+4,Milan,De Winter,D,5.5,5.5,0
+4,Milan,Estupinan,D,5.0,5.0,0
+4,Milan,Gila,D,5.5,5.0,0
+4,Milan,Loftus-Cheek,C,5.5,5.5,0
+4,Milan,Maignan,P,6.5,4.5,2
+4,Milan,Modric,C,5.5,5.5,0
+4,Milan,Moreira,C,8.0,14.0,0
+4,Milan,Musah,C,6.5,6.5,0
+4,Milan,Pavlovic,D,5.5,5.0,0
+4,Milan,Pulisic,C,6.5,7.0,0
+4,Milan,Rabiot,C,6.5,7.5,0
 4,Milan,Ramos G.,A,5.5,5.5,0
-4,Monza,Thiam,P,5.0,2.0,3
-4,Monza,Carboni A.,D,5.5,5.5,0
-4,Monza,Birindelli,D,6.0,7.0,0
-4,Monza,Lucchesi,D,5.0,5.0,0
-4,Monza,Kouadio,D,5.0,5.0,0
+4,Monza,Akinsanmiro,C,5.5,5.5,0
 4,Monza,Bakoune,D,5.5,5.5,0
-4,Monza,Mangas,D,7.0,10.0,0
+4,Monza,Birindelli,D,6.0,7.0,0
+4,Monza,Carboni A.,D,5.5,5.5,0
 4,Monza,Colpani,C,5.5,5.5,0
+4,Monza,Cutrone,A,6.0,6.0,0
 4,Monza,Folorunsho,C,5.0,5.0,0
 4,Monza,Forson O.,C,6.0,6.0,0
-4,Monza,Akinsanmiro,C,5.5,5.5,0
-4,Monza,Cutrone,A,6.0,6.0,0
-4,Monza,Varela G.,A,6.0,6.0,0
+4,Monza,Kouadio,D,5.0,5.0,0
+4,Monza,Lucchesi,D,5.0,5.0,0
+4,Monza,Mangas,D,7.0,10.0,0
 4,Monza,Robinson J.,A,6.5,6.5,0
+4,Monza,Thiam,P,5.0,2.0,3
+4,Monza,Varela G.,A,6.0,6.0,0
 4,Monza,Zeballos,A,6.5,9.5,0
-4,Napoli,Milinkovic-Savic V.,P,6.0,7.0,0
-4,Napoli,Spinazzola,D,6.5,6.5,0
-4,Napoli,Di Lorenzo,D,6.0,6.0,0
-4,Napoli,Rrahmani,D,6.5,6.5,0
-4,Napoli,Marin R.,D,6.0,6.0,0
-4,Napoli,Favasuli,D,7.0,8.0,0
-4,Napoli,Politano,C,5.5,5.5,0
 4,Napoli,De Bruyne,C,6.5,6.5,0
-4,Napoli,Lobotka,C,7.5,10.5,0
+4,Napoli,Di Lorenzo,D,6.0,6.0,0
+4,Napoli,Favasuli,D,7.0,8.0,0
 4,Napoli,Gilmour,C,6.0,6.0,0
-4,Napoli,Vergara,C,6.0,6.0,0
 4,Napoli,Hojlund,A,5.5,5.5,0
-4,Napoli,Lucca,A,5.5,5.5,0
 4,Napoli,Lang,A,6.0,6.0,0
-4,Parma,Corvi,P,6.0,4.0,2
-4,Parma,Diego Carlos,D,5.5,5.5,0
-4,Parma,Valeri,D,6.0,6.0,0
-4,Parma,Delprato,D,6.0,6.0,0
-4,Parma,Troilo,D,6.0,6.0,0
-4,Parma,Britschgi,D,6.0,6.0,0
+4,Napoli,Lobotka,C,7.5,10.5,0
+4,Napoli,Lucca,A,5.5,5.5,0
+4,Napoli,Marin R.,D,6.0,6.0,0
+4,Napoli,Milinkovic-Savic V.,P,6.0,7.0,0
+4,Napoli,Politano,C,5.5,5.5,0
+4,Napoli,Rrahmani,D,6.5,6.5,0
+4,Napoli,Spinazzola,D,6.5,6.5,0
+4,Napoli,Vergara,C,6.0,6.0,0
 4,Parma,Almqvist,C,6.5,7.5,0
 4,Parma,Bernabè,C,6.0,6.0,0
+4,Parma,Britschgi,D,6.0,6.0,0
+4,Parma,Corvi,P,6.0,4.0,2
+4,Parma,Delprato,D,6.0,6.0,0
+4,Parma,Diego Carlos,D,5.5,5.5,0
+4,Parma,Elphege,A,5.5,5.5,0
+4,Parma,Frigan,A,5.5,5.5,0
 4,Parma,Keita M.,C,6.0,6.0,0
+4,Parma,Lontani,A,6.0,6.0,0
+4,Parma,Romero D.,A,7.0,10.0,0
 4,Parma,Sierro,C,5.5,5.5,0
 4,Parma,Tourè E.,A,5.5,5.5,0
-4,Parma,Frigan,A,5.5,5.5,0
-4,Parma,Elphege,A,5.5,5.5,0
-4,Parma,Romero D.,A,7.0,10.0,0
-4,Parma,Lontani,A,6.0,6.0,0
-4,Roma,Svilar,P,6.5,7.5,0
-4,Roma,Mancini,D,7.0,7.0,0
+4,Parma,Troilo,D,6.0,6.0,0
+4,Parma,Valeri,D,6.0,6.0,0
 4,Roma,Balerdi,D,7.0,7.0,0
-4,Roma,Hermoso,D,6.0,5.5,0
-4,Roma,Molina N.,D,6.0,6.0,0
-4,Roma,Lulli,D,6.0,6.0,0
-4,Roma,De Roon,C,6.5,6.5,0
-4,Roma,Cristante,C,6.0,6.0,0
-4,Roma,Konè M.,C,6.0,6.0,0
-4,Roma,Pisilli,C,6.5,9.0,0
-4,Roma,Mora,C,6.0,6.0,0
-4,Roma,Dybala,A,6.5,6.5,0
-4,Roma,Malen,A,7.0,10.0,0
-4,Roma,Soulè,A,6.0,6.0,0
 4,Roma,Castro S.,A,5.5,5.5,0
-4,Sassuolo,Muric,P,5.5,3.5,2
-4,Sassuolo,Doig,D,6.5,6.5,0
-4,Sassuolo,Idzes,D,6.5,6.5,0
-4,Sassuolo,Leysen F.,D,6.5,6.0,0
-4,Sassuolo,Cinquegrano,D,6.0,6.0,0
-4,Sassuolo,Matic,C,7.5,8.5,0
-4,Sassuolo,Thorstvedt,C,5.5,5.5,0
-4,Sassuolo,Lipani,C,6.5,6.0,0
+4,Roma,Cristante,C,6.0,6.0,0
+4,Roma,De Roon,C,6.5,6.5,0
+4,Roma,Dybala,A,6.5,6.5,0
+4,Roma,Hermoso,D,6.0,5.5,0
+4,Roma,Konè M.,C,6.0,6.0,0
+4,Roma,Lulli,D,6.0,6.0,0
+4,Roma,Malen,A,7.0,10.0,0
+4,Roma,Mancini,D,7.0,7.0,0
+4,Roma,Molina N.,D,6.0,6.0,0
+4,Roma,Mora,C,6.0,6.0,0
+4,Roma,Pisilli,C,6.5,9.0,0
+4,Roma,Soulè,A,6.0,6.0,0
+4,Roma,Svilar,P,6.5,7.5,0
 4,Sassuolo,Adzic,C,7.0,10.0,0
-4,Sassuolo,Dominguez B.,C,6.0,6.0,0
 4,Sassuolo,Bakola,C,6.5,7.5,0
 4,Sassuolo,Berardi,A,5.5,5.5,0
-4,Sassuolo,Esposito Se.,A,7.5,10.5,0
-4,Sassuolo,Laurientè,A,6.5,7.5,0
 4,Sassuolo,Bowie,A,7.0,10.0,0
+4,Sassuolo,Cinquegrano,D,6.0,6.0,0
+4,Sassuolo,Doig,D,6.5,6.5,0
+4,Sassuolo,Dominguez B.,C,6.0,6.0,0
+4,Sassuolo,Esposito Se.,A,7.5,10.5,0
+4,Sassuolo,Idzes,D,6.5,6.5,0
+4,Sassuolo,Laurientè,A,6.5,7.5,0
+4,Sassuolo,Leysen F.,D,6.5,6.0,0
+4,Sassuolo,Lipani,C,6.5,6.0,0
+4,Sassuolo,Matic,C,7.5,8.5,0
+4,Sassuolo,Muric,P,5.5,3.5,2
+4,Sassuolo,Thorstvedt,C,5.5,5.5,0
+4,Torino,Belghali,D,5.5,5.5,0
+4,Torino,Braganca,C,6.5,6.5,0
+4,Torino,Cacciamani,C,6.0,6.0,0
+4,Torino,Coco,D,6.0,6.0,0
+4,Torino,Comert,D,5.5,5.5,0
+4,Torino,Comuzzo,D,5.5,5.5,0
+4,Torino,Fitz-Jim,C,5.5,5.5,0
+4,Torino,Fortini,D,6.0,6.0,0
+4,Torino,Gineitis,C,6.0,6.0,0
+4,Torino,Ilkhan,C,5.5,5.5,0
+4,Torino,Mandragora,C,6.5,6.5,0
 4,Torino,Perri,P,5.5,3.5,2
 4,Torino,Rodriguez R.,D,6.0,6.0,0
-4,Torino,Comuzzo,D,5.5,5.5,0
-4,Torino,Coco,D,6.0,6.0,0
-4,Torino,Fortini,D,6.0,6.0,0
-4,Torino,Belghali,D,5.5,5.5,0
-4,Torino,Comert,D,5.5,5.5,0
-4,Torino,Mandragora,C,6.5,6.5,0
-4,Torino,Vlasic,C,5.5,5.5,0
-4,Torino,Ilkhan,C,5.5,5.5,0
-4,Torino,Gineitis,C,6.0,6.0,0
-4,Torino,Cacciamani,C,6.0,6.0,0
-4,Torino,Fitz-Jim,C,5.5,5.5,0
-4,Torino,Braganca,C,6.5,6.5,0
-4,Torino,Zapata D.,A,5.5,5.5,0
 4,Torino,Simeone,A,5.5,5.5,0
-4,Udinese,Okoye,P,7.0,2.0,5
-4,Udinese,Kabasele,D,4.5,4.5,0
-4,Udinese,Vojvoda,D,5.5,5.5,0
-4,Udinese,Kamara H.,D,5.0,5.0,0
-4,Udinese,Bertola,D,5.5,5.5,0
-4,Udinese,Ebosse,D,5.0,5.0,0
+4,Torino,Vlasic,C,5.5,5.5,0
+4,Torino,Zapata D.,A,5.5,5.5,0
 4,Udinese,Abankwah,D,6.0,9.0,0
-4,Udinese,Karlstrom,C,5.0,5.0,0
-4,Udinese,Ekkelenkamp,C,6.5,9.5,0
-4,Udinese,Unai Gomez,C,6.0,7.0,0
-4,Udinese,Miller L.,C,5.5,5.5,0
+4,Udinese,Bertola,D,5.5,5.5,0
 4,Udinese,Chakvetadze,C,5.5,5.5,0
 4,Udinese,Davis K.,A,6.5,7.0,0
+4,Udinese,Ebosse,D,5.0,5.0,0
+4,Udinese,Ekkelenkamp,C,6.5,9.5,0
 4,Udinese,Gueye,A,6.5,9.5,0
-4,Venezia,Stankovic F.,P,6.0,2.0,4
-4,Venezia,Juan Jesus,D,6.0,6.0,0
+4,Udinese,Kabasele,D,4.5,4.5,0
+4,Udinese,Kamara H.,D,5.0,5.0,0
+4,Udinese,Karlstrom,C,5.0,5.0,0
+4,Udinese,Miller L.,C,5.5,5.5,0
+4,Udinese,Okoye,P,7.0,2.0,5
+4,Udinese,Unai Gomez,C,6.0,7.0,0
+4,Udinese,Vojvoda,D,5.5,5.5,0
+4,Venezia,Adams A.,A,6.5,9.5,0
+4,Venezia,Busio,C,6.5,7.5,0
 4,Venezia,Correia T.,D,6.0,6.0,0
-4,Venezia,Haps,D,4.5,5.5,0
-4,Venezia,Sagrado,D,5.0,5.0,0
 4,Venezia,Hainaut,D,6.5,9.5,0
+4,Venezia,Haps,D,4.5,5.5,0
+4,Venezia,Helgason,C,5.5,5.5,0
+4,Venezia,Juan Jesus,D,6.0,6.0,0
 4,Venezia,Moreno M.,D,5.0,5.0,0
+4,Venezia,Perez K.,C,6.0,6.0,0
+4,Venezia,Sagrado,D,5.0,5.0,0
 4,Venezia,Schingtienne,D,5.5,5.0,0
 4,Venezia,Sohm,C,5.0,4.5,0
-4,Venezia,Busio,C,6.5,7.5,0
-4,Venezia,Helgason,C,5.5,5.5,0
-4,Venezia,Perez K.,C,6.0,6.0,0
+4,Venezia,Stankovic F.,P,6.0,2.0,4
 4,Venezia,Yeboah J.,A,5.5,5.5,0
-4,Venezia,Adams A.,A,6.5,9.5,0
-5,Atalanta,Carnesecchi,P,6.5,4.5,2
 5,Atalanta,Bellanova,D,6.0,6.0,0
-5,Atalanta,Scalvini,D,5.0,5.0,0
-5,Atalanta,Kristensen T.,D,5.5,5.0,0
 5,Atalanta,Bernasconi,D,5.5,5.5,0
-5,Atalanta,Kessiè,C,5.5,5.0,0
-5,Atalanta,Gaetano,C,5.5,5.5,0
-5,Atalanta,Samardzic,C,6.0,6.0,0
-5,Atalanta,Ederson D.S.,C,5.5,5.5,0
-5,Atalanta,Rowe,C,5.5,5.5,0
-5,Atalanta,Scamacca,A,5.5,5.5,0
-5,Atalanta,Raspadori,A,5.5,5.5,0
+5,Atalanta,Carnesecchi,P,6.5,4.5,2
 5,Atalanta,De Ketelaere,A,6.0,6.0,0
+5,Atalanta,Ederson D.S.,C,5.5,5.5,0
+5,Atalanta,Gaetano,C,5.5,5.5,0
+5,Atalanta,Kessiè,C,5.5,5.0,0
+5,Atalanta,Kristensen T.,D,5.5,5.0,0
 5,Atalanta,Krstovic,A,5.0,5.0,0
-5,Bologna,Skorupski,P,5.0,4.0,1
+5,Atalanta,Raspadori,A,5.5,5.5,0
+5,Atalanta,Rowe,C,5.5,5.5,0
+5,Atalanta,Samardzic,C,6.0,6.0,0
+5,Atalanta,Scalvini,D,5.0,5.0,0
+5,Atalanta,Scamacca,A,5.5,5.5,0
+5,Bologna,Bernardeschi,C,7.0,10.0,0
+5,Bologna,Cambiaghi,C,6.0,6.0,0
 5,Bologna,De Silvestri,D,5.5,5.5,0
-5,Bologna,Zortea,D,6.0,6.0,0
-5,Bologna,Miranda J.,D,6.5,6.5,0
-5,Bologna,Theate,D,6.0,6.0,0
+5,Bologna,Ferguson,C,6.0,6.0,0
 5,Bologna,Heggem,D,5.5,5.5,0
 5,Bologna,Helland,D,6.5,6.5,0
-5,Bologna,Bernardeschi,C,7.0,10.0,0
-5,Bologna,Orsolini,C,6.0,6.0,0
-5,Bologna,Odgaard,C,5.5,5.5,0
-5,Bologna,Cambiaghi,C,6.0,6.0,0
-5,Bologna,Pobega,C,6.5,6.5,0
-5,Bologna,Ferguson,C,6.0,6.0,0
+5,Bologna,Miranda J.,D,6.5,6.5,0
 5,Bologna,Moro N.,C,6.0,6.0,0
+5,Bologna,Odgaard,C,5.5,5.5,0
+5,Bologna,Orsolini,C,6.0,6.0,0
 5,Bologna,Piccoli,A,5.5,5.5,0
+5,Bologna,Pobega,C,6.5,6.5,0
+5,Bologna,Skorupski,P,5.0,4.0,1
+5,Bologna,Theate,D,6.0,6.0,0
+5,Bologna,Zortea,D,6.0,6.0,0
+5,Cagliari,Adopo,C,6.5,6.5,0
 5,Cagliari,Caprile,P,7.0,8.0,0
+5,Cagliari,Deiola,C,5.5,5.5,0
+5,Cagliari,Kevin Carlos,A,5.5,5.5,0
+5,Cagliari,Maldini,A,7.0,10.0,0
+5,Cagliari,Mendy P.,A,6.5,6.5,0
 5,Cagliari,Mina,D,7.0,7.0,0
 5,Cagliari,Obert,D,6.0,6.0,0
 5,Cagliari,Rodriguez Ju.,D,5.5,5.5,0
-5,Cagliari,Zè Pedro,D,6.5,6.5,0
-5,Cagliari,Sugawara,D,6.0,6.0,0
-5,Cagliari,Deiola,C,5.5,5.5,0
-5,Cagliari,Winks,C,6.0,6.0,0
-5,Cagliari,Adopo,C,6.5,6.5,0
 5,Cagliari,Romano,C,6.5,6.5,0
-5,Cagliari,Maldini,A,7.0,10.0,0
-5,Cagliari,Mendy P.,A,6.5,6.5,0
-5,Cagliari,Kevin Carlos,A,5.5,5.5,0
+5,Cagliari,Sugawara,D,6.0,6.0,0
+5,Cagliari,Winks,C,6.0,6.0,0
+5,Cagliari,Zè Pedro,D,6.5,6.5,0
+5,Como,Baturina,C,5.5,5.5,0
 5,Como,Butez,P,6.0,4.0,2
 5,Como,Chalobah T.,D,5.5,5.5,0
 5,Como,Couto,D,5.5,5.0,0
-5,Como,Valle,D,5.0,5.0,0
-5,Como,Ramon,D,5.5,5.5,0
-5,Como,Kaiki,D,6.0,6.0,0
-5,Como,Ricci S.,C,5.5,5.5,0
 5,Como,Da Cunha,C,5.5,5.5,0
-5,Como,Perrone,C,6.0,6.0,0
-5,Como,Paz N.,C,6.0,6.0,0
-5,Como,Baturina,C,5.5,5.5,0
-5,Como,Rodriguez Je.,C,6.0,6.0,0
-5,Como,Milla,C,5.5,5.5,0
-5,Como,Kean,A,6.0,6.0,0
 5,Como,Diao,A,5.5,5.0,0
 5,Como,Douvikas,A,6.0,6.0,0
+5,Como,Kaiki,D,6.0,6.0,0
+5,Como,Kean,A,6.0,6.0,0
+5,Como,Milla,C,5.5,5.5,0
+5,Como,Paz N.,C,6.0,6.0,0
+5,Como,Perrone,C,6.0,6.0,0
+5,Como,Ramon,D,5.5,5.5,0
+5,Como,Ricci S.,C,5.5,5.5,0
+5,Como,Rodriguez Je.,C,6.0,6.0,0
+5,Como,Valle,D,5.0,5.0,0
+5,Fiorentina,Atta,C,5.5,5.5,0
+5,Fiorentina,Beto,A,5.5,5.5,0
 5,Fiorentina,De Gea,P,7.0,5.5,1
-5,Fiorentina,Ranieri L.,D,6.0,5.5,0
 5,Fiorentina,Dragusin,D,6.5,6.5,0
-5,Fiorentina,Jimenez A.,D,7.0,10.0,0
-5,Fiorentina,Valdepenas,D,6.0,6.0,0
-5,Fiorentina,Viery,D,5.0,5.0,0
 5,Fiorentina,Fagioli,C,6.0,6.0,0
+5,Fiorentina,Goncalves P.,C,5.5,5.5,0
+5,Fiorentina,Jimenez A.,D,7.0,10.0,0
+5,Fiorentina,Mastantuono,C,6.0,5.5,0
 5,Fiorentina,Ndour,C,6.5,7.5,0
 5,Fiorentina,Njie,C,6.0,6.0,0
-5,Fiorentina,Atta,C,5.5,5.5,0
-5,Fiorentina,Mastantuono,C,6.0,5.5,0
-5,Fiorentina,Goncalves P.,C,5.5,5.5,0
-5,Fiorentina,Beto,A,5.5,5.5,0
 5,Fiorentina,Pellegrino M.,A,5.5,5.5,0
-5,Frosinone,Palmisani,P,9.0,10.0,0
-5,Frosinone,Monterisi,D,6.5,6.5,0
-5,Frosinone,Cittadini,D,6.0,6.0,0
-5,Frosinone,Oyono A.,D,6.5,6.5,0
-5,Frosinone,Calvani,D,7.0,7.0,0
+5,Fiorentina,Ranieri L.,D,6.0,5.5,0
+5,Fiorentina,Valdepenas,D,6.0,6.0,0
+5,Fiorentina,Viery,D,5.0,5.0,0
 5,Frosinone,Bracaglia,D,6.5,6.0,0
-5,Frosinone,Masini,C,6.0,6.0,0
+5,Frosinone,Calvani,D,7.0,7.0,0
 5,Frosinone,Calò,C,7.0,10.0,0
-5,Frosinone,Schmid,C,7.5,9.5,0
-5,Frosinone,Raimondo,A,6.0,5.5,0
-5,Frosinone,Kvernadze,A,7.0,9.5,0
+5,Frosinone,Cittadini,D,6.0,6.0,0
 5,Frosinone,Ghedjemis,A,7.0,7.0,0
+5,Frosinone,Kvernadze,A,7.0,9.5,0
+5,Frosinone,Masini,C,6.0,6.0,0
+5,Frosinone,Monterisi,D,6.5,6.5,0
+5,Frosinone,Oyono A.,D,6.5,6.5,0
+5,Frosinone,Palmisani,P,9.0,10.0,0
+5,Frosinone,Raimondo,A,6.0,5.5,0
+5,Frosinone,Schmid,C,7.5,9.5,0
+5,Genoa,Baldanzi,C,5.5,5.5,0
 5,Genoa,Bijlow,P,6.0,4.0,2
-5,Genoa,Ostigard,D,5.0,5.0,0
+5,Genoa,Colombo,A,6.5,7.5,0
 5,Genoa,Ehizibue,D,5.5,5.5,0
+5,Genoa,El Shaarawy,C,5.5,5.5,0
+5,Genoa,Ellertsson,C,5.5,5.0,0
+5,Genoa,Frendrup,C,6.0,6.0,0
 5,Genoa,Marcandalli,D,5.0,4.5,0
+5,Genoa,Messias,C,6.0,6.0,0
+5,Genoa,Osmajic,A,7.0,10.0,0
+5,Genoa,Ostigard,D,5.0,5.0,0
 5,Genoa,Otoa,D,6.0,5.5,0
 5,Genoa,Puczka,D,6.0,6.0,0
-5,Genoa,El Shaarawy,C,5.5,5.5,0
-5,Genoa,Messias,C,6.0,6.0,0
-5,Genoa,Frendrup,C,6.0,6.0,0
-5,Genoa,Baldanzi,C,5.5,5.5,0
 5,Genoa,Sow,C,5.5,5.5,0
-5,Genoa,Ellertsson,C,5.5,5.0,0
-5,Genoa,Colombo,A,6.5,7.5,0
-5,Genoa,Osmajic,A,7.0,10.0,0
-5,Inter,Martinez Jo.,P,6.5,4.5,2
-5,Inter,Dimarco,D,5.5,5.5,0
-5,Inter,Bastoni,D,5.5,5.0,0
 5,Inter,Akanji,D,6.0,5.5,0
-5,Inter,Carlos Augusto,D,6.5,6.5,0
-5,Inter,Bisseck,D,5.0,5.0,0
-5,Inter,Zielinski,C,5.5,5.5,0
 5,Inter,Barella,C,5.5,5.0,0
+5,Inter,Bastoni,D,5.5,5.0,0
+5,Inter,Bisseck,D,5.0,5.0,0
+5,Inter,Carlos Augusto,D,6.5,6.5,0
+5,Inter,Dimarco,D,5.5,5.5,0
+5,Inter,Diouf,C,6.5,6.5,0
 5,Inter,Jones C.,C,5.5,5.5,0
 5,Inter,Luis Henrique,C,6.0,6.0,0
-5,Inter,Diouf,C,6.5,6.5,0
-5,Inter,Sucic P.,C,6.0,6.0,0
+5,Inter,Martinez Jo.,P,6.5,4.5,2
 5,Inter,Martinez L.,A,8.0,14.0,0
+5,Inter,Sucic P.,C,6.0,6.0,0
 5,Inter,Thuram,A,6.5,7.5,0
-5,Juventus,Vicario,P,6.5,7.5,0
+5,Inter,Zielinski,C,5.5,5.5,0
+5,Juventus,Alajbegovic,C,6.5,6.5,0
 5,Juventus,Bremer,D,7.0,10.0,0
 5,Juventus,Celik,D,6.5,7.5,0
-5,Juventus,Kalulu,D,6.0,6.0,0
-5,Juventus,Lucumì,D,6.5,6.5,0
-5,Juventus,Gonzalez N.,C,6.0,6.0,0
+5,Juventus,Conceicao,C,7.0,9.5,0
 5,Juventus,Douglas Luiz,C,6.0,6.0,0
+5,Juventus,Gonzalez N.,C,6.0,6.0,0
+5,Juventus,Kalulu,D,6.0,6.0,0
+5,Juventus,Kolo Muani,A,7.0,7.0,0
+5,Juventus,Koopmeiners,C,6.0,6.0,0
+5,Juventus,Lucumì,D,6.5,6.5,0
 5,Juventus,McKennie,C,6.5,6.5,0
 5,Juventus,Sarr P.,C,6.0,6.0,0
-5,Juventus,Koopmeiners,C,6.0,6.0,0
+5,Juventus,Vicario,P,6.5,7.5,0
 5,Juventus,Zhegrova,C,6.5,7.5,0
-5,Juventus,Conceicao,C,7.0,9.5,0
-5,Juventus,Alajbegovic,C,6.5,6.5,0
-5,Juventus,Kolo Muani,A,7.0,7.0,0
-5,Lazio,Mandas,P,7.5,11.5,0
-5,Lazio,Tavares N.,D,6.5,7.5,0
-5,Lazio,Provstgaard,D,6.0,6.0,0
-5,Lazio,Floriani Mussolini,D,5.5,5.5,0
-5,Lazio,Sutalo J.,D,6.5,6.5,0
-5,Lazio,Zaccagni,C,7.0,7.0,0
-5,Lazio,Frattesi,C,6.0,6.0,0
-5,Lazio,Cancellieri,C,6.5,6.5,0
 5,Lazio,Belahyane,C,6.0,6.0,0
-5,Lazio,Taylor K.,C,6.5,6.5,0
+5,Lazio,Cancellieri,C,6.5,6.5,0
+5,Lazio,Floriani Mussolini,D,5.5,5.5,0
+5,Lazio,Frattesi,C,6.0,6.0,0
+5,Lazio,Mandas,P,7.5,11.5,0
 5,Lazio,Noslin,A,7.0,10.0,0
+5,Lazio,Provstgaard,D,6.0,6.0,0
+5,Lazio,Sutalo J.,D,6.5,6.5,0
+5,Lazio,Tavares N.,D,6.5,7.5,0
+5,Lazio,Taylor K.,C,6.5,6.5,0
+5,Lazio,Zaccagni,C,7.0,7.0,0
+5,Lecce,Coulibaly L.,C,5.5,5.5,0
+5,Lecce,Esteban,A,6.0,6.0,0
 5,Lecce,Falcone,P,6.0,3.0,3
+5,Lecce,Fatah,A,6.0,6.0,0
 5,Lecce,Gallo,D,5.5,5.5,0
 5,Lecce,Gaspar K.,D,5.0,5.0,0
-5,Lecce,Veiga D.,D,5.5,5.0,0
-5,Lecce,Siebert,D,4.5,4.5,0
 5,Lecce,Ilic,C,5.5,5.5,0
-5,Lecce,Maleh,C,5.5,5.5,0
-5,Lecce,Coulibaly L.,C,5.5,5.5,0
 5,Lecce,Kaba,C,6.0,6.0,0
-5,Lecce,Pierotti,C,5.5,5.5,0
-5,Lecce,Ngom,C,5.5,5.5,0
+5,Lecce,Maleh,C,5.5,5.5,0
 5,Lecce,Monteiro J.,C,5.5,5.5,0
+5,Lecce,Ngom,C,5.5,5.5,0
+5,Lecce,Pierotti,C,5.5,5.5,0
+5,Lecce,Siebert,D,4.5,4.5,0
 5,Lecce,Stulic,A,5.5,5.5,0
-5,Lecce,Fatah,A,6.0,6.0,0
-5,Lecce,Esteban,A,6.0,6.0,0
-5,Milan,Maignan,P,6.0,7.0,0
-5,Milan,Pavlovic,D,6.5,7.5,0
-5,Milan,Estupinan,D,6.5,6.5,0
-5,Milan,De Winter,D,6.0,6.0,0
-5,Milan,Gila,D,6.5,6.5,0
-5,Milan,Rabiot,C,7.0,10.0,0
-5,Milan,Pulisic,C,7.5,10.5,0
-5,Milan,Modric,C,6.5,6.5,0
-5,Milan,Loftus-Cheek,C,5.5,5.5,0
+5,Lecce,Veiga D.,D,5.5,5.0,0
 5,Milan,Chukwueze,C,6.0,6.0,0
-5,Milan,Saelemaekers,C,6.5,6.5,0
+5,Milan,De Winter,D,6.0,6.0,0
+5,Milan,Estupinan,D,6.5,6.5,0
+5,Milan,Gila,D,6.5,6.5,0
+5,Milan,Loftus-Cheek,C,5.5,5.5,0
+5,Milan,Maignan,P,6.0,7.0,0
+5,Milan,Modric,C,6.5,6.5,0
 5,Milan,Moreira,C,7.0,10.0,0
+5,Milan,Pavlovic,D,6.5,7.5,0
+5,Milan,Pulisic,C,7.5,10.5,0
+5,Milan,Rabiot,C,7.0,10.0,0
 5,Milan,Ramos G.,A,7.0,8.0,0
-5,Monza,Tornqvist,P,6.5,5.5,1
-5,Monza,Carboni A.,D,6.0,6.0,0
-5,Monza,Birindelli,D,6.5,7.0,0
-5,Monza,Lucchesi,D,6.5,6.5,0
-5,Monza,Kouadio,D,6.0,5.5,0
-5,Monza,Bakoune,D,6.5,6.5,0
-5,Monza,Mangas,D,6.0,6.0,0
-5,Monza,Folorunsho,C,5.5,5.0,0
+5,Milan,Saelemaekers,C,6.5,6.5,0
 5,Monza,Akinsanmiro,C,6.0,6.0,0
-5,Monza,Foe Ondoa,C,6.0,6.0,0
+5,Monza,Bakoune,D,6.5,6.5,0
+5,Monza,Birindelli,D,6.5,7.0,0
+5,Monza,Carboni A.,D,6.0,6.0,0
 5,Monza,Cutrone,A,5.5,5.5,0
+5,Monza,Foe Ondoa,C,6.0,6.0,0
+5,Monza,Folorunsho,C,5.5,5.0,0
+5,Monza,Kouadio,D,6.0,5.5,0
+5,Monza,Lucchesi,D,6.5,6.5,0
+5,Monza,Mangas,D,6.0,6.0,0
 5,Monza,Mota,A,6.5,6.5,0
-5,Monza,Varela G.,A,7.5,10.0,0
 5,Monza,Robinson J.,A,6.5,6.5,0
-5,Napoli,Milinkovic-Savic V.,P,7.0,6.0,1
-5,Napoli,Di Lorenzo,D,6.0,6.0,0
-5,Napoli,Rrahmani,D,6.5,6.5,0
-5,Napoli,Olivera,D,6.0,6.0,0
-5,Napoli,Marin R.,D,5.5,5.5,0
-5,Napoli,Favasuli,D,6.5,6.5,0
-5,Napoli,Politano,C,6.5,7.5,0
+5,Monza,Tornqvist,P,6.5,5.5,1
+5,Monza,Varela G.,A,7.5,10.0,0
 5,Napoli,De Bruyne,C,5.5,5.5,0
-5,Napoli,Lobotka,C,6.0,6.0,0
+5,Napoli,Di Lorenzo,D,6.0,6.0,0
+5,Napoli,Favasuli,D,6.5,6.5,0
 5,Napoli,Gilmour,C,7.0,10.0,0
 5,Napoli,Hojlund,A,5.5,5.5,0
-5,Napoli,Lucca,A,5.5,5.5,0
-5,Napoli,Neres,A,6.0,6.0,0
 5,Napoli,Lang,A,5.5,5.5,0
-5,Parma,Corvi,P,6.0,5.0,1
-5,Parma,Diego Carlos,D,6.5,6.5,0
-5,Parma,Valeri,D,6.5,6.5,0
-5,Parma,Delprato,D,6.0,5.5,0
-5,Parma,Troilo,D,5.5,5.0,0
-5,Parma,Drobnic,D,6.0,5.5,0
-5,Parma,Fabbian,C,6.0,6.0,0
+5,Napoli,Lobotka,C,6.0,6.0,0
+5,Napoli,Lucca,A,5.5,5.5,0
+5,Napoli,Marin R.,D,5.5,5.5,0
+5,Napoli,Milinkovic-Savic V.,P,7.0,6.0,1
+5,Napoli,Neres,A,6.0,6.0,0
+5,Napoli,Olivera,D,6.0,6.0,0
+5,Napoli,Politano,C,6.5,7.5,0
+5,Napoli,Rrahmani,D,6.5,6.5,0
 5,Parma,Almqvist,C,7.0,10.0,0
+5,Parma,Corvi,P,6.0,5.0,1
+5,Parma,Delprato,D,6.0,5.5,0
+5,Parma,Diego Carlos,D,6.5,6.5,0
+5,Parma,Drobnic,D,6.0,5.5,0
+5,Parma,Elphege,A,6.5,7.5,0
+5,Parma,Fabbian,C,6.0,6.0,0
 5,Parma,Keita M.,C,6.5,6.5,0
+5,Parma,Lontani,A,5.5,5.5,0
+5,Parma,Romero D.,A,7.0,10.0,0
 5,Parma,Sierro,C,5.5,5.5,0
 5,Parma,Tourè E.,A,6.5,7.5,0
-5,Parma,Elphege,A,6.5,7.5,0
-5,Parma,Romero D.,A,7.0,10.0,0
-5,Parma,Lontani,A,5.5,5.5,0
-5,Roma,Svilar,P,7.0,5.0,2
-5,Roma,Mancini,D,6.0,6.0,0
-5,Roma,N'Dicka,D,6.0,5.5,0
+5,Parma,Troilo,D,5.5,5.0,0
+5,Parma,Valeri,D,6.5,6.5,0
 5,Roma,Balerdi,D,6.5,6.5,0
-5,Roma,Hermoso,D,5.5,5.5,0
-5,Roma,Molina N.,D,6.5,7.5,0
-5,Roma,Ghilardi,D,5.5,5.0,0
-5,Roma,Rensch,D,6.0,6.0,0
-5,Roma,Wesley,D,6.5,6.5,0
 5,Roma,Cristante,C,6.5,6.5,0
-5,Roma,Konè M.,C,8.0,14.0,0
-5,Roma,Pisilli,C,5.5,5.5,0
 5,Roma,Dybala,A,7.0,7.0,0
+5,Roma,Ghilardi,D,5.5,5.0,0
+5,Roma,Hermoso,D,5.5,5.5,0
+5,Roma,Konè M.,C,8.0,14.0,0
 5,Roma,Malen,A,6.0,6.0,0
+5,Roma,Mancini,D,6.0,6.0,0
+5,Roma,Molina N.,D,6.5,7.5,0
+5,Roma,N'Dicka,D,6.0,5.5,0
+5,Roma,Pisilli,C,5.5,5.5,0
+5,Roma,Rensch,D,6.0,6.0,0
 5,Roma,Soulè,A,6.5,6.5,0
-5,Sassuolo,Muric,P,4.5,2.5,2
-5,Sassuolo,Caleta-Car,D,6.0,6.0,0
-5,Sassuolo,Doig,D,5.5,5.5,0
-5,Sassuolo,Leysen F.,D,6.0,6.0,0
-5,Sassuolo,Cinquegrano,D,5.5,5.5,0
-5,Sassuolo,Matic,C,6.5,6.5,0
-5,Sassuolo,Thorstvedt,C,5.5,5.5,0
-5,Sassuolo,Lipani,C,6.0,5.5,0
+5,Roma,Svilar,P,7.0,5.0,2
+5,Roma,Wesley,D,6.5,6.5,0
 5,Sassuolo,Adzic,C,7.0,10.0,0
-5,Sassuolo,Dominguez B.,C,6.0,6.0,0
 5,Sassuolo,Bakola,C,6.5,6.5,0
 5,Sassuolo,Berardi,A,5.5,5.5,0
+5,Sassuolo,Bowie,A,6.0,6.0,0
+5,Sassuolo,Caleta-Car,D,6.0,6.0,0
+5,Sassuolo,Cinquegrano,D,5.5,5.5,0
+5,Sassuolo,Doig,D,5.5,5.5,0
+5,Sassuolo,Dominguez B.,C,6.0,6.0,0
 5,Sassuolo,Esposito Se.,A,5.5,5.5,0
 5,Sassuolo,Laurientè,A,6.0,6.0,0
-5,Sassuolo,Bowie,A,6.0,6.0,0
-5,Torino,Perri,P,6.0,5.0,1
-5,Torino,Ismajli,D,5.5,5.5,0
-5,Torino,Patterson,D,6.0,5.5,0
-5,Torino,Coco,D,6.0,6.0,0
-5,Torino,Fortini,D,5.5,5.5,0
+5,Sassuolo,Leysen F.,D,6.0,6.0,0
+5,Sassuolo,Lipani,C,6.0,5.5,0
+5,Sassuolo,Matic,C,6.5,6.5,0
+5,Sassuolo,Muric,P,4.5,2.5,2
+5,Sassuolo,Thorstvedt,C,5.5,5.5,0
 5,Torino,Belghali,D,6.0,5.5,0
-5,Torino,Comert,D,5.5,5.5,0
-5,Torino,Mandragora,C,6.0,7.0,0
-5,Torino,Vlasic,C,5.5,5.5,0
-5,Torino,Ilkhan,C,6.0,6.0,0
-5,Torino,Oristanio,C,6.0,6.0,0
-5,Torino,Cacciamani,C,6.0,6.0,0
-5,Torino,Fitz-Jim,C,6.0,6.0,0
 5,Torino,Braganca,C,6.0,5.5,0
-5,Torino,Simeone,A,5.5,5.5,0
+5,Torino,Cacciamani,C,6.0,6.0,0
+5,Torino,Coco,D,6.0,6.0,0
+5,Torino,Comert,D,5.5,5.5,0
+5,Torino,Fitz-Jim,C,6.0,6.0,0
+5,Torino,Fortini,D,5.5,5.5,0
+5,Torino,Ilkhan,C,6.0,6.0,0
+5,Torino,Ismajli,D,5.5,5.5,0
 5,Torino,Kulenovic,A,7.0,10.0,0
-5,Udinese,Okoye,P,6.0,5.0,1
-5,Udinese,Kabasele,D,5.0,5.0,0
-5,Udinese,Vojvoda,D,5.5,5.5,0
-5,Udinese,Zanoli,D,6.5,6.5,0
-5,Udinese,Kamara H.,D,5.5,5.5,0
-5,Udinese,Ebosse,D,5.5,5.5,0
+5,Torino,Mandragora,C,6.0,7.0,0
+5,Torino,Oristanio,C,6.0,6.0,0
+5,Torino,Patterson,D,6.0,5.5,0
+5,Torino,Perri,P,6.0,5.0,1
+5,Torino,Simeone,A,5.5,5.5,0
+5,Torino,Vlasic,C,5.5,5.5,0
 5,Udinese,Abankwah,D,6.5,6.5,0
-5,Udinese,Zaniolo,C,5.5,5.0,0
-5,Udinese,Karlstrom,C,6.5,6.0,0
-5,Udinese,Ekkelenkamp,C,6.0,6.0,0
-5,Udinese,Unai Gomez,C,5.0,5.0,0
-5,Udinese,Miller L.,C,5.0,5.0,0
+5,Udinese,Bayo V.,A,6.0,6.0,0
 5,Udinese,Chakvetadze,C,6.0,6.0,0
 5,Udinese,Davis K.,A,6.0,6.0,0
-5,Udinese,Bayo V.,A,6.0,6.0,0
+5,Udinese,Ebosse,D,5.5,5.5,0
+5,Udinese,Ekkelenkamp,C,6.0,6.0,0
 5,Udinese,Gueye,A,6.0,6.0,0
-5,Venezia,Stankovic F.,P,6.0,4.0,2
-5,Venezia,Juan Jesus,D,5.5,5.0,0
+5,Udinese,Kabasele,D,5.0,5.0,0
+5,Udinese,Kamara H.,D,5.5,5.5,0
+5,Udinese,Karlstrom,C,6.5,6.0,0
+5,Udinese,Miller L.,C,5.0,5.0,0
+5,Udinese,Okoye,P,6.0,5.0,1
+5,Udinese,Unai Gomez,C,5.0,5.0,0
+5,Udinese,Vojvoda,D,5.5,5.5,0
+5,Udinese,Zaniolo,C,5.5,5.0,0
+5,Udinese,Zanoli,D,6.5,6.5,0
+5,Venezia,Adams A.,A,5.0,5.0,0
 5,Venezia,Correia T.,D,6.0,5.5,0
+5,Venezia,Fanne,C,6.0,6.0,0
 5,Venezia,Hainaut,D,6.0,6.0,0
+5,Venezia,Helgason,C,5.5,5.5,0
+5,Venezia,Juan Jesus,D,5.5,5.0,0
 5,Venezia,Moreno M.,D,6.0,5.5,0
+5,Venezia,Perez K.,C,6.0,5.5,0
+5,Venezia,Rrahmani Al.,A,5.5,5.5,0
 5,Venezia,Schingtienne,D,6.0,5.5,0
 5,Venezia,Sohm,C,6.0,6.0,0
-5,Venezia,Helgason,C,5.5,5.5,0
-5,Venezia,Perez K.,C,6.0,5.5,0
-5,Venezia,Fanne,C,6.0,6.0,0
+5,Venezia,Stankovic F.,P,6.0,4.0,2
 5,Venezia,Yeboah J.,A,4.5,1.5,0
-5,Venezia,Rrahmani Al.,A,5.5,5.5,0
-5,Venezia,Adams A.,A,5.0,5.0,0
-6,Atalanta,Carnesecchi,P,6.0,5.0,1
-6,Atalanta,Zappacosta,D,5.5,5.5,0
-6,Atalanta,Kolasinac,D,6.0,6.0,0
 6,Atalanta,Bellanova,D,7.0,7.0,0
-6,Atalanta,Scalvini,D,6.0,6.0,0
-6,Atalanta,Kristensen T.,D,6.0,6.0,0
 6,Atalanta,Bernasconi,D,6.0,6.0,0
-6,Atalanta,Kessi&#xE8;,,7.0,10.0,0
-6,Atalanta,Gaetano,C,55.0,55.0,0
-6,Atalanta,Elmas,C,5.5,5.5,0
-6,Atalanta,Samardzic,C,6.0,6.0,0
-6,Atalanta,Zalewski,C,55.0,55.0,0
-6,Atalanta,Ederson D.S.,C,6.0,6.0,0
-6,Atalanta,Rowe,C,6.0,6.0,0
+6,Atalanta,Carnesecchi,P,6.0,5.0,1
 6,Atalanta,De Ketelaere,A,6.0,6.0,0
+6,Atalanta,Ederson D.S.,C,6.0,6.0,0
+6,Atalanta,Elmas,C,5.5,5.5,0
+6,Atalanta,Kessiè,,7.0,10.0,0
+6,Atalanta,Kolasinac,D,6.0,6.0,0
+6,Atalanta,Kristensen T.,D,6.0,6.0,0
 6,Atalanta,Krstovic,A,8.0,15.0,0
-6,Bologna,Pessina Mas.,P,5.0,4.0,1
-6,Bologna,Darmian,D,6.0,6.0,0
-6,Bologna,Zortea,D,6.0,6.0,0
-6,Bologna,Miranda J.,D,6.5,6.5,0
+6,Atalanta,Rowe,C,6.0,6.0,0
+6,Atalanta,Samardzic,C,6.0,6.0,0
+6,Atalanta,Scalvini,D,6.0,6.0,0
+6,Atalanta,Zappacosta,D,5.5,5.5,0
+6,Bologna,Cambiaghi,C,7.0,9.0,0
 6,Bologna,Casale,D,6.5,6.5,0
+6,Bologna,Darmian,D,6.0,6.0,0
+6,Bologna,El Azzouzi O.,C,6.0,5.5,0
+6,Bologna,Enem,A,7.0,10.0,0
+6,Bologna,Ferguson,C,6.5,6.5,0
 6,Bologna,Heggem,D,6.0,5.5,0
 6,Bologna,Helland,D,6.0,6.0,0
-6,Bologna,Alhassane,D,55.0,55.0,0
-6,Bologna,Bernardeschi,C,55.0,55.0,0
+6,Bologna,Miranda J.,D,6.5,6.5,0
 6,Bologna,Orsolini,C,7.5,10.5,0
-6,Bologna,Cambiaghi,C,7.0,9.0,0
-6,Bologna,Pobega,C,6.5,6.5,0
-6,Bologna,Ferguson,C,6.5,6.5,0
-6,Bologna,El Azzouzi O.,C,6.0,5.5,0
+6,Bologna,Pessina Mas.,P,5.0,4.0,1
 6,Bologna,Piccoli,A,6.5,6.5,0
-6,Bologna,Enem,A,7.0,10.0,0
+6,Bologna,Pobega,C,6.5,6.5,0
+6,Bologna,Zortea,D,6.0,6.0,0
+6,Cagliari,Adopo,C,6.0,6.0,0
 6,Cagliari,Caprile,P,7.0,6.0,1
+6,Cagliari,Deiola,C,6.0,5.5,0
+6,Cagliari,Fadera,C,6.0,6.0,0
+6,Cagliari,Maldini,A,7.0,10.0,0
+6,Cagliari,Massolin,C,6.0,6.0,0
+6,Cagliari,Mendy P.,A,7.0,8.0,0
 6,Cagliari,Mina,D,6.5,6.5,0
+6,Cagliari,Nzola,A,6.0,6.0,0
 6,Cagliari,Obert,D,5.5,5.5,0
 6,Cagliari,Rodriguez Ju.,D,6.0,5.5,0
-6,Cagliari,Z&#xE8; Pedro,,6.0,6.0,0
-6,Cagliari,Sugawara,D,6.0,6.0,0
-6,Cagliari,Deiola,C,6.0,5.5,0
-6,Cagliari,Winks,C,6.5,6.5,0
-6,Cagliari,Adopo,C,6.0,6.0,0
-6,Cagliari,Fazzini,C,55.0,55.0,0
-6,Cagliari,Fadera,C,6.0,6.0,0
 6,Cagliari,Romano,C,6.5,6.5,0
-6,Cagliari,Massolin,C,6.0,6.0,0
-6,Cagliari,Maldini,A,7.0,10.0,0
-6,Cagliari,Nzola,A,6.0,6.0,0
-6,Cagliari,Mendy P.,A,7.0,8.0,0
+6,Cagliari,Sugawara,D,6.0,6.0,0
+6,Cagliari,Winks,C,6.5,6.5,0
+6,Cagliari,Zè Pedro,,6.0,6.0,0
+6,Como,Baturina,C,5.5,5.0,0
 6,Como,Butez,P,6.0,6.0,0
+6,Como,Caqueret,C,6.0,6.0,0
 6,Como,Chalobah T.,D,6.5,6.5,0
 6,Como,Couto,D,6.0,6.0,0
-6,Como,Ramon,D,7.0,7.0,0
-6,Como,Kempf,D,55.0,55.0,0
-6,Como,Kaiki,D,6.5,6.5,0
-6,Como,Caqueret,C,6.0,6.0,0
 6,Como,Da Cunha,C,6.5,6.5,0
-6,Como,Perrone,C,5.5,5.5,0
-6,Como,Paz N.,C,6.0,6.0,0
-6,Como,Baturina,C,5.5,5.0,0
-6,Como,Addai,C,55.0,55.0,0
-6,Como,Rodriguez Je.,C,6.0,6.0,0
-6,Como,Milla,C,55.0,55.0,0
 6,Como,Diao,A,6.0,5.5,0
 6,Como,Douvikas,A,5.5,5.5,0
+6,Como,Kaiki,D,6.5,6.5,0
+6,Como,Paz N.,C,6.0,6.0,0
+6,Como,Perrone,C,5.5,5.5,0
+6,Como,Ramon,D,7.0,7.0,0
+6,Como,Rodriguez Je.,C,6.0,6.0,0
+6,Fiorentina,Beto,A,5.5,5.5,0
 6,Fiorentina,De Gea,P,5.5,3.5,2
-6,Fiorentina,Ranieri L.,D,5.0,4.5,0
 6,Fiorentina,Dragusin,D,5.0,5.0,0
-6,Fiorentina,Dod&#xF2;,,55.0,55.0,0
-6,Fiorentina,Jimenez A.,D,6.0,6.0,0
-6,Fiorentina,Valdepenas,D,5.5,5.5,0
-6,Fiorentina,Viery,D,5.5,5.0,0
 6,Fiorentina,Fagioli,C,5.5,5.5,0
+6,Fiorentina,Gnonto,A,5.5,5.5,0
+6,Fiorentina,Jimenez A.,D,6.0,6.0,0
+6,Fiorentina,Mastantuono,C,6.0,6.0,0
 6,Fiorentina,Ndour,C,5.5,5.5,0
 6,Fiorentina,Njie,C,5.5,5.5,0
-6,Fiorentina,Mastantuono,C,6.0,6.0,0
 6,Fiorentina,Oulai,C,5.5,5.0,0
-6,Fiorentina,Goncalves P.,C,55.0,55.0,0
-6,Fiorentina,Beto,A,5.5,5.5,0
 6,Fiorentina,Pellegrino M.,A,6.0,6.0,0
-6,Fiorentina,Gnonto,A,5.5,5.5,0
-6,Frosinone,Palmisani,P,6.0,3.0,3
-6,Frosinone,Terzic,D,6.0,6.0,0
-6,Frosinone,Cittadini,D,5.5,5.5,0
-6,Frosinone,Oyono A.,D,6.0,6.0,0
-6,Frosinone,Calvani,D,5.5,5.5,0
-6,Frosinone,Bracaglia,D,6.0,6.0,0
-6,Frosinone,Zerbin,C,55.0,55.0,0
-6,Frosinone,Fini,C,6.0,6.0,0
-6,Frosinone,Masini,C,5.5,5.5,0
-6,Frosinone,Cal&#xF2;,,6.0,6.0,0
-6,Frosinone,Cichella,C,55.0,55.0,0
-6,Frosinone,Schmid,C,6.0,6.0,0
-6,Frosinone,Raimondo,A,5.5,5.5,0
-6,Frosinone,Kvernadze,A,6.0,6.0,0
-6,Frosinone,Ghedjemis,A,5.5,5.5,0
+6,Fiorentina,Ranieri L.,D,5.0,4.5,0
+6,Fiorentina,Valdepenas,D,5.5,5.5,0
+6,Fiorentina,Viery,D,5.5,5.0,0
 6,Frosinone,Bobcek,A,5.5,5.5,0
+6,Frosinone,Bracaglia,D,6.0,6.0,0
+6,Frosinone,Calvani,D,5.5,5.5,0
+6,Frosinone,Calò,,6.0,6.0,0
+6,Frosinone,Cittadini,D,5.5,5.5,0
+6,Frosinone,Fini,C,6.0,6.0,0
+6,Frosinone,Ghedjemis,A,5.5,5.5,0
+6,Frosinone,Kvernadze,A,6.0,6.0,0
+6,Frosinone,Masini,C,5.5,5.5,0
+6,Frosinone,Oyono A.,D,6.0,6.0,0
+6,Frosinone,Palmisani,P,6.0,3.0,3
+6,Frosinone,Raimondo,A,5.5,5.5,0
+6,Frosinone,Schmid,C,6.0,6.0,0
+6,Frosinone,Terzic,D,6.0,6.0,0
 6,Genoa,Bijlow,P,6.0,5.0,1
-6,Genoa,Sabelli,D,55.0,55.0,0
-6,Genoa,Vasquez,D,5.5,3.0,0
-6,Genoa,Ostigard,D,6.5,6.5,0
 6,Genoa,Ehizibue,D,6.0,6.0,0
-6,Genoa,Marcandalli,D,6.0,6.0,0
-6,Genoa,Otoa,D,6.0,6.0,0
-6,Genoa,Puczka,D,55.0,55.0,0
 6,Genoa,El Shaarawy,C,7.0,7.0,0
-6,Genoa,Traor&#xE8; Hj.,,6.5,6.0,0
-6,Genoa,Messias,C,7.0,10.0,0
-6,Genoa,Frendrup,C,6.5,6.5,0
 6,Genoa,Ellertsson,C,6.5,6.5,0
-6,Genoa,Wiafe,C,6.0,5.5,0
-6,Genoa,Vitinha O.,A,5.5,5.0,0
+6,Genoa,Frendrup,C,6.5,6.5,0
+6,Genoa,Marcandalli,D,6.0,6.0,0
+6,Genoa,Messias,C,7.0,10.0,0
 6,Genoa,Osmajic,A,7.5,11.5,0
-6,Inter,Martinez Jo.,P,6.0,6.0,0
-6,Inter,Dimarco,D,6.5,6.5,0
-6,Inter,Pavard,D,6.0,6.0,0
-6,Inter,Carlos Augusto,D,6.5,6.5,0
-6,Inter,Spence,D,6.0,6.0,0
+6,Genoa,Ostigard,D,6.5,6.5,0
+6,Genoa,Otoa,D,6.0,6.0,0
+6,Genoa,Traorè Hj.,,6.5,6.0,0
+6,Genoa,Vasquez,D,5.5,3.0,0
+6,Genoa,Vitinha O.,A,5.5,5.0,0
+6,Genoa,Wiafe,C,6.0,5.5,0
 6,Inter,Bisseck,D,6.0,6.0,0
+6,Inter,Bonny,A,6.0,6.0,0
 6,Inter,Calhanoglu,C,7.0,10.0,0
-6,Inter,Mkhitaryan,C,6.5,7.5,0
-6,Inter,Luis Henrique,C,6.0,6.0,0
+6,Inter,Carlos Augusto,D,6.5,6.5,0
+6,Inter,Dimarco,D,6.5,6.5,0
 6,Inter,Diouf,C,6.0,6.0,0
+6,Inter,Esposito F.P.,A,7.0,7.0,0
+6,Inter,Luis Henrique,C,6.0,6.0,0
+6,Inter,Martinez Jo.,P,6.0,6.0,0
+6,Inter,Martinez L.,A,6.0,6.0,0
+6,Inter,Mkhitaryan,C,6.5,7.5,0
+6,Inter,Pavard,D,6.0,6.0,0
+6,Inter,Spence,D,6.0,6.0,0
 6,Inter,Stankovic A.,C,6.0,6.0,0
 6,Inter,Sucic P.,C,7.0,10.0,0
-6,Inter,Martinez L.,A,6.0,6.0,0
 6,Inter,Thuram,A,7.0,10.0,0
-6,Inter,Bonny,A,6.0,6.0,0
-6,Inter,Esposito F.P.,A,7.0,7.0,0
-6,Juventus,Vicario,P,6.0,5.0,1
+6,Juventus,Alajbegovic,C,6.5,7.5,0
 6,Juventus,Bremer,D,6.0,6.0,0
-6,Juventus,Celik,D,6.0,6.0,0
-6,Juventus,Kalulu,D,6.0,6.0,0
 6,Juventus,Cambiaso,D,5.5,5.5,0
-6,Juventus,Lucum&#xEC;,,5.5,5.5,0
-6,Juventus,Gonzalez N.,C,5.5,5.5,0
+6,Juventus,Celik,D,6.0,6.0,0
+6,Juventus,Conceicao,C,5.5,5.5,0
 6,Juventus,Douglas Luiz,C,6.0,6.0,0
+6,Juventus,Gonzalez N.,C,5.5,5.5,0
+6,Juventus,Kalulu,D,6.0,6.0,0
+6,Juventus,Kolo Muani,A,6.0,9.0,0
+6,Juventus,Lucumì,,5.5,5.5,0
 6,Juventus,McKennie,C,5.5,5.0,0
 6,Juventus,Sarr P.,C,6.0,6.0,0
-6,Juventus,Koopmeiners,C,55.0,55.0,0
-6,Juventus,Zhegrova,C,6.0,6.0,0
-6,Juventus,Conceicao,C,5.5,5.5,0
-6,Juventus,Alajbegovic,C,6.5,7.5,0
-6,Juventus,Kolo Muani,A,6.0,9.0,0
+6,Juventus,Vicario,P,6.0,5.0,1
 6,Juventus,Woltemade,A,5.5,5.5,0
-6,Lazio,Mandas,P,6.5,5.5,1
-6,Lazio,Pedraza,D,6.5,7.5,0
-6,Lazio,Tavares N.,D,7.0,10.0,0
-6,Lazio,Leite,D,6.0,5.5,0
-6,Lazio,Doekhi,D,6.0,5.5,0
-6,Lazio,Provstgaard,D,6.0,5.5,0
-6,Lazio,Floriani Mussolini,D,6.0,6.0,0
-6,Lazio,Sutalo J.,D,6.0,6.0,0
-6,Lazio,Zaccagni,C,6.0,6.0,0
-6,Lazio,Frattesi,C,6.0,6.0,0
+6,Juventus,Zhegrova,C,6.0,6.0,0
 6,Lazio,Belahyane,C,6.0,6.0,0
-6,Lazio,Isaksen,C,7.0,10.0,0
 6,Lazio,Dele-Bashiru,C,6.0,6.0,0
-6,Lazio,Taylor K.,C,6.5,6.5,0
-6,Lazio,Pinamonti,A,7.0,10.0,0
+6,Lazio,Doekhi,D,6.0,5.5,0
+6,Lazio,Floriani Mussolini,D,6.0,6.0,0
+6,Lazio,Frattesi,C,6.0,6.0,0
+6,Lazio,Isaksen,C,7.0,10.0,0
+6,Lazio,Leite,D,6.0,5.5,0
+6,Lazio,Mandas,P,6.5,5.5,1
 6,Lazio,Noslin,A,7.5,9.5,0
+6,Lazio,Pedraza,D,6.5,7.5,0
+6,Lazio,Pinamonti,A,7.0,10.0,0
+6,Lazio,Provstgaard,D,6.0,5.5,0
+6,Lazio,Sutalo J.,D,6.0,6.0,0
+6,Lazio,Tavares N.,D,7.0,10.0,0
+6,Lazio,Taylor K.,C,6.5,6.5,0
+6,Lazio,Zaccagni,C,6.0,6.0,0
+6,Lecce,Coulibaly L.,C,6.0,6.0,0
+6,Lecce,Esteban,A,5.5,5.0,0
 6,Lecce,Falcone,P,5.5,3.5,2
+6,Lecce,Fatah,A,7.0,10.0,0
 6,Lecce,Gallo,D,5.5,5.5,0
-6,Lecce,Tiago Gabriel,D,5.5,5.5,0
-6,Lecce,Veiga D.,D,6.0,7.0,0
-6,Lecce,Siebert,D,6.0,6.0,0
+6,Lecce,Geubbels,A,5.5,5.5,0
 6,Lecce,Ilic,C,6.0,5.5,0
 6,Lecce,Maleh,C,6.0,5.5,0
-6,Lecce,Coulibaly L.,C,6.0,6.0,0
-6,Lecce,Pierotti,C,5.5,5.5,0
-6,Lecce,Gandelman,C,55.0,55.0,0
+6,Lecce,N'Dri,,6.0,6.0,0
 6,Lecce,Ngom,C,5.5,5.5,0
-6,Lecce,Monteiro J.,C,55.0,55.0,0
-6,Lecce,Geubbels,A,5.5,5.5,0
-6,Lecce,N&#x27;Dri,,6.0,6.0,0
-6,Lecce,Fatah,A,7.0,10.0,0
-6,Lecce,Esteban,A,5.5,5.0,0
-6,Milan,Maignan,P,6.5,5.5,1
-6,Milan,Gabbia,D,5.5,5.5,0
-6,Milan,Pavlovic,D,6.0,5.5,0
-6,Milan,Estupinan,D,5.5,5.0,0
-6,Milan,De Winter,D,6.0,5.5,0
-6,Milan,Gila,D,6.5,6.5,0
-6,Milan,Rabiot,C,7.0,10.0,0
-6,Milan,Pulisic,C,5.5,5.5,0
-6,Milan,Modric,C,6.5,7.5,0
+6,Lecce,Pierotti,C,5.5,5.5,0
+6,Lecce,Siebert,D,6.0,6.0,0
+6,Lecce,Tiago Gabriel,D,5.5,5.5,0
+6,Lecce,Veiga D.,D,6.0,7.0,0
 6,Milan,Chukwueze,C,5.5,5.5,0
-6,Milan,Musah,C,5.5,5.5,0
+6,Milan,De Winter,D,6.0,5.5,0
+6,Milan,Estupinan,D,5.5,5.0,0
+6,Milan,Gabbia,D,5.5,5.5,0
+6,Milan,Gila,D,6.5,6.5,0
+6,Milan,Maignan,P,6.5,5.5,1
+6,Milan,Modric,C,6.5,7.5,0
 6,Milan,Moreira,C,6.5,6.5,0
-6,Milan,Ciss&#xE8; A.,,55.0,55.0,0
-6,Milan,Jashari,C,55.0,55.0,0
-6,Milan,Hutchinson,C,55.0,55.0,0
+6,Milan,Musah,C,5.5,5.5,0
+6,Milan,Pavlovic,D,6.0,5.5,0
+6,Milan,Pulisic,C,5.5,5.5,0
+6,Milan,Rabiot,C,7.0,10.0,0
 6,Milan,Ramos G.,A,6.0,5.5,0
-6,Monza,Tornqvist,P,6.0,3.0,3
-6,Monza,Carboni A.,D,5.5,5.0,0
-6,Monza,Birindelli,D,5.0,5.0,0
-6,Monza,Goglichidze,D,6.5,9.5,0
-6,Monza,Lucchesi,D,4.5,3.5,0
-6,Monza,Kouadio,D,5.5,5.5,0
+6,Monza,Akinsanmiro,C,5.5,5.5,0
 6,Monza,Bakoune,D,5.5,5.5,0
+6,Monza,Birindelli,D,5.0,5.0,0
+6,Monza,Carboni A.,D,5.5,5.0,0
+6,Monza,Foe Ondoa,C,5.5,5.5,0
+6,Monza,Folorunsho,C,5.5,5.5,0
+6,Monza,Goglichidze,D,6.5,9.5,0
+6,Monza,Kouadio,D,5.5,5.5,0
+6,Monza,Lucchesi,D,4.5,3.5,0
 6,Monza,Mangas,D,6.5,6.5,0
 6,Monza,Maye,D,6.0,6.0,0
-6,Monza,Folorunsho,C,5.5,5.5,0
-6,Monza,Akinsanmiro,C,5.5,5.5,0
-6,Monza,Foe Ondoa,C,5.5,5.5,0
 6,Monza,Mota,A,7.0,8.0,0
 6,Monza,Ngonge,A,5.5,5.5,0
+6,Monza,Tornqvist,P,6.0,3.0,3
 6,Monza,Varela G.,A,6.0,6.0,0
 6,Monza,Zeballos,A,5.5,5.5,0
-6,Napoli,Meret,P,6.0,6.0,0
-6,Napoli,Spinazzola,D,6.0,6.0,0
-6,Napoli,Di Lorenzo,D,6.5,6.5,0
-6,Napoli,Rrahmani,D,6.5,6.0,0
 6,Napoli,Badiashile,D,6.0,5.5,0
-6,Napoli,Marin R.,D,6.5,6.5,0
-6,Napoli,Politano,C,55.0,55.0,0
 6,Napoli,De Bruyne,C,7.5,13.5,0
-6,Napoli,Lobotka,C,6.0,6.0,0
-6,Napoli,McTominay,C,6.0,6.0,0
+6,Napoli,Di Lorenzo,D,6.5,6.5,0
 6,Napoli,Gilmour,C,6.0,6.0,0
-6,Napoli,Hojlund,A,6.5,6.5,0
-6,Napoli,Lucca,A,5.5,5.5,0
-6,Napoli,Neres,A,6.0,6.0,0
-6,Napoli,Lang,A,7.0,10.0,0
 6,Napoli,Giovane,A,6.5,7.5,0
-6,Parma,Corvi,P,5.5,2.5,3
-6,Parma,Diego Carlos,D,4.5,4.5,0
-6,Parma,Valeri,D,5.0,5.0,0
+6,Napoli,Hojlund,A,6.5,6.5,0
+6,Napoli,Lang,A,7.0,10.0,0
+6,Napoli,Lobotka,C,6.0,6.0,0
+6,Napoli,Lucca,A,5.5,5.5,0
+6,Napoli,Marin R.,D,6.5,6.5,0
+6,Napoli,McTominay,C,6.0,6.0,0
+6,Napoli,Meret,P,6.0,6.0,0
+6,Napoli,Neres,A,6.0,6.0,0
+6,Napoli,Rrahmani,D,6.5,6.0,0
+6,Napoli,Spinazzola,D,6.0,6.0,0
+6,Parma,Bernabè,,5.5,5.5,0
 6,Parma,Carboni F.,D,5.0,5.0,0
+6,Parma,Corvi,P,5.5,2.5,3
 6,Parma,Delprato,D,5.5,5.5,0
-6,Parma,Troilo,D,5.0,5.0,0
-6,Parma,Britschgi,D,55.0,55.0,0
-6,Parma,Fabbian,C,5.0,5.0,0
-6,Parma,Bernab&#xE8;,,5.5,5.5,0
-6,Parma,Keita M.,C,5.0,5.0,0
-6,Parma,Sierro,C,5.0,5.0,0
-6,Parma,Tour&#xE8; E.,,5.5,5.5,0
-6,Parma,Frigan,A,55.0,55.0,0
+6,Parma,Diego Carlos,D,4.5,4.5,0
 6,Parma,Elphege,A,5.5,5.5,0
-6,Parma,Romero D.,A,6.0,6.0,0
+6,Parma,Fabbian,C,5.0,5.0,0
+6,Parma,Keita M.,C,5.0,5.0,0
 6,Parma,Lontani,A,5.5,5.5,0
-6,Roma,Gollini,P,6.5,6.5,0
-6,Roma,Mancini,D,6.5,6.5,0
-6,Roma,N&#x27;Dicka,,6.0,6.0,0
+6,Parma,Romero D.,A,6.0,6.0,0
+6,Parma,Sierro,C,5.0,5.0,0
+6,Parma,Tourè E.,,5.5,5.5,0
+6,Parma,Troilo,D,5.0,5.0,0
+6,Parma,Valeri,D,5.0,5.0,0
 6,Roma,Balerdi,D,6.0,6.0,0
-6,Roma,Hermoso,D,6.0,6.0,0
-6,Roma,Molina N.,D,6.0,6.0,0
-6,Roma,Rensch,D,6.0,6.0,0
-6,Roma,Wesley,D,6.0,6.0,0
-6,Roma,Lulli,D,55.0,55.0,0
 6,Roma,De Roon,C,6.5,6.0,0
-6,Roma,Pellegrini Lo.,C,6.0,6.0,0
-6,Roma,Kon&#xE8; M.,,6.0,5.5,0
-6,Roma,Pisilli,C,55.0,55.0,0
 6,Roma,Dybala,A,6.0,6.0,0
+6,Roma,Gollini,P,6.5,6.5,0
+6,Roma,Hermoso,D,6.0,6.0,0
+6,Roma,Konè M.,,6.0,5.5,0
 6,Roma,Malen,A,4.5,3.5,0
-6,Roma,Soul&#xE8;,,5.5,5.0,0
-6,Sassuolo,Muric,P,6.0,5.0,1
-6,Sassuolo,Caleta-Car,D,5.5,5.5,0
-6,Sassuolo,Doig,D,6.0,6.0,0
-6,Sassuolo,Van Der Brempt,D,5.5,5.5,0
-6,Sassuolo,Odenthal,D,7.0,10.0,0
-6,Sassuolo,Leysen F.,D,6.0,6.0,0
-6,Sassuolo,Cinquegrano,D,55.0,55.0,0
-6,Sassuolo,Matic,C,6.0,6.0,0
-6,Sassuolo,Thorstvedt,C,5.5,5.0,0
-6,Sassuolo,Lipani,C,55.0,55.0,0
+6,Roma,Mancini,D,6.5,6.5,0
+6,Roma,Molina N.,D,6.0,6.0,0
+6,Roma,N'Dicka,,6.0,6.0,0
+6,Roma,Pellegrini Lo.,C,6.0,6.0,0
+6,Roma,Rensch,D,6.0,6.0,0
+6,Roma,Soulè,,5.5,5.0,0
+6,Roma,Wesley,D,6.0,6.0,0
 6,Sassuolo,Adzic,C,6.0,6.0,0
 6,Sassuolo,Bakola,C,6.5,6.5,0
 6,Sassuolo,Berardi,A,5.5,5.0,0
-6,Sassuolo,Esposito Se.,A,6.5,6.5,0
-6,Sassuolo,Laurient&#xE8;,,6.5,6.5,0
 6,Sassuolo,Bowie,A,6.0,6.0,0
+6,Sassuolo,Caleta-Car,D,5.5,5.5,0
+6,Sassuolo,Doig,D,6.0,6.0,0
+6,Sassuolo,Esposito Se.,A,6.5,6.5,0
+6,Sassuolo,Laurientè,,6.5,6.5,0
+6,Sassuolo,Leysen F.,D,6.0,6.0,0
+6,Sassuolo,Matic,C,6.0,6.0,0
+6,Sassuolo,Muric,P,6.0,5.0,1
+6,Sassuolo,Odenthal,D,7.0,10.0,0
+6,Sassuolo,Thorstvedt,C,5.5,5.0,0
+6,Sassuolo,Van Der Brempt,D,5.5,5.5,0
+6,Torino,Adams C.,A,6.0,6.0,0
+6,Torino,Belghali,D,5.5,5.5,0
+6,Torino,Braganca,C,7.0,10.0,0
+6,Torino,Cacciamani,C,6.0,6.0,0
+6,Torino,Coco,D,6.5,6.5,0
+6,Torino,Comuzzo,D,5.5,5.5,0
+6,Torino,Ilkhan,C,6.0,6.0,0
+6,Torino,Ismajli,D,6.0,6.0,0
+6,Torino,Kulenovic,A,6.5,9.5,0
+6,Torino,Mandragora,C,6.0,6.0,0
+6,Torino,Oristanio,C,5.5,5.5,0
 6,Torino,Perri,P,6.0,5.0,1
 6,Torino,Rodriguez R.,D,6.0,6.0,0
-6,Torino,Ismajli,D,6.0,6.0,0
-6,Torino,Comuzzo,D,5.5,5.5,0
-6,Torino,Coco,D,6.5,6.5,0
-6,Torino,Belghali,D,5.5,5.5,0
-6,Torino,Mandragora,C,6.0,6.0,0
-6,Torino,Vlasic,C,6.0,6.0,0
-6,Torino,Ilkhan,C,6.0,6.0,0
-6,Torino,Gineitis,C,55.0,55.0,0
-6,Torino,Oristanio,C,5.5,5.5,0
-6,Torino,Cacciamani,C,6.0,6.0,0
-6,Torino,Braganca,C,7.0,10.0,0
 6,Torino,Simeone,A,6.0,6.0,0
-6,Torino,Adams C.,A,6.0,6.0,0
-6,Torino,Kulenovic,A,6.5,9.5,0
-6,Udinese,Okoye,P,4.5,2.5,2
-6,Udinese,Alaba,D,6.0,6.0,0
-6,Udinese,Vojvoda,D,5.5,5.5,0
-6,Udinese,Kamara H.,D,6.0,6.0,0
-6,Udinese,Bertola,D,6.0,5.5,0
-6,Udinese,Ebosse,D,6.0,6.0,0
+6,Torino,Vlasic,C,6.0,6.0,0
 6,Udinese,Abankwah,D,5.5,5.5,0
-6,Udinese,Solet,D,6.0,6.0,0
-6,Udinese,Arizala,D,55.0,55.0,0
-6,Udinese,Zarraga,C,6.0,6.0,0
-6,Udinese,Karlstrom,C,5.5,5.5,0
-6,Udinese,Ekkelenkamp,C,7.0,10.0,0
-6,Udinese,Unai Gomez,C,5.5,5.5,0
-6,Udinese,Jovanovic,C,5.5,5.5,0
+6,Udinese,Alaba,D,6.0,6.0,0
+6,Udinese,Bertola,D,6.0,5.5,0
 6,Udinese,Chakvetadze,C,5.5,5.5,0
 6,Udinese,Davis K.,A,6.0,6.0,0
-6,Venezia,Stankovic F.,P,6.5,3.5,3
-6,Venezia,Juan Jesus,D,4.5,4.0,0
-6,Venezia,Correia T.,D,55.0,55.0,0
-6,Venezia,Sagrado,D,6.5,7.5,0
-6,Venezia,Hainaut,D,6.5,9.5,0
-6,Venezia,Moreno M.,D,4.5,4.0,0
-6,Venezia,Schingtienne,D,55.0,55.0,0
-6,Venezia,Halhal,D,5.0,5.0,0
-6,Venezia,Sohm,C,5.5,5.5,0
-6,Venezia,Basic,C,6.0,6.0,0
-6,Venezia,Helgason,C,55.0,55.0,0
-6,Venezia,Perez K.,C,5.5,5.5,0
-6,Venezia,Yeboah J.,A,6.0,6.0,0
-6,Venezia,Rrahmani Al.,A,55.0,55.0,0
-6,Venezia,Lauberbach,A,55.0,55.0,0
+6,Udinese,Ebosse,D,6.0,6.0,0
+6,Udinese,Ekkelenkamp,C,7.0,10.0,0
+6,Udinese,Jovanovic,C,5.5,5.5,0
+6,Udinese,Kamara H.,D,6.0,6.0,0
+6,Udinese,Karlstrom,C,5.5,5.5,0
+6,Udinese,Okoye,P,4.5,2.5,2
+6,Udinese,Solet,D,6.0,6.0,0
+6,Udinese,Unai Gomez,C,5.5,5.5,0
+6,Udinese,Vojvoda,D,5.5,5.5,0
+6,Udinese,Zarraga,C,6.0,6.0,0
 6,Venezia,Adams A.,A,5.5,5.5,0
-7,Atalanta,Carnesecchi,P,6.5,6.5,0
-7,Atalanta,Zappacosta,D,5.5,5.5,0
-7,Atalanta,Kolasinac,D,6.0,6.0,0
+6,Venezia,Basic,C,6.0,6.0,0
+6,Venezia,Hainaut,D,6.5,9.5,0
+6,Venezia,Halhal,D,5.0,5.0,0
+6,Venezia,Juan Jesus,D,4.5,4.0,0
+6,Venezia,Moreno M.,D,4.5,4.0,0
+6,Venezia,Perez K.,C,5.5,5.5,0
+6,Venezia,Sagrado,D,6.5,7.5,0
+6,Venezia,Sohm,C,5.5,5.5,0
+6,Venezia,Stankovic F.,P,6.5,3.5,3
+6,Venezia,Yeboah J.,A,6.0,6.0,0
 7,Atalanta,Bellanova,D,6.0,7.0,0
-7,Atalanta,Kristensen T.,D,4.5,4.5,0
 7,Atalanta,Bernasconi,D,5.0,5.0,0
+7,Atalanta,Carnesecchi,P,6.5,6.5,0
+7,Atalanta,De Ketelaere,A,5.0,5.0,0
+7,Atalanta,Ederson D.S.,C,5.0,4.5,0
+7,Atalanta,Gaetano,C,7.0,10.0,0
+7,Atalanta,Kolasinac,D,6.0,6.0,0
+7,Atalanta,Kristensen T.,D,4.5,4.5,0
+7,Atalanta,Krstovic,A,6.5,9.5,0
 7,Atalanta,Obric,D,4.5,4.0,0
 7,Atalanta,Pasalic,C,5.5,5.5,0
-7,Atalanta,Gaetano,C,7.0,10.0,0
-7,Atalanta,Samardzic,C,5.5,5.5,0
-7,Atalanta,Zalewski,C,6.5,7.5,0
-7,Atalanta,Ederson D.S.,C,5.0,4.5,0
 7,Atalanta,Rowe,C,5.0,5.0,0
+7,Atalanta,Samardzic,C,5.5,5.5,0
 7,Atalanta,Scamacca,A,6.0,6.0,0
-7,Atalanta,De Ketelaere,A,5.0,5.0,0
-7,Atalanta,Krstovic,A,6.5,9.5,0
-7,Bologna,Skorupski,P,6.0,3.0,3
-7,Bologna,Darmian,D,6.0,6.0,0
-7,Bologna,Zortea,D,5.5,5.5,0
-7,Bologna,Miranda J.,D,6.5,7.0,0
-7,Bologna,Casale,D,5.5,5.5,0
-7,Bologna,Theate,D,6.0,5.5,0
-7,Bologna,Helland,D,5.5,5.5,0
+7,Atalanta,Zalewski,C,6.5,7.5,0
+7,Atalanta,Zappacosta,D,5.5,5.5,0
 7,Bologna,Bernardeschi,C,6.0,5.5,0
 7,Bologna,Cambiaghi,C,6.0,6.0,0
-7,Bologna,Pobega,C,7.0,9.5,0
-7,Bologna,Ferguson,C,5.5,5.5,0
-7,Bologna,Moro N.,C,5.5,5.5,0
-7,Bologna,Piccoli,A,6.0,6.0,0
+7,Bologna,Casale,D,5.5,5.5,0
+7,Bologna,Darmian,D,6.0,6.0,0
 7,Bologna,Dovbyk,A,5.5,5.5,0
 7,Bologna,Enem,A,5.5,5.5,0
+7,Bologna,Ferguson,C,5.5,5.5,0
+7,Bologna,Helland,D,5.5,5.5,0
+7,Bologna,Miranda J.,D,6.5,7.0,0
+7,Bologna,Moro N.,C,5.5,5.5,0
+7,Bologna,Piccoli,A,6.0,6.0,0
+7,Bologna,Pobega,C,7.0,9.5,0
+7,Bologna,Skorupski,P,6.0,3.0,3
+7,Bologna,Theate,D,6.0,5.5,0
+7,Bologna,Zortea,D,5.5,5.5,0
+7,Cagliari,Adopo,C,4.0,4.0,0
 7,Cagliari,Caprile,P,5.5,1.5,4
+7,Cagliari,Fadera,C,5.5,5.0,0
+7,Cagliari,Kevin Carlos,A,5.5,5.5,0
+7,Cagliari,Maldini,A,5.0,5.0,0
+7,Cagliari,Mendy P.,A,5.5,5.5,0
 7,Cagliari,Mina,D,4.0,4.0,0
+7,Cagliari,Nzola,A,5.0,5.0,0
 7,Cagliari,Obert,D,4.0,4.0,0
 7,Cagliari,Rodriguez Ju.,D,4.5,4.5,0
-7,Cagliari,Z&#xE8; Pedro,,4.5,4.5,0
-7,Cagliari,Sugawara,D,5.5,5.5,0
-7,Cagliari,Deiola,C,55.0,55.0,0
-7,Cagliari,Winks,C,5.0,4.5,0
-7,Cagliari,Adopo,C,4.0,4.0,0
-7,Cagliari,Fadera,C,5.5,5.0,0
-7,Cagliari,Liteta,C,55.0,55.0,0
 7,Cagliari,Romano,C,4.5,4.5,0
-7,Cagliari,Maldini,A,5.0,5.0,0
-7,Cagliari,Nzola,A,5.0,5.0,0
-7,Cagliari,Mendy P.,A,5.5,5.5,0
-7,Cagliari,Kevin Carlos,A,5.5,5.5,0
+7,Cagliari,Sugawara,D,5.5,5.5,0
+7,Cagliari,Winks,C,5.0,4.5,0
+7,Cagliari,Zè Pedro,,4.5,4.5,0
 7,Como,Butez,P,6.5,5.5,1
-7,Como,Chalobah T.,D,55.0,55.0,0
-7,Como,Kambwala,D,55.0,55.0,0
-7,Como,Valle,D,6.5,7.0,0
-7,Como,Ramon,D,7.0,6.5,0
-7,Como,Kempf,D,6.5,6.5,0
-7,Como,Smolcic I.,D,6.0,6.0,0
-7,Como,Kaiki,D,6.0,6.0,0
 7,Como,Caqueret,C,6.5,7.5,0
-7,Como,Ricci S.,C,55.0,55.0,0
 7,Como,Da Cunha,C,6.0,6.0,0
-7,Como,Perrone,C,6.0,6.0,0
-7,Como,Liberali,C,7.0,10.0,0
-7,Como,Paz N.,C,7.5,11.0,0
-7,Como,Milla,C,6.5,6.5,0
 7,Como,Douvikas,A,7.0,10.0,0
-7,Fiorentina,De Gea,P,5.5,2.5,3
-7,Fiorentina,Dragusin,D,5.0,5.0,0
-7,Fiorentina,Pongracic,D,6.0,9.0,0
-7,Fiorentina,Dod&#xF2;,,6.0,6.0,0
-7,Fiorentina,Jimenez A.,D,5.5,5.5,0
-7,Fiorentina,Valdepenas,D,5.5,5.5,0
-7,Fiorentina,Viery,D,5.0,5.0,0
-7,Fiorentina,Fagioli,C,6.0,6.0,0
+7,Como,Kaiki,D,6.0,6.0,0
+7,Como,Kempf,D,6.5,6.5,0
+7,Como,Liberali,C,7.0,10.0,0
+7,Como,Milla,C,6.5,6.5,0
+7,Como,Paz N.,C,7.5,11.0,0
+7,Como,Perrone,C,6.0,6.0,0
+7,Como,Ramon,D,7.0,6.5,0
+7,Como,Smolcic I.,D,6.0,6.0,0
+7,Como,Valle,D,6.5,7.0,0
 7,Fiorentina,Brescianini,C,6.0,6.0,0
+7,Fiorentina,De Gea,P,5.5,2.5,3
+7,Fiorentina,Dodò,,6.0,6.0,0
+7,Fiorentina,Dragusin,D,5.0,5.0,0
+7,Fiorentina,Fagioli,C,6.0,6.0,0
+7,Fiorentina,Gnonto,A,5.5,5.5,0
+7,Fiorentina,Goncalves P.,C,5.0,5.0,0
+7,Fiorentina,Jimenez A.,D,5.5,5.5,0
+7,Fiorentina,Mastantuono,C,6.0,5.5,0
 7,Fiorentina,Ndour,C,5.5,5.0,0
 7,Fiorentina,Njie,C,5.0,5.0,0
-7,Fiorentina,Mastantuono,C,6.0,5.5,0
-7,Fiorentina,Goncalves P.,C,5.0,5.0,0
-7,Fiorentina,Beto,A,55.0,55.0,0
 7,Fiorentina,Pellegrino M.,A,5.0,5.0,0
-7,Fiorentina,Gnonto,A,5.5,5.5,0
-7,Frosinone,Palmisani,P,6.0,4.0,2
-7,Frosinone,Monterisi,D,5.5,5.5,0
-7,Frosinone,Amey,D,55.0,55.0,0
-7,Frosinone,Cittadini,D,6.5,6.5,0
-7,Frosinone,Oyono A.,D,6.5,6.5,0
+7,Fiorentina,Pongracic,D,6.0,9.0,0
+7,Fiorentina,Valdepenas,D,5.5,5.5,0
+7,Fiorentina,Viery,D,5.0,5.0,0
 7,Frosinone,Bracaglia,D,6.0,6.0,0
-7,Frosinone,Omar Fayed,D,6.0,6.0,0
-7,Frosinone,Zerbin,C,6.0,6.0,0
-7,Frosinone,Masini,C,7.0,7.0,0
-7,Frosinone,Cal&#xF2;,,7.5,11.5,0
-7,Frosinone,Cichella,C,55.0,55.0,0
-7,Frosinone,Schmid,C,6.5,6.5,0
-7,Frosinone,Raimondo,A,8.5,17.5,0
-7,Frosinone,Kvernadze,A,7.0,7.0,0
+7,Frosinone,Calò,,7.5,11.5,0
+7,Frosinone,Cittadini,D,6.5,6.5,0
 7,Frosinone,Ghedjemis,A,6.5,6.5,0
-7,Frosinone,Birligea,A,55.0,55.0,0
+7,Frosinone,Kvernadze,A,7.0,7.0,0
+7,Frosinone,Masini,C,7.0,7.0,0
+7,Frosinone,Monterisi,D,5.5,5.5,0
+7,Frosinone,Omar Fayed,D,6.0,6.0,0
+7,Frosinone,Oyono A.,D,6.5,6.5,0
+7,Frosinone,Palmisani,P,6.0,4.0,2
+7,Frosinone,Raimondo,A,8.5,17.5,0
+7,Frosinone,Schmid,C,6.5,6.5,0
+7,Frosinone,Zerbin,C,6.0,6.0,0
 7,Genoa,Bijlow,P,6.0,4.0,2
-7,Genoa,Vasquez,D,5.5,5.0,0
-7,Genoa,Ostigard,D,5.5,5.0,0
-7,Genoa,Marcandalli,D,5.5,5.5,0
-7,Genoa,Puczka,D,5.0,5.0,0
 7,Genoa,El Shaarawy,C,6.0,6.0,0
-7,Genoa,Messias,C,5.5,5.5,0
-7,Genoa,Frendrup,C,5.5,5.5,0
 7,Genoa,Ellertsson,C,5.5,5.0,0
-7,Genoa,Amorim,C,55.0,55.0,0
-7,Genoa,Wiafe,C,5.5,5.5,0
-7,Genoa,Vitinha O.,A,5.5,5.5,0
+7,Genoa,Frendrup,C,5.5,5.5,0
+7,Genoa,Marcandalli,D,5.5,5.5,0
+7,Genoa,Messias,C,5.5,5.5,0
 7,Genoa,Osmajic,A,5.5,5.5,0
-7,Genoa,Robinho Junior,A,55.0,55.0,0
-7,Inter,Martinez Jo.,P,6.0,5.0,1
-7,Inter,Dimarco,D,6.0,6.0,0
-7,Inter,Bastoni,D,6.0,6.0,0
+7,Genoa,Ostigard,D,5.5,5.0,0
+7,Genoa,Puczka,D,5.0,5.0,0
+7,Genoa,Vasquez,D,5.5,5.0,0
+7,Genoa,Vitinha O.,A,5.5,5.5,0
+7,Genoa,Wiafe,C,5.5,5.5,0
 7,Inter,Akanji,D,6.0,6.0,0
-7,Inter,Carlos Augusto,D,7.5,11.0,0
-7,Inter,Bisseck,D,6.0,6.0,0
-7,Inter,Zielinski,C,6.5,7.5,0
 7,Inter,Barella,C,6.5,7.5,0
+7,Inter,Bastoni,D,6.0,6.0,0
+7,Inter,Bisseck,D,6.0,6.0,0
+7,Inter,Bonny,A,7.0,10.0,0
 7,Inter,Calhanoglu,C,6.0,6.0,0
-7,Inter,Mkhitaryan,C,6.5,6.5,0
-7,Inter,Luis Henrique,C,5.0,5.0,0
+7,Inter,Carlos Augusto,D,7.5,11.0,0
+7,Inter,Dimarco,D,6.0,6.0,0
 7,Inter,Diouf,C,6.5,6.5,0
+7,Inter,Esposito F.P.,A,5.5,5.0,0
+7,Inter,Luis Henrique,C,5.0,5.0,0
+7,Inter,Martinez Jo.,P,6.0,5.0,1
+7,Inter,Mkhitaryan,C,6.5,6.5,0
 7,Inter,Sucic P.,C,5.5,5.5,0
 7,Inter,Thuram,A,7.0,9.5,0
-7,Inter,Bonny,A,7.0,10.0,0
-7,Inter,Esposito F.P.,A,5.5,5.0,0
-7,Juventus,Vicario,P,6.0,3.0,3
+7,Inter,Zielinski,C,6.5,7.5,0
+7,Juventus,Alajbegovic,C,6.0,6.0,0
 7,Juventus,Bremer,D,4.5,4.5,0
-7,Juventus,Celik,D,5.0,5.0,0
-7,Juventus,Kalulu,D,5.5,5.5,0
 7,Juventus,Cambiaso,D,6.0,6.0,0
-7,Juventus,Lucum&#xEC;,,5.0,5.0,0
-7,Juventus,Gonzalez N.,C,5.0,5.0,0
+7,Juventus,Celik,D,5.0,5.0,0
+7,Juventus,Conceicao,C,5.5,5.5,0
 7,Juventus,Douglas Luiz,C,5.5,5.5,0
+7,Juventus,Gonzalez N.,C,5.0,5.0,0
+7,Juventus,Kalulu,D,5.5,5.5,0
+7,Juventus,Kolo Muani,A,5.0,5.0,0
+7,Juventus,Lucumì,,5.0,5.0,0
 7,Juventus,McKennie,C,5.5,5.5,0
 7,Juventus,Sarr P.,C,5.0,5.0,0
-7,Juventus,Zhegrova,C,5.5,5.5,0
-7,Juventus,Conceicao,C,5.5,5.5,0
-7,Juventus,Alajbegovic,C,6.0,6.0,0
-7,Juventus,Boga,A,55.0,55.0,0
-7,Juventus,Kolo Muani,A,5.0,5.0,0
+7,Juventus,Vicario,P,6.0,3.0,3
 7,Juventus,Woltemade,A,5.5,5.5,0
-7,Lazio,Mandas,P,6.0,6.0,0
-7,Lazio,Lazzari,D,55.0,55.0,0
-7,Lazio,Pedraza,D,55.0,55.0,0
-7,Lazio,Tavares N.,D,7.0,8.0,0
-7,Lazio,Provstgaard,D,7.0,10.0,0
-7,Lazio,Floriani Mussolini,D,6.5,6.5,0
-7,Lazio,Sutalo J.,D,6.5,6.5,0
-7,Lazio,Zaccagni,C,6.5,7.0,0
-7,Lazio,Frattesi,C,6.0,6.0,0
+7,Juventus,Zhegrova,C,5.5,5.5,0
 7,Lazio,Belahyane,C,7.0,7.0,0
-7,Lazio,Isaksen,C,7.0,10.0,0
 7,Lazio,Dele-Bashiru,C,7.0,10.0,0
-7,Lazio,Taylor K.,C,6.5,6.0,0
-7,Lazio,Pinamonti,A,6.0,7.0,0
+7,Lazio,Floriani Mussolini,D,6.5,6.5,0
+7,Lazio,Frattesi,C,6.0,6.0,0
+7,Lazio,Isaksen,C,7.0,10.0,0
+7,Lazio,Mandas,P,6.0,6.0,0
 7,Lazio,Noslin,A,5.5,5.5,0
+7,Lazio,Pinamonti,A,6.0,7.0,0
+7,Lazio,Provstgaard,D,7.0,10.0,0
+7,Lazio,Sutalo J.,D,6.5,6.5,0
+7,Lazio,Tavares N.,D,7.0,8.0,0
+7,Lazio,Taylor K.,C,6.5,6.0,0
+7,Lazio,Zaccagni,C,6.5,7.0,0
+7,Lecce,Coulibaly L.,C,6.0,6.0,0
+7,Lecce,Esteban,A,6.0,6.0,0
 7,Lecce,Falcone,P,6.0,6.0,0
+7,Lecce,Fatah,A,5.5,5.5,0
 7,Lecce,Gallo,D,7.0,8.0,0
 7,Lecce,Gaspar K.,D,7.5,10.5,0
+7,Lecce,Geubbels,A,5.0,5.0,0
+7,Lecce,Kaba,C,6.0,6.0,0
+7,Lecce,Maleh,C,6.0,6.0,0
+7,Lecce,N'Dri,,7.5,10.5,0
+7,Lecce,Ngom,C,6.0,6.0,0
+7,Lecce,Pierotti,C,6.0,6.0,0
+7,Lecce,Siebert,D,7.0,10.0,0
 7,Lecce,Tiago Gabriel,D,7.0,7.0,0
 7,Lecce,Veiga D.,D,6.5,6.5,0
-7,Lecce,Siebert,D,7.0,10.0,0
-7,Lecce,Maleh,C,6.0,6.0,0
-7,Lecce,Coulibaly L.,C,6.0,6.0,0
-7,Lecce,Kaba,C,6.0,6.0,0
-7,Lecce,Pierotti,C,6.0,6.0,0
-7,Lecce,Ngom,C,6.0,6.0,0
-7,Lecce,Monteiro J.,C,55.0,55.0,0
-7,Lecce,Geubbels,A,5.0,5.0,0
-7,Lecce,N&#x27;Dri,,7.5,10.5,0
-7,Lecce,Fatah,A,5.5,5.5,0
-7,Lecce,Esteban,A,6.0,6.0,0
-7,Milan,Maignan,P,6.5,4.5,2
-7,Milan,Tomori,D,55.0,55.0,0
-7,Milan,Pavlovic,D,6.0,6.0,0
-7,Milan,Estupinan,D,5.5,5.5,0
-7,Milan,De Winter,D,5.5,5.5,0
-7,Milan,Gila,D,7.0,10.0,0
-7,Milan,Rabiot,C,7.5,11.0,0
-7,Milan,Pulisic,C,6.5,6.5,0
-7,Milan,Modric,C,6.5,6.5,0
-7,Milan,Loftus-Cheek,C,6.0,6.0,0
 7,Milan,Chukwueze,C,6.0,6.0,0
-7,Milan,Musah,C,6.0,6.0,0
-7,Milan,Moreira,C,7.0,8.0,0
-7,Milan,Jashari,C,6.0,6.0,0
+7,Milan,De Winter,D,5.5,5.5,0
+7,Milan,Estupinan,D,5.5,5.5,0
+7,Milan,Gila,D,7.0,10.0,0
 7,Milan,Hutchinson,C,5.5,5.5,0
+7,Milan,Jashari,C,6.0,6.0,0
+7,Milan,Loftus-Cheek,C,6.0,6.0,0
+7,Milan,Maignan,P,6.5,4.5,2
+7,Milan,Modric,C,6.5,6.5,0
+7,Milan,Moreira,C,7.0,8.0,0
+7,Milan,Musah,C,6.0,6.0,0
+7,Milan,Pavlovic,D,6.0,6.0,0
+7,Milan,Pulisic,C,6.5,6.5,0
+7,Milan,Rabiot,C,7.5,11.0,0
 7,Milan,Ramos G.,A,6.5,6.5,0
-7,Monza,Tornqvist,P,7.0,7.0,0
-7,Monza,Carboni A.,D,7.0,7.0,0
+7,Monza,Akinsanmiro,C,7.0,7.0,0
 7,Monza,Birindelli,D,6.5,6.0,0
+7,Monza,Carboni A.,D,7.0,7.0,0
+7,Monza,Colpani,C,6.5,6.5,0
+7,Monza,Foe Ondoa,C,7.0,8.0,0
 7,Monza,Goglichidze,D,7.0,7.0,0
 7,Monza,Kouadio,D,7.5,10.5,0
-7,Monza,Bakoune,D,55.0,55.0,0
 7,Monza,Mangas,D,6.5,6.5,0
-7,Monza,Colpani,C,6.5,6.5,0
-7,Monza,Folorunsho,C,55.0,55.0,0
-7,Monza,Forson O.,C,55.0,55.0,0
-7,Monza,Akinsanmiro,C,7.0,7.0,0
-7,Monza,Foe Ondoa,C,7.0,8.0,0
-7,Monza,Cutrone,A,55.0,55.0,0
 7,Monza,Mota,A,6.5,7.5,0
-7,Monza,Varela G.,A,8.5,15.5,0
 7,Monza,Robinson J.,A,7.5,10.5,0
-7,Napoli,Meret,P,6.0,5.0,1
-7,Napoli,Spinazzola,D,5.5,5.5,0
-7,Napoli,Di Lorenzo,D,5.5,5.5,0
-7,Napoli,Rrahmani,D,5.0,5.0,0
+7,Monza,Tornqvist,P,7.0,7.0,0
+7,Monza,Varela G.,A,8.5,15.5,0
 7,Napoli,Badiashile,D,5.5,5.5,0
-7,Napoli,Olivera,D,55.0,55.0,0
 7,Napoli,Beukema,D,6.0,6.0,0
-7,Napoli,Politano,C,6.0,6.0,0
 7,Napoli,De Bruyne,C,5.0,2.0,0
-7,Napoli,Lobotka,C,6.0,6.0,0
-7,Napoli,McTominay,C,5.5,5.5,0
+7,Napoli,Di Lorenzo,D,5.5,5.5,0
 7,Napoli,Gilmour,C,6.0,6.0,0
-7,Napoli,Hojlund,A,6.5,6.5,0
-7,Napoli,Lucca,A,5.0,5.0,0
 7,Napoli,Giovane,A,5.5,5.5,0
+7,Napoli,Hojlund,A,6.5,6.5,0
+7,Napoli,Lobotka,C,6.0,6.0,0
+7,Napoli,Lucca,A,5.0,5.0,0
+7,Napoli,McTominay,C,5.5,5.5,0
+7,Napoli,Meret,P,6.0,5.0,1
+7,Napoli,Politano,C,6.0,6.0,0
+7,Napoli,Rrahmani,D,5.0,5.0,0
 7,Napoli,Santos A.,A,6.5,6.5,0
-7,Parma,Corvi,P,6.0,3.0,3
-7,Parma,Diego Carlos,D,5.0,4.5,0
-7,Parma,Valeri,D,5.5,5.5,0
-7,Parma,Delprato,D,5.0,5.0,0
-7,Parma,Troilo,D,5.0,4.5,0
+7,Napoli,Spinazzola,D,5.5,5.5,0
+7,Parma,Bernabè,,6.0,6.0,0
 7,Parma,Britschgi,D,5.0,4.5,0
+7,Parma,Corvi,P,6.0,3.0,3
+7,Parma,Delprato,D,5.0,5.0,0
+7,Parma,Diallo O.,C,6.0,6.0,0
+7,Parma,Diego Carlos,D,5.0,4.5,0
 7,Parma,Drobnic,D,5.5,5.5,0
 7,Parma,Fabbian,C,5.5,5.5,0
-7,Parma,Bernab&#xE8;,,6.0,6.0,0
-7,Parma,Keita M.,C,5.5,5.5,0
-7,Parma,Ordonez C.,C,55.0,55.0,0
-7,Parma,Diallo O.,C,6.0,6.0,0
-7,Parma,Tour&#xE8; E.,,5.5,5.5,0
 7,Parma,Frigan,A,6.0,6.0,0
-7,Parma,Romero D.,A,6.0,6.0,0
+7,Parma,Keita M.,C,5.5,5.5,0
 7,Parma,Lontani,A,5.5,5.5,0
-7,Roma,Gollini,P,6.0,6.0,0
-7,Roma,N&#x27;Dicka,,6.0,6.0,0
+7,Parma,Romero D.,A,6.0,6.0,0
+7,Parma,Tourè E.,,5.5,5.5,0
+7,Parma,Troilo,D,5.0,4.5,0
+7,Parma,Valeri,D,5.5,5.5,0
 7,Roma,Balerdi,D,6.5,6.5,0
+7,Roma,Castro S.,A,7.0,10.0,0
+7,Roma,De Roon,C,6.0,6.0,0
+7,Roma,Gollini,P,6.0,6.0,0
 7,Roma,Hermoso,D,6.0,6.0,0
-7,Roma,Ghilardi,D,55.0,55.0,0
-7,Roma,Rensch,D,5.5,5.5,0
-7,Roma,Wesley,D,55.0,55.0,0
 7,Roma,Koulierakis,D,6.0,6.0,0
 7,Roma,Lulli,D,7.0,10.0,0
-7,Roma,De Roon,C,6.0,6.0,0
+7,Roma,Mora,C,6.0,6.0,0
+7,Roma,N'Dicka,,6.0,6.0,0
 7,Roma,Pellegrini Lo.,C,6.0,6.0,0
 7,Roma,Pisilli,C,6.5,6.0,0
-7,Roma,Mora,C,6.0,6.0,0
-7,Roma,Di Nunzio,,55.0,55.0,0
-7,Roma,Soul&#xE8;,,7.0,6.5,0
-7,Roma,Castro S.,A,7.0,10.0,0
-7,Sassuolo,Muric,P,4.0,0.0,4
-7,Sassuolo,Caleta-Car,D,4.5,4.5,0
-7,Sassuolo,Doig,D,5.0,5.0,0
-7,Sassuolo,Van Der Brempt,D,5.0,5.0,0
-7,Sassuolo,Odenthal,D,5.0,5.0,0
-7,Sassuolo,Obrador,D,6.0,6.0,0
-7,Sassuolo,Matic,C,5.5,5.5,0
-7,Sassuolo,Volpato,C,55.0,55.0,0
-7,Sassuolo,Thorstvedt,C,6.5,9.5,0
-7,Sassuolo,Lipani,C,6.0,6.0,0
-7,Sassuolo,Dominguez B.,C,6.0,6.0,0
+7,Roma,Rensch,D,5.5,5.5,0
+7,Roma,Soulè,,7.0,6.5,0
 7,Sassuolo,Bakola,C,5.5,6.5,0
 7,Sassuolo,Berardi,A,7.0,10.0,0
-7,Sassuolo,Esposito Se.,A,6.5,7.5,0
-7,Sassuolo,Laurient&#xE8;,,5.5,5.5,0
 7,Sassuolo,Bowie,A,5.5,5.0,0
-7,Torino,Perri,P,6.5,6.5,0
-7,Torino,Ismajli,D,6.0,5.5,0
-7,Torino,Comuzzo,D,6.5,6.0,0
-7,Torino,Coco,D,6.5,6.5,0
-7,Torino,Belghali,D,7.0,9.0,0
-7,Torino,Mandragora,C,6.0,6.0,0
-7,Torino,Vlasic,C,6.5,6.5,0
-7,Torino,Casadei,C,6.0,6.0,0
-7,Torino,Gineitis,C,5.5,5.5,0
-7,Torino,Cacciamani,C,6.0,6.0,0
+7,Sassuolo,Caleta-Car,D,4.5,4.5,0
+7,Sassuolo,Doig,D,5.0,5.0,0
+7,Sassuolo,Dominguez B.,C,6.0,6.0,0
+7,Sassuolo,Esposito Se.,A,6.5,7.5,0
+7,Sassuolo,Laurientè,,5.5,5.5,0
+7,Sassuolo,Lipani,C,6.0,6.0,0
+7,Sassuolo,Matic,C,5.5,5.5,0
+7,Sassuolo,Muric,P,4.0,0.0,4
+7,Sassuolo,Obrador,D,6.0,6.0,0
+7,Sassuolo,Odenthal,D,5.0,5.0,0
+7,Sassuolo,Thorstvedt,C,6.5,9.5,0
+7,Sassuolo,Van Der Brempt,D,5.0,5.0,0
 7,Torino,Aboukhlal,C,6.0,6.0,0
-7,Torino,Braganca,C,6.5,6.5,0
-7,Torino,Zapata D.,A,55.0,55.0,0
-7,Torino,Simeone,A,8.0,14.0,0
 7,Torino,Adams C.,A,7.0,10.0,0
+7,Torino,Belghali,D,7.0,9.0,0
+7,Torino,Braganca,C,6.5,6.5,0
+7,Torino,Cacciamani,C,6.0,6.0,0
+7,Torino,Casadei,C,6.0,6.0,0
+7,Torino,Coco,D,6.5,6.5,0
+7,Torino,Comuzzo,D,6.5,6.0,0
+7,Torino,Gineitis,C,5.5,5.5,0
+7,Torino,Ismajli,D,6.0,5.5,0
 7,Torino,Kulenovic,A,6.0,6.0,0
-7,Udinese,Okoye,P,6.5,3.5,3
+7,Torino,Mandragora,C,6.0,6.0,0
+7,Torino,Perri,P,6.5,6.5,0
+7,Torino,Simeone,A,8.0,14.0,0
+7,Torino,Vlasic,C,6.5,6.5,0
 7,Udinese,Alaba,D,5.5,5.5,0
-7,Udinese,Vojvoda,D,5.0,5.0,0
-7,Udinese,Zanoli,D,5.5,5.5,0
-7,Udinese,Kamara H.,D,5.5,5.0,0
-7,Udinese,Ebosse,D,5.0,5.0,0
-7,Udinese,Palma,D,5.5,5.5,0
-7,Udinese,Solet,D,4.5,4.5,0
 7,Udinese,Arizala,D,5.0,5.0,0
-7,Udinese,Zarraga,C,5.5,5.5,0
-7,Udinese,Karlstrom,C,4.5,4.5,0
-7,Udinese,Ekkelenkamp,C,4.5,4.5,0
-7,Udinese,Unai Gomez,C,5.5,5.5,0
-7,Udinese,Piotrowski,C,5.5,5.5,0
 7,Udinese,Chakvetadze,C,5.5,5.5,0
 7,Udinese,Davis K.,A,5.0,5.0,0
-7,Venezia,Stankovic F.,P,8.0,11.0,0
+7,Udinese,Ebosse,D,5.0,5.0,0
+7,Udinese,Ekkelenkamp,C,4.5,4.5,0
+7,Udinese,Kamara H.,D,5.5,5.0,0
+7,Udinese,Karlstrom,C,4.5,4.5,0
+7,Udinese,Okoye,P,6.5,3.5,3
+7,Udinese,Palma,D,5.5,5.5,0
+7,Udinese,Piotrowski,C,5.5,5.5,0
+7,Udinese,Solet,D,4.5,4.5,0
+7,Udinese,Unai Gomez,C,5.5,5.5,0
+7,Udinese,Vojvoda,D,5.0,5.0,0
+7,Udinese,Zanoli,D,5.5,5.5,0
+7,Udinese,Zarraga,C,5.5,5.5,0
+7,Venezia,Adams A.,A,7.0,10.0,0
+7,Venezia,Basic,C,6.0,5.5,0
+7,Venezia,Hainaut,D,6.0,6.0,0
+7,Venezia,Halhal,D,6.5,6.5,0
+7,Venezia,Haps,D,6.5,6.5,0
+7,Venezia,Helgason,C,6.0,6.0,0
 7,Venezia,Juan Jesus,D,7.0,7.0,0
 7,Venezia,Mazzocchi,D,6.0,6.0,0
-7,Venezia,Haps,D,6.5,6.5,0
-7,Venezia,Hainaut,D,6.0,6.0,0
 7,Venezia,Moreno M.,D,5.5,5.5,0
-7,Venezia,Schingtienne,D,6.0,6.0,0
-7,Venezia,Halhal,D,6.5,6.5,0
-7,Venezia,Sohm,C,6.5,7.5,0
-7,Venezia,Basic,C,6.0,5.5,0
-7,Venezia,Helgason,C,6.0,6.0,0
 7,Venezia,Perez K.,C,6.5,6.0,0
-7,Venezia,Fanne,C,55.0,55.0,0
-7,Venezia,Yeboah J.,A,6.0,6.0,0
 7,Venezia,Rrahmani Al.,A,6.0,6.0,0
-7,Venezia,Adams A.,A,7.0,10.0,0
-8,Atalanta,Carnesecchi,P,6.0,2.0,4
-8,Atalanta,Zappacosta,D,6.0,7.0,0
+7,Venezia,Schingtienne,D,6.0,6.0,0
+7,Venezia,Sohm,C,6.5,7.5,0
+7,Venezia,Stankovic F.,P,8.0,11.0,0
+7,Venezia,Yeboah J.,A,6.0,6.0,0
 8,Atalanta,Bellanova,D,5.5,5.5,0
-8,Atalanta,Kristensen T.,D,5.0,5.0,0
 8,Atalanta,Bernasconi,D,5.0,5.0,0
+8,Atalanta,Carnesecchi,P,6.0,2.0,4
+8,Atalanta,De Ketelaere,A,7.0,8.0,0
+8,Atalanta,Ederson D.S.,C,5.5,8.0,0
+8,Atalanta,Elmas,C,7.0,10.0,0
+8,Atalanta,Gaetano,C,5.5,5.5,0
+8,Atalanta,Kristensen T.,D,5.0,5.0,0
+8,Atalanta,Krstovic,A,8.5,15.5,0
 8,Atalanta,Obric,D,5.0,5.0,0
 8,Atalanta,Pasalic,C,5.5,5.5,0
-8,Atalanta,Gaetano,C,5.5,5.5,0
-8,Atalanta,Elmas,C,7.0,10.0,0
-8,Atalanta,Samardzic,C,5.5,5.5,0
-8,Atalanta,Zalewski,C,6.0,6.0,0
-8,Atalanta,Ederson D.S.,C,5.5,8.0,0
 8,Atalanta,Rowe,C,6.0,6.0,0
+8,Atalanta,Samardzic,C,5.5,5.5,0
 8,Atalanta,Scamacca,A,5.5,5.5,0
-8,Atalanta,De Ketelaere,A,7.0,8.0,0
-8,Atalanta,Krstovic,A,8.5,15.5,0
-8,Bologna,Skorupski,P,6.0,6.0,0
-8,Bologna,Darmian,D,6.0,6.0,0
-8,Bologna,Zortea,D,6.0,6.0,0
-8,Bologna,Miranda J.,D,6.5,7.5,0
-8,Bologna,Casale,D,7.0,10.0,0
-8,Bologna,Theate,D,6.5,6.5,0
-8,Bologna,Vitik,D,55.0,55.0,0
+8,Atalanta,Zalewski,C,6.0,6.0,0
+8,Atalanta,Zappacosta,D,6.0,7.0,0
 8,Bologna,Alhassane,D,6.0,6.0,0
-8,Bologna,Bernardeschi,C,7.0,9.5,0
-8,Bologna,Odgaard,C,5.5,5.5,0
-8,Bologna,Cambiaghi,C,6.5,6.5,0
-8,Bologna,Pobega,C,6.0,6.0,0
-8,Bologna,Ferguson,C,6.5,6.5,0
-8,Bologna,Mbangula,C,55.0,55.0,0
 8,Bologna,Amondarain,C,6.0,6.0,0
+8,Bologna,Bernardeschi,C,7.0,9.5,0
+8,Bologna,Cambiaghi,C,6.5,6.5,0
+8,Bologna,Casale,D,7.0,10.0,0
+8,Bologna,Darmian,D,6.0,6.0,0
+8,Bologna,Ferguson,C,6.5,6.5,0
 8,Bologna,Libra,C,6.0,6.0,0
+8,Bologna,Miranda J.,D,6.5,7.5,0
+8,Bologna,Odgaard,C,5.5,5.5,0
+8,Bologna,Pobega,C,6.0,6.0,0
+8,Bologna,Skorupski,P,6.0,6.0,0
+8,Bologna,Theate,D,6.5,6.5,0
+8,Bologna,Zortea,D,6.0,6.0,0
+8,Cagliari,Adopo,C,5.5,5.5,0
 8,Cagliari,Caprile,P,6.0,4.0,2
+8,Cagliari,Deiola,C,4.5,4.0,0
+8,Cagliari,Fadera,C,5.5,5.5,0
+8,Cagliari,Gagliardini,C,5.5,5.0,0
+8,Cagliari,Kevin Carlos,A,5.5,5.5,0
+8,Cagliari,Maldini,A,5.0,5.0,0
+8,Cagliari,Massolin,C,5.5,5.5,0
+8,Cagliari,Mendy P.,A,5.5,5.5,0
 8,Cagliari,Obert,D,5.0,5.0,0
 8,Cagliari,Rodriguez Ju.,D,5.0,5.0,0
-8,Cagliari,Z&#xE8; Pedro,,6.0,5.5,0
-8,Cagliari,Aurelio,D,55.0,55.0,0
-8,Cagliari,Sugawara,D,5.5,5.5,0
-8,Cagliari,Gagliardini,C,5.5,5.0,0
-8,Cagliari,Deiola,C,4.5,4.0,0
-8,Cagliari,Winks,C,6.0,6.0,0
-8,Cagliari,Adopo,C,5.5,5.5,0
-8,Cagliari,Fadera,C,5.5,5.5,0
 8,Cagliari,Romano,C,6.0,6.0,0
-8,Cagliari,Massolin,C,5.5,5.5,0
-8,Cagliari,Maldini,A,5.0,5.0,0
-8,Cagliari,Mendy P.,A,5.5,5.5,0
-8,Cagliari,Kevin Carlos,A,5.5,5.5,0
-8,Como,Butez,P,6.0,6.0,0
-8,Como,Kambwala,D,6.0,6.0,0
-8,Como,Couto,D,6.0,5.5,0
-8,Como,Ramon,D,6.5,6.5,0
-8,Como,Kempf,D,6.5,6.5,0
-8,Como,Smolcic I.,D,6.0,6.0,0
-8,Como,Kaiki,D,7.0,8.0,0
-8,Como,Caqueret,C,6.5,7.5,0
-8,Como,Ricci S.,C,5.5,5.5,0
-8,Como,Da Cunha,C,6.0,6.0,0
-8,Como,Perrone,C,6.5,6.5,0
-8,Como,Baturina,C,5.5,5.5,0
+8,Cagliari,Sugawara,D,5.5,5.5,0
+8,Cagliari,Winks,C,6.0,6.0,0
+8,Cagliari,Zè Pedro,,6.0,5.5,0
 8,Como,Addai,C,6.5,6.5,0
-8,Como,Lahdo,C,55.0,55.0,0
-8,Como,Milla,C,6.5,6.0,0
+8,Como,Baturina,C,5.5,5.5,0
+8,Como,Butez,P,6.0,6.0,0
+8,Como,Caqueret,C,6.5,7.5,0
+8,Como,Couto,D,6.0,5.5,0
+8,Como,Da Cunha,C,6.0,6.0,0
 8,Como,Douvikas,A,7.5,13.5,0
-8,Fiorentina,De Gea,P,7.5,5.5,2
-8,Fiorentina,Dragusin,D,6.5,6.5,0
-8,Fiorentina,Pongracic,D,6.0,6.0,0
-8,Fiorentina,Dod&#xF2;,,5.5,5.0,0
-8,Fiorentina,Jimenez A.,D,7.0,10.0,0
-8,Fiorentina,Joao Mario,D,55.0,55.0,0
-8,Fiorentina,Valdepenas,D,5.0,4.5,0
-8,Fiorentina,Viery,D,5.0,4.5,0
-8,Fiorentina,Fagioli,C,6.0,7.0,0
+8,Como,Kaiki,D,7.0,8.0,0
+8,Como,Kambwala,D,6.0,6.0,0
+8,Como,Kempf,D,6.5,6.5,0
+8,Como,Milla,C,6.5,6.0,0
+8,Como,Perrone,C,6.5,6.5,0
+8,Como,Ramon,D,6.5,6.5,0
+8,Como,Ricci S.,C,5.5,5.5,0
+8,Como,Smolcic I.,D,6.0,6.0,0
 8,Fiorentina,Brescianini,C,6.0,6.0,0
+8,Fiorentina,De Gea,P,7.5,5.5,2
+8,Fiorentina,Dodò,,5.5,5.0,0
+8,Fiorentina,Dragusin,D,6.5,6.5,0
+8,Fiorentina,Fagioli,C,6.0,7.0,0
+8,Fiorentina,Gnonto,A,5.5,5.5,0
+8,Fiorentina,Jimenez A.,D,7.0,10.0,0
+8,Fiorentina,Mastantuono,C,6.5,6.5,0
 8,Fiorentina,Ndour,C,6.0,6.0,0
 8,Fiorentina,Njie,C,5.5,5.5,0
-8,Fiorentina,Mastantuono,C,6.5,6.5,0
-8,Fiorentina,Beto,A,55.0,55.0,0
 8,Fiorentina,Pellegrino M.,A,5.5,5.5,0
-8,Fiorentina,Gnonto,A,5.5,5.5,0
-8,Frosinone,Palmisani,P,6.0,2.0,4
-8,Frosinone,Terzic,D,7.0,9.5,0
-8,Frosinone,Monterisi,D,6.0,6.0,0
-8,Frosinone,Cittadini,D,4.5,4.5,0
-8,Frosinone,Oyono A.,D,6.5,6.5,0
-8,Frosinone,Calvani,D,5.5,5.5,0
+8,Fiorentina,Pongracic,D,6.0,6.0,0
+8,Fiorentina,Valdepenas,D,5.0,4.5,0
+8,Fiorentina,Viery,D,5.0,4.5,0
 8,Frosinone,Bracaglia,D,5.5,5.0,0
-8,Frosinone,Tchato,D,55.0,55.0,0
-8,Frosinone,Zerbin,C,6.0,6.0,0
-8,Frosinone,Masini,C,5.5,5.5,0
-8,Frosinone,Cal&#xF2;,,7.5,10.5,0
+8,Frosinone,Calvani,D,5.5,5.5,0
+8,Frosinone,Calò,,7.5,10.5,0
 8,Frosinone,Cichella,C,6.0,6.0,0
-8,Frosinone,Schmid,C,8.0,14.0,0
-8,Frosinone,Raimondo,A,5.5,5.0,0
-8,Frosinone,Kvernadze,A,6.0,5.5,0
+8,Frosinone,Cittadini,D,4.5,4.5,0
 8,Frosinone,Ghedjemis,A,8.0,11.0,0
+8,Frosinone,Kvernadze,A,6.0,5.5,0
+8,Frosinone,Masini,C,5.5,5.5,0
+8,Frosinone,Monterisi,D,6.0,6.0,0
+8,Frosinone,Oyono A.,D,6.5,6.5,0
+8,Frosinone,Palmisani,P,6.0,2.0,4
+8,Frosinone,Raimondo,A,5.5,5.0,0
+8,Frosinone,Schmid,C,8.0,14.0,0
+8,Frosinone,Terzic,D,7.0,9.5,0
+8,Frosinone,Zerbin,C,6.0,6.0,0
 8,Genoa,Bijlow,P,7.0,7.0,0
-8,Genoa,Vasquez,D,6.0,6.0,0
-8,Genoa,Ostigard,D,6.5,6.5,0
-8,Genoa,Marcandalli,D,6.0,6.0,0
-8,Genoa,Otoa,D,6.0,5.5,0
-8,Genoa,Puczka,D,55.0,55.0,0
-8,Genoa,Mitaj,D,6.0,6.0,0
-8,Genoa,El Shaarawy,C,6.5,7.5,0
-8,Genoa,Traor&#xE8; Hj.,,6.5,6.5,0
-8,Genoa,Messias,C,6.0,6.0,0
-8,Genoa,Frendrup,C,6.0,6.0,0
-8,Genoa,Ellertsson,C,7.0,10.0,0
-8,Genoa,Amorim,C,55.0,55.0,0
-8,Genoa,Wiafe,C,6.0,6.0,0
 8,Genoa,Colombo,A,6.0,6.0,0
+8,Genoa,El Shaarawy,C,6.5,7.5,0
+8,Genoa,Ellertsson,C,7.0,10.0,0
+8,Genoa,Frendrup,C,6.0,6.0,0
+8,Genoa,Marcandalli,D,6.0,6.0,0
+8,Genoa,Messias,C,6.0,6.0,0
+8,Genoa,Mitaj,D,6.0,6.0,0
 8,Genoa,Osmajic,A,6.0,6.0,0
-8,Inter,Provedel,P,5.5,4.5,1
-8,Inter,Dimarco,D,6.0,6.0,0
-8,Inter,Bastoni,D,6.0,6.0,0
+8,Genoa,Ostigard,D,6.5,6.5,0
+8,Genoa,Otoa,D,6.0,5.5,0
+8,Genoa,Traorè Hj.,,6.5,6.5,0
+8,Genoa,Vasquez,D,6.0,6.0,0
+8,Genoa,Wiafe,C,6.0,6.0,0
 8,Inter,Akanji,D,6.5,6.5,0
-8,Inter,Carlos Augusto,D,6.5,6.5,0
-8,Inter,Bisseck,D,6.0,6.0,0
-8,Inter,Zielinski,C,7.0,10.0,0
 8,Inter,Barella,C,6.0,6.0,0
+8,Inter,Bastoni,D,6.0,6.0,0
+8,Inter,Bisseck,D,6.0,6.0,0
+8,Inter,Bonny,A,6.0,6.0,0
 8,Inter,Calhanoglu,C,6.0,6.0,0
-8,Inter,Mkhitaryan,C,5.5,5.5,0
+8,Inter,Carlos Augusto,D,6.5,6.5,0
+8,Inter,Dimarco,D,6.0,6.0,0
 8,Inter,Diouf,C,6.0,7.0,0
+8,Inter,Esposito F.P.,A,5.5,5.5,0
+8,Inter,Mkhitaryan,C,5.5,5.5,0
+8,Inter,Provedel,P,5.5,4.5,1
 8,Inter,Sucic P.,C,6.5,6.5,0
 8,Inter,Thuram,A,7.5,10.5,0
-8,Inter,Bonny,A,6.0,6.0,0
-8,Inter,Esposito F.P.,A,5.5,5.5,0
-8,Inter,Lavelli,,55.0,55.0,0
-8,Juventus,Vicario,P,6.0,6.0,0
-8,Juventus,Bremer,D,6.5,6.5,0
-8,Juventus,Kalulu,D,6.5,6.5,0
-8,Juventus,Cambiaso,D,5.5,5.5,0
-8,Juventus,Gatti,D,7.0,8.0,0
-8,Juventus,Cabal,D,6.0,6.0,0
-8,Juventus,Lucum&#xEC;,,6.5,6.5,0
-8,Juventus,Douglas Luiz,C,7.5,11.5,0
-8,Juventus,McKennie,C,7.0,10.0,0
-8,Juventus,Sarr P.,C,55.0,55.0,0
-8,Juventus,Koopmeiners,C,6.5,6.5,0
-8,Juventus,Alajbegovic,C,55.0,55.0,0
+8,Inter,Zielinski,C,7.0,10.0,0
 8,Juventus,Boga,A,6.0,6.0,0
+8,Juventus,Bremer,D,6.5,6.5,0
+8,Juventus,Cabal,D,6.0,6.0,0
+8,Juventus,Cambiaso,D,5.5,5.5,0
+8,Juventus,Douglas Luiz,C,7.5,11.5,0
+8,Juventus,Gatti,D,7.0,8.0,0
+8,Juventus,Kalulu,D,6.5,6.5,0
 8,Juventus,Kolo Muani,A,5.5,5.5,0
+8,Juventus,Koopmeiners,C,6.5,6.5,0
+8,Juventus,Lucumì,,6.5,6.5,0
+8,Juventus,McKennie,C,7.0,10.0,0
+8,Juventus,Vicario,P,6.0,6.0,0
 8,Juventus,Woltemade,A,6.0,6.0,0
-8,Lazio,Mandas,P,6.5,5.5,1
-8,Lazio,Lazzari,D,6.0,6.0,0
-8,Lazio,Pedraza,D,6.0,6.0,0
-8,Lazio,Tavares N.,D,6.5,6.5,0
-8,Lazio,Leite,D,6.0,6.0,0
-8,Lazio,Provstgaard,D,6.0,5.5,0
-8,Lazio,Floriani Mussolini,D,5.5,5.5,0
-8,Lazio,Sutalo J.,D,6.0,6.0,0
-8,Lazio,Zaccagni,C,6.0,6.0,0
-8,Lazio,Frattesi,C,6.0,6.0,0
 8,Lazio,Belahyane,C,6.5,6.5,0
-8,Lazio,Isaksen,C,6.5,6.5,0
 8,Lazio,Dele-Bashiru,C,6.0,6.0,0
-8,Lazio,Taylor K.,C,7.0,10.0,0
+8,Lazio,Floriani Mussolini,D,5.5,5.5,0
+8,Lazio,Frattesi,C,6.0,6.0,0
+8,Lazio,Isaksen,C,6.5,6.5,0
+8,Lazio,Lazzari,D,6.0,6.0,0
+8,Lazio,Leite,D,6.0,6.0,0
+8,Lazio,Mandas,P,6.5,5.5,1
 8,Lazio,Noslin,A,5.5,5.5,0
+8,Lazio,Pedraza,D,6.0,6.0,0
+8,Lazio,Provstgaard,D,6.0,5.5,0
+8,Lazio,Sutalo J.,D,6.0,6.0,0
+8,Lazio,Tavares N.,D,6.5,6.5,0
+8,Lazio,Taylor K.,C,7.0,10.0,0
+8,Lazio,Zaccagni,C,6.0,6.0,0
+8,Lecce,Esteban,A,5.5,5.5,0
 8,Lecce,Falcone,P,6.0,4.0,2
+8,Lecce,Fatah,A,5.5,5.5,0
 8,Lecce,Gallo,D,6.0,6.0,0
 8,Lecce,Gaspar K.,D,5.0,4.0,0
+8,Lecce,Geubbels,A,5.0,5.0,0
+8,Lecce,Kaba,C,5.5,5.5,0
+8,Lecce,Maleh,C,5.0,5.0,0
+8,Lecce,Monteiro J.,C,5.0,5.0,0
+8,Lecce,N'Dri,,5.5,5.5,0
+8,Lecce,Ndaba,D,6.0,6.0,0
+8,Lecce,Ngom,C,5.0,5.0,0
+8,Lecce,Siebert,D,6.0,6.0,0
 8,Lecce,Tiago Gabriel,D,5.5,5.5,0
 8,Lecce,Veiga D.,D,5.5,5.5,0
-8,Lecce,Ndaba,D,6.0,6.0,0
-8,Lecce,Siebert,D,6.0,6.0,0
-8,Lecce,Maleh,C,5.0,5.0,0
-8,Lecce,Kaba,C,5.5,5.5,0
-8,Lecce,Ngom,C,5.0,5.0,0
-8,Lecce,Monteiro J.,C,5.0,5.0,0
-8,Lecce,Geubbels,A,5.0,5.0,0
-8,Lecce,N&#x27;Dri,,5.5,5.5,0
-8,Lecce,Stulic,A,55.0,55.0,0
-8,Lecce,Fatah,A,5.5,5.5,0
-8,Lecce,Esteban,A,5.5,5.5,0
-8,Milan,Maignan,P,6.0,6.0,0
-8,Milan,Tomori,D,6.5,6.5,0
-8,Milan,Pavlovic,D,6.5,6.5,0
-8,Milan,De Winter,D,6.0,6.0,0
 8,Milan,Bartesaghi,D,7.0,7.0,0
+8,Milan,De Winter,D,6.0,6.0,0
 8,Milan,Diawara S.,D,6.0,6.0,0
-8,Milan,Pulisic,C,7.0,10.0,0
-8,Milan,Modric,C,7.0,7.5,0
-8,Milan,Loftus-Cheek,C,6.0,6.0,0
-8,Milan,Musah,C,6.0,6.0,0
-8,Milan,Ciss&#xE8; A.,,55.0,55.0,0
-8,Milan,Jashari,C,6.0,6.0,0
-8,Milan,Comotto,C,55.0,55.0,0
 8,Milan,Hutchinson,C,6.5,9.5,0
+8,Milan,Jashari,C,6.0,6.0,0
+8,Milan,Loftus-Cheek,C,6.0,6.0,0
+8,Milan,Maignan,P,6.0,6.0,0
+8,Milan,Modric,C,7.0,7.5,0
+8,Milan,Musah,C,6.0,6.0,0
+8,Milan,Pavlovic,D,6.5,6.5,0
+8,Milan,Pulisic,C,7.0,10.0,0
 8,Milan,Ramos G.,A,5.5,5.0,0
-8,Milan,Camarda,A,55.0,55.0,0
-8,Monza,Tornqvist,P,6.0,3.0,3
-8,Monza,Carboni A.,D,5.0,5.0,0
-8,Monza,Birindelli,D,6.0,6.0,0
-8,Monza,Goglichidze,D,6.5,6.5,0
-8,Monza,Lucchesi,D,5.5,5.5,0
-8,Monza,Kouadio,D,6.0,6.0,0
-8,Monza,Mangas,D,6.0,6.0,0
-8,Monza,Folorunsho,C,6.0,6.0,0
+8,Milan,Tomori,D,6.5,6.5,0
 8,Monza,Akinsanmiro,C,5.5,5.5,0
+8,Monza,Birindelli,D,6.0,6.0,0
+8,Monza,Carboni A.,D,5.0,5.0,0
 8,Monza,Foe Ondoa,C,5.0,5.0,0
-8,Monza,Mout,C,55.0,55.0,0
-8,Monza,Cutrone,A,55.0,55.0,0
+8,Monza,Folorunsho,C,6.0,6.0,0
+8,Monza,Goglichidze,D,6.5,6.5,0
+8,Monza,Kouadio,D,6.0,6.0,0
+8,Monza,Lucchesi,D,5.5,5.5,0
+8,Monza,Mangas,D,6.0,6.0,0
 8,Monza,Mota,A,5.5,5.5,0
 8,Monza,Ngonge,A,6.5,6.5,0
-8,Monza,Varela G.,A,7.0,10.0,0
 8,Monza,Robinson J.,A,5.5,5.5,0
-8,Napoli,Meret,P,6.5,3.5,3
-8,Napoli,Spinazzola,D,6.5,6.5,0
-8,Napoli,Di Lorenzo,D,6.5,6.5,0
+8,Monza,Tornqvist,P,6.0,3.0,3
+8,Monza,Varela G.,A,7.0,10.0,0
 8,Napoli,Badiashile,D,6.5,6.5,0
-8,Napoli,Olivera,D,6.0,7.0,0
 8,Napoli,Beukema,D,5.0,5.0,0
-8,Napoli,Marin R.,D,6.0,5.5,0
-8,Napoli,Politano,C,7.0,8.0,0
 8,Napoli,De Bruyne,C,6.5,6.5,0
-8,Napoli,Zambo Anguissa,C,7.0,10.0,0
-8,Napoli,Lobotka,C,6.0,6.0,0
-8,Napoli,McTominay,C,7.5,13.5,0
-8,Napoli,Vergara,C,6.0,6.0,0
+8,Napoli,Di Lorenzo,D,6.5,6.5,0
+8,Napoli,Giovane,A,5.5,5.5,0
 8,Napoli,Hojlund,A,6.0,6.0,0
 8,Napoli,Lang,A,6.0,6.0,0
-8,Napoli,Giovane,A,5.5,5.5,0
+8,Napoli,Lobotka,C,6.0,6.0,0
+8,Napoli,Marin R.,D,6.0,5.5,0
+8,Napoli,McTominay,C,7.5,13.5,0
+8,Napoli,Meret,P,6.5,3.5,3
+8,Napoli,Olivera,D,6.0,7.0,0
+8,Napoli,Politano,C,7.0,8.0,0
+8,Napoli,Spinazzola,D,6.5,6.5,0
+8,Napoli,Vergara,C,6.0,6.0,0
+8,Napoli,Zambo Anguissa,C,7.0,10.0,0
+8,Parma,Bernabè,,5.5,5.5,0
 8,Parma,Corvi,P,5.5,3.5,2
-8,Parma,Diego Carlos,D,5.5,3.5,0
-8,Parma,Valeri,D,5.5,5.5,0
 8,Parma,Delprato,D,5.5,5.5,0
-8,Parma,Troilo,D,6.0,6.0,0
+8,Parma,Diego Carlos,D,5.5,3.5,0
 8,Parma,Drobnic,D,5.5,5.5,0
 8,Parma,Fabbian,C,6.0,7.0,0
-8,Parma,Bernab&#xE8;,,5.5,5.5,0
-8,Parma,Keita M.,C,5.5,5.5,0
-8,Parma,Ordonez C.,C,5.5,5.5,0
-8,Parma,Sierro,C,6.0,5.5,0
-8,Parma,Tour&#xE8; E.,,5.5,5.5,0
 8,Parma,Frigan,A,6.0,6.0,0
-8,Parma,Romero D.,A,6.0,6.0,0
+8,Parma,Keita M.,C,5.5,5.5,0
 8,Parma,Lontani,A,6.5,9.5,0
-8,Roma,Gollini,P,6.5,3.5,3
-8,Roma,Mancini,D,5.5,5.5,0
-8,Roma,N&#x27;Dicka,,6.0,6.0,0
+8,Parma,Ordonez C.,C,5.5,5.5,0
+8,Parma,Romero D.,A,6.0,6.0,0
+8,Parma,Sierro,C,6.0,5.5,0
+8,Parma,Tourè E.,,5.5,5.5,0
+8,Parma,Troilo,D,6.0,6.0,0
+8,Parma,Valeri,D,5.5,5.5,0
 8,Roma,Balerdi,D,8.0,13.5,0
-8,Roma,Hermoso,D,6.0,6.0,0
-8,Roma,Molina N.,D,6.5,6.5,0
-8,Roma,Ghilardi,D,55.0,55.0,0
-8,Roma,Rensch,D,5.5,5.0,0
-8,Roma,Wesley,D,5.5,6.5,0
-8,Roma,De Roon,C,6.0,5.5,0
-8,Roma,Cristante,C,6.0,5.5,0
-8,Roma,Pisilli,C,5.5,5.5,0
-8,Roma,Mora,C,6.0,6.0,0
-8,Roma,Malen,A,5.5,6.5,0
-8,Roma,Soul&#xE8;,,7.0,10.0,0
 8,Roma,Castro S.,A,6.5,6.5,0
-8,Sassuolo,Turati,P,6.0,4.0,2
-8,Sassuolo,Caleta-Car,D,5.0,5.0,0
-8,Sassuolo,Doig,D,6.0,6.0,0
-8,Sassuolo,Van Der Brempt,D,5.5,5.0,0
-8,Sassuolo,Cand&#xE8;,,5.0,5.0,0
-8,Sassuolo,Obrador,D,6.0,6.0,0
-8,Sassuolo,Matic,C,5.5,5.5,0
-8,Sassuolo,Volpato,C,6.0,6.0,0
-8,Sassuolo,Lipani,C,5.5,5.5,0
+8,Roma,Cristante,C,6.0,5.5,0
+8,Roma,De Roon,C,6.0,5.5,0
+8,Roma,Gollini,P,6.5,3.5,3
+8,Roma,Hermoso,D,6.0,6.0,0
+8,Roma,Malen,A,5.5,6.5,0
+8,Roma,Mancini,D,5.5,5.5,0
+8,Roma,Molina N.,D,6.5,6.5,0
+8,Roma,Mora,C,6.0,6.0,0
+8,Roma,N'Dicka,,6.0,6.0,0
+8,Roma,Pisilli,C,5.5,5.5,0
+8,Roma,Rensch,D,5.5,5.0,0
+8,Roma,Soulè,,7.0,10.0,0
+8,Roma,Wesley,D,5.5,6.5,0
 8,Sassuolo,Adzic,C,5.5,5.5,0
-8,Sassuolo,Dominguez B.,C,6.0,6.0,0
 8,Sassuolo,Bakola,C,5.5,5.5,0
 8,Sassuolo,Berardi,A,5.5,5.0,0
-8,Sassuolo,Esposito Se.,A,55.0,55.0,0
-8,Sassuolo,Laurient&#xE8;,,5.5,5.5,0
 8,Sassuolo,Bowie,A,5.0,5.0,0
-8,Torino,Perri,P,6.5,4.5,2
-8,Torino,Ismajli,D,6.5,6.0,0
-8,Torino,Patterson,D,5.5,3.5,0
-8,Torino,Comuzzo,D,5.0,5.0,0
-8,Torino,Coco,D,6.0,6.0,0
-8,Torino,Belghali,D,7.0,10.0,0
-8,Torino,Mandragora,C,6.5,6.5,0
-8,Torino,Vlasic,C,7.5,10.5,0
-8,Torino,Gineitis,C,6.5,7.5,0
-8,Torino,Cacciamani,C,5.5,5.5,0
-8,Torino,Aboukhlal,C,55.0,55.0,0
-8,Torino,Fitz-Jim,C,7.0,10.0,0
-8,Torino,Braganca,C,6.0,6.0,0
-8,Torino,Simeone,A,7.0,8.0,0
+8,Sassuolo,Caleta-Car,D,5.0,5.0,0
+8,Sassuolo,Candè,,5.0,5.0,0
+8,Sassuolo,Doig,D,6.0,6.0,0
+8,Sassuolo,Dominguez B.,C,6.0,6.0,0
+8,Sassuolo,Laurientè,,5.5,5.5,0
+8,Sassuolo,Lipani,C,5.5,5.5,0
+8,Sassuolo,Matic,C,5.5,5.5,0
+8,Sassuolo,Obrador,D,6.0,6.0,0
+8,Sassuolo,Turati,P,6.0,4.0,2
+8,Sassuolo,Van Der Brempt,D,5.5,5.0,0
+8,Sassuolo,Volpato,C,6.0,6.0,0
 8,Torino,Adams C.,A,6.5,6.5,0
+8,Torino,Belghali,D,7.0,10.0,0
+8,Torino,Braganca,C,6.0,6.0,0
+8,Torino,Cacciamani,C,5.5,5.5,0
+8,Torino,Coco,D,6.0,6.0,0
+8,Torino,Comuzzo,D,5.0,5.0,0
+8,Torino,Fitz-Jim,C,7.0,10.0,0
+8,Torino,Gineitis,C,6.5,7.5,0
+8,Torino,Ismajli,D,6.5,6.0,0
 8,Torino,Kulenovic,A,6.0,6.0,0
-8,Udinese,Okoye,P,5.5,3.5,2
-8,Udinese,Kabasele,D,6.0,6.0,0
-8,Udinese,Vojvoda,D,5.5,5.5,0
-8,Udinese,Kamara H.,D,6.0,6.0,0
+8,Torino,Mandragora,C,6.5,6.5,0
+8,Torino,Patterson,D,5.5,3.5,0
+8,Torino,Perri,P,6.5,4.5,2
+8,Torino,Simeone,A,7.0,8.0,0
+8,Torino,Vlasic,C,7.5,10.5,0
 8,Udinese,Abankwah,D,6.0,6.0,0
-8,Udinese,Palma,D,5.5,5.5,0
 8,Udinese,Arizala,D,6.0,6.0,0
-8,Udinese,Zaniolo,C,5.5,5.5,0
-8,Udinese,Lovric,C,55.0,55.0,0
-8,Udinese,Karlstrom,C,6.0,5.5,0
-8,Udinese,Ekkelenkamp,C,5.5,5.5,0
-8,Udinese,Piotrowski,C,5.5,5.5,0
-8,Udinese,Miller L.,C,6.0,6.0,0
 8,Udinese,Chakvetadze,C,5.5,5.5,0
 8,Udinese,Davis K.,A,5.0,5.0,0
-8,Udinese,Vinciati,,55.0,55.0,0
-8,Venezia,Stankovic F.,P,6.0,5.0,1
+8,Udinese,Ekkelenkamp,C,5.5,5.5,0
+8,Udinese,Kabasele,D,6.0,6.0,0
+8,Udinese,Kamara H.,D,6.0,6.0,0
+8,Udinese,Karlstrom,C,6.0,5.5,0
+8,Udinese,Miller L.,C,6.0,6.0,0
+8,Udinese,Okoye,P,5.5,3.5,2
+8,Udinese,Palma,D,5.5,5.5,0
+8,Udinese,Piotrowski,C,5.5,5.5,0
+8,Udinese,Vojvoda,D,5.5,5.5,0
+8,Udinese,Zaniolo,C,5.5,5.5,0
+8,Venezia,Adams A.,A,5.5,5.5,0
+8,Venezia,Basic,C,5.5,5.5,0
+8,Venezia,Dagasso,C,6.0,6.0,0
+8,Venezia,Hainaut,D,5.0,5.0,0
+8,Venezia,Halhal,D,6.0,6.0,0
+8,Venezia,Haps,D,5.5,5.5,0
 8,Venezia,Juan Jesus,D,6.0,6.0,0
 8,Venezia,Mazzocchi,D,6.0,6.0,0
-8,Venezia,Haps,D,5.5,5.5,0
-8,Venezia,Hainaut,D,5.0,5.0,0
 8,Venezia,Moreno M.,D,6.5,6.5,0
-8,Venezia,Halhal,D,6.0,6.0,0
-8,Venezia,Sohm,C,5.5,5.5,0
-8,Venezia,Basic,C,5.5,5.5,0
 8,Venezia,Perez K.,C,5.5,5.5,0
-8,Venezia,Dagasso,C,6.0,6.0,0
+8,Venezia,Sohm,C,5.5,5.5,0
+8,Venezia,Stankovic F.,P,6.0,5.0,1
 8,Venezia,Yeboah J.,A,6.5,6.5,0
-8,Venezia,Rrahmani Al.,A,55.0,55.0,0
-8,Venezia,Lauberbach,A,55.0,55.0,0
-8,Venezia,Adams A.,A,5.5,5.5,0
-9,Atalanta,Carnesecchi,P,6.0,4.0,2
-9,Atalanta,Zappacosta,D,5.5,5.5,0
-9,Atalanta,Scalvini,D,5.5,5.5,0
-9,Atalanta,Kristensen T.,D,55.0,55.0,0
 9,Atalanta,Bernasconi,D,5.5,5.5,0
+9,Atalanta,Carnesecchi,P,6.0,4.0,2
+9,Atalanta,De Ketelaere,A,7.5,11.5,0
+9,Atalanta,Ederson D.S.,C,5.0,5.0,0
+9,Atalanta,Elmas,C,5.5,5.0,0
+9,Atalanta,Gaetano,C,6.5,6.5,0
+9,Atalanta,Krstovic,A,5.5,5.5,0
 9,Atalanta,Obric,D,5.5,5.0,0
 9,Atalanta,Pasalic,C,5.5,5.5,0
-9,Atalanta,Gaetano,C,6.5,6.5,0
-9,Atalanta,Elmas,C,5.5,5.0,0
-9,Atalanta,Zalewski,C,7.5,11.5,0
-9,Atalanta,Ederson D.S.,C,5.0,5.0,0
 9,Atalanta,Rowe,C,5.5,5.5,0
-9,Atalanta,Sulemana K.,A,55.0,55.0,0
-9,Atalanta,De Ketelaere,A,7.5,11.5,0
-9,Atalanta,Krstovic,A,5.5,5.5,0
-9,Bologna,Skorupski,P,6.5,4.5,2
-9,Bologna,Darmian,D,5.5,5.5,0
-9,Bologna,Zortea,D,6.5,7.5,0
-9,Bologna,Miranda J.,D,7.0,8.0,0
-9,Bologna,Casale,D,5.5,5.5,0
-9,Bologna,Theate,D,5.0,5.0,0
-9,Bologna,Vitik,D,6.0,6.0,0
-9,Bologna,Heggem,D,6.0,5.5,0
-9,Bologna,Helland,D,55.0,55.0,0
+9,Atalanta,Scalvini,D,5.5,5.5,0
+9,Atalanta,Zalewski,C,7.5,11.5,0
+9,Atalanta,Zappacosta,D,5.5,5.5,0
 9,Bologna,Alhassane,D,5.5,5.5,0
 9,Bologna,Bernardeschi,C,6.0,6.0,0
-9,Bologna,Odgaard,C,6.5,7.5,0
 9,Bologna,Cambiaghi,C,6.5,6.5,0
-9,Bologna,Pobega,C,6.5,6.0,0
+9,Bologna,Casale,D,5.5,5.5,0
+9,Bologna,Darmian,D,5.5,5.5,0
 9,Bologna,Ferguson,C,6.5,6.5,0
+9,Bologna,Heggem,D,6.0,5.5,0
 9,Bologna,Mbangula,C,9.0,18.0,0
+9,Bologna,Miranda J.,D,7.0,8.0,0
+9,Bologna,Odgaard,C,6.5,7.5,0
+9,Bologna,Pobega,C,6.5,6.0,0
+9,Bologna,Skorupski,P,6.5,4.5,2
+9,Bologna,Theate,D,5.0,5.0,0
+9,Bologna,Vitik,D,6.0,6.0,0
+9,Bologna,Zortea,D,6.5,7.5,0
+9,Cagliari,Adopo,C,5.5,5.5,0
 9,Cagliari,Caprile,P,6.5,2.5,4
+9,Cagliari,Deiola,C,6.0,6.0,0
+9,Cagliari,Fadera,C,5.5,5.5,0
+9,Cagliari,Maldini,A,7.0,10.0,0
+9,Cagliari,Mendy P.,A,6.0,6.0,0
 9,Cagliari,Mina,D,5.0,5.0,0
+9,Cagliari,Nzola,A,7.0,10.0,0
 9,Cagliari,Obert,D,5.5,6.5,0
 9,Cagliari,Rodriguez Ju.,D,5.5,5.0,0
-9,Cagliari,Z&#xE8; Pedro,,5.0,5.0,0
-9,Cagliari,Sugawara,D,4.5,4.5,0
-9,Cagliari,Deiola,C,6.0,6.0,0
-9,Cagliari,Adopo,C,5.5,5.5,0
-9,Cagliari,Fadera,C,5.5,5.5,0
-9,Cagliari,Liteta,C,55.0,55.0,0
 9,Cagliari,Romano,C,5.5,5.5,0
-9,Cagliari,Massolin,C,55.0,55.0,0
-9,Cagliari,Maldini,A,7.0,10.0,0
-9,Cagliari,Nzola,A,7.0,10.0,0
-9,Cagliari,Trepy,A,55.0,55.0,0
-9,Cagliari,Mendy P.,A,6.0,6.0,0
-9,Como,Sanchez Ro.,P,7.0,6.0,1
-9,Como,Couto,D,6.5,7.5,0
-9,Como,Valle,D,5.5,5.5,0
-9,Como,Ramon,D,6.5,9.5,0
-9,Como,Kempf,D,6.0,6.0,0
-9,Como,Smolcic I.,D,55.0,55.0,0
-9,Como,Kaiki,D,6.5,6.5,0
-9,Como,Caqueret,C,6.0,6.0,0
-9,Como,Ricci S.,C,55.0,55.0,0
-9,Como,Da Cunha,C,6.5,6.5,0
-9,Como,Perrone,C,5.0,5.0,0
-9,Como,Paz N.,C,7.5,11.5,0
-9,Como,Baturina,C,7.0,10.0,0
+9,Cagliari,Sugawara,D,4.5,4.5,0
+9,Cagliari,Zè Pedro,,5.0,5.0,0
 9,Como,Addai,C,6.0,6.0,0
-9,Como,Milla,C,6.5,6.5,0
+9,Como,Baturina,C,7.0,10.0,0
+9,Como,Caqueret,C,6.0,6.0,0
+9,Como,Couto,D,6.5,7.5,0
+9,Como,Da Cunha,C,6.5,6.5,0
 9,Como,Douvikas,A,5.5,5.5,0
+9,Como,Kaiki,D,6.5,6.5,0
+9,Como,Kempf,D,6.0,6.0,0
+9,Como,Milla,C,6.5,6.5,0
+9,Como,Paz N.,C,7.5,11.5,0
+9,Como,Perrone,C,5.0,5.0,0
+9,Como,Ramon,D,6.5,9.5,0
+9,Como,Sanchez Ro.,P,7.0,6.0,1
+9,Como,Valle,D,5.5,5.5,0
+9,Fiorentina,Brescianini,C,5.5,5.5,0
 9,Fiorentina,De Gea,P,6.5,4.5,2
 9,Fiorentina,Dragusin,D,6.0,6.0,0
+9,Fiorentina,Fagioli,C,5.0,5.0,0
+9,Fiorentina,Gnonto,A,5.5,5.0,0
 9,Fiorentina,Jimenez A.,D,6.5,7.5,0
 9,Fiorentina,Joao Mario,D,7.0,10.0,0
-9,Fiorentina,Viery,D,6.5,6.0,0
-9,Fiorentina,Fagioli,C,5.0,5.0,0
-9,Fiorentina,Brescianini,C,5.5,5.5,0
+9,Fiorentina,Mastantuono,C,6.5,6.5,0
 9,Fiorentina,Ndour,C,5.5,5.5,0
 9,Fiorentina,Njie,C,7.5,11.5,0
-9,Fiorentina,Mastantuono,C,6.5,6.5,0
 9,Fiorentina,Oulai,C,6.0,6.0,0
-9,Fiorentina,Goncalves P.,C,55.0,55.0,0
-9,Fiorentina,Beto,A,55.0,55.0,0
 9,Fiorentina,Pellegrino M.,A,5.0,4.5,0
-9,Fiorentina,Gnonto,A,5.5,5.0,0
-9,Frosinone,Palmisani,P,6.5,5.5,1
-9,Frosinone,Terzic,D,6.5,6.5,0
-9,Frosinone,Monterisi,D,6.0,6.0,0
-9,Frosinone,Oyono A.,D,6.5,6.5,0
-9,Frosinone,Calvani,D,6.0,6.0,0
-9,Frosinone,Omar Fayed,D,5.5,5.5,0
-9,Frosinone,Fini,C,6.0,6.0,0
-9,Frosinone,Hasa,C,55.0,55.0,0
-9,Frosinone,El Azzouzi A.,C,55.0,55.0,0
-9,Frosinone,Cal&#xF2;,,7.5,10.5,0
-9,Frosinone,Cichella,C,7.0,10.0,0
-9,Frosinone,Schmid,C,7.0,8.0,0
-9,Frosinone,Raimondo,A,7.0,10.0,0
-9,Frosinone,Kvernadze,A,8.0,10.0,0
-9,Frosinone,Ghedjemis,A,6.5,7.5,0
+9,Fiorentina,Viery,D,6.5,6.0,0
 9,Frosinone,Birligea,A,7.5,13.5,0
-9,Genoa,Bijlow,P,6.5,6.5,0
-9,Genoa,Vasquez,D,6.5,6.5,0
-9,Genoa,Ostigard,D,6.5,6.5,0
-9,Genoa,Ehizibue,D,6.5,9.5,0
-9,Genoa,Marcandalli,D,6.0,6.0,0
-9,Genoa,Mitaj,D,6.0,6.0,0
-9,Genoa,Messias,C,6.0,6.0,0
-9,Genoa,Frendrup,C,6.5,6.5,0
-9,Genoa,Baldanzi,C,7.5,11.5,0
-9,Genoa,Ellertsson,C,6.5,6.5,0
+9,Frosinone,Calvani,D,6.0,6.0,0
+9,Frosinone,Calò,,7.5,10.5,0
+9,Frosinone,Cichella,C,7.0,10.0,0
+9,Frosinone,Fini,C,6.0,6.0,0
+9,Frosinone,Ghedjemis,A,6.5,7.5,0
+9,Frosinone,Kvernadze,A,8.0,10.0,0
+9,Frosinone,Monterisi,D,6.0,6.0,0
+9,Frosinone,Omar Fayed,D,5.5,5.5,0
+9,Frosinone,Oyono A.,D,6.5,6.5,0
+9,Frosinone,Palmisani,P,6.5,5.5,1
+9,Frosinone,Raimondo,A,7.0,10.0,0
+9,Frosinone,Schmid,C,7.0,8.0,0
+9,Frosinone,Terzic,D,6.5,6.5,0
 9,Genoa,Amorim,C,7.0,7.0,0
+9,Genoa,Baldanzi,C,7.5,11.5,0
+9,Genoa,Bijlow,P,6.5,6.5,0
+9,Genoa,Ehizibue,D,6.5,9.5,0
+9,Genoa,Ellertsson,C,6.5,6.5,0
+9,Genoa,Frendrup,C,6.5,6.5,0
+9,Genoa,Marcandalli,D,6.0,6.0,0
 9,Genoa,Meichtry,C,6.0,6.0,0
-9,Genoa,Wiafe,C,55.0,55.0,0
-9,Genoa,Colombo,A,55.0,55.0,0
-9,Genoa,Vitinha O.,A,6.5,6.5,0
+9,Genoa,Messias,C,6.0,6.0,0
+9,Genoa,Mitaj,D,6.0,6.0,0
 9,Genoa,Osmajic,A,6.5,6.5,0
-9,Inter,Provedel,P,7.0,7.0,0
-9,Inter,Dimarco,D,5.5,5.5,0
-9,Inter,Bastoni,D,6.0,5.5,0
+9,Genoa,Ostigard,D,6.5,6.5,0
+9,Genoa,Vasquez,D,6.5,6.5,0
+9,Genoa,Vitinha O.,A,6.5,6.5,0
 9,Inter,Akanji,D,6.0,6.0,0
-9,Inter,Carlos Augusto,D,6.5,6.5,0
-9,Inter,Spence,D,55.0,55.0,0
-9,Inter,Bisseck,D,5.5,5.5,0
-9,Inter,Zielinski,C,6.0,6.0,0
 9,Inter,Barella,C,6.0,5.5,0
+9,Inter,Bastoni,D,6.0,5.5,0
+9,Inter,Bisseck,D,5.5,5.5,0
+9,Inter,Bonny,A,5.5,5.5,0
 9,Inter,Calhanoglu,C,6.5,6.5,0
+9,Inter,Carlos Augusto,D,6.5,6.5,0
+9,Inter,Dimarco,D,5.5,5.5,0
 9,Inter,Diouf,C,6.0,6.0,0
+9,Inter,Esposito F.P.,A,6.0,6.0,0
+9,Inter,Provedel,P,7.0,7.0,0
 9,Inter,Stankovic A.,C,5.5,5.5,0
 9,Inter,Sucic P.,C,6.0,6.0,0
 9,Inter,Thuram,A,6.5,6.5,0
-9,Inter,Bonny,A,5.5,5.5,0
-9,Inter,Esposito F.P.,A,6.0,6.0,0
-9,Juventus,Vicario,P,6.0,4.0,2
-9,Juventus,Bremer,D,5.0,5.0,0
-9,Juventus,Kalulu,D,4.5,4.5,0
-9,Juventus,Cambiaso,D,4.0,4.0,0
-9,Juventus,Gatti,D,5.5,5.5,0
-9,Juventus,Cabal,D,6.0,6.0,0
-9,Juventus,Lucum&#xEC;,,5.5,5.5,0
-9,Juventus,Douglas Luiz,C,5.0,5.0,0
-9,Juventus,McKennie,C,5.5,5.5,0
-9,Juventus,Sarr P.,C,5.0,5.0,0
-9,Juventus,Koopmeiners,C,6.0,6.0,0
-9,Juventus,Zhegrova,C,5.5,5.0,0
+9,Inter,Zielinski,C,6.0,6.0,0
 9,Juventus,Alajbegovic,C,6.0,6.0,0
 9,Juventus,Boga,A,5.5,5.5,0
+9,Juventus,Bremer,D,5.0,5.0,0
+9,Juventus,Cabal,D,6.0,6.0,0
+9,Juventus,Cambiaso,D,4.0,4.0,0
+9,Juventus,Douglas Luiz,C,5.0,5.0,0
+9,Juventus,Gatti,D,5.5,5.5,0
+9,Juventus,Kalulu,D,4.5,4.5,0
 9,Juventus,Kolo Muani,A,5.0,5.0,0
+9,Juventus,Koopmeiners,C,6.0,6.0,0
+9,Juventus,Lucumì,,5.5,5.5,0
+9,Juventus,McKennie,C,5.5,5.5,0
+9,Juventus,Sarr P.,C,5.0,5.0,0
+9,Juventus,Vicario,P,6.0,4.0,2
 9,Juventus,Woltemade,A,5.5,5.5,0
-9,Lazio,Mandas,P,6.0,4.0,2
-9,Lazio,Lazzari,D,6.0,6.0,0
-9,Lazio,Pedraza,D,6.0,6.0,0
-9,Lazio,Tavares N.,D,6.5,6.5,0
-9,Lazio,Leite,D,5.5,5.5,0
-9,Lazio,Floriani Mussolini,D,7.0,10.0,0
-9,Lazio,Sutalo J.,D,5.5,3.5,0
-9,Lazio,Zaccagni,C,7.5,9.5,0
-9,Lazio,Frattesi,C,6.0,3.0,0
-9,Lazio,Cancellieri,C,6.0,6.0,0
+9,Juventus,Zhegrova,C,5.5,5.0,0
 9,Lazio,Belahyane,C,7.0,7.0,0
-9,Lazio,Isaksen,C,8.0,12.0,0
+9,Lazio,Cancellieri,C,6.0,6.0,0
 9,Lazio,Dele-Bashiru,C,6.5,7.5,0
-9,Lazio,Taylor K.,C,7.5,11.0,0
-9,Lazio,Pinamonti,A,6.0,6.0,0
+9,Lazio,Floriani Mussolini,D,7.0,10.0,0
+9,Lazio,Frattesi,C,6.0,3.0,0
+9,Lazio,Isaksen,C,8.0,12.0,0
+9,Lazio,Lazzari,D,6.0,6.0,0
+9,Lazio,Leite,D,5.5,5.5,0
+9,Lazio,Mandas,P,6.0,4.0,2
 9,Lazio,Noslin,A,8.0,14.0,0
+9,Lazio,Pedraza,D,6.0,6.0,0
+9,Lazio,Pinamonti,A,6.0,6.0,0
+9,Lazio,Sutalo J.,D,5.5,3.5,0
+9,Lazio,Tavares N.,D,6.5,6.5,0
+9,Lazio,Taylor K.,C,7.5,11.0,0
+9,Lazio,Zaccagni,C,7.5,9.5,0
+9,Lecce,Esteban,A,5.0,5.0,0
 9,Lecce,Falcone,P,7.0,2.0,5
+9,Lecce,Fatah,A,5.5,5.5,0
 9,Lecce,Gallo,D,5.0,5.0,0
+9,Lecce,Gandelman,C,5.5,5.5,0
+9,Lecce,Gorter,C,6.0,7.0,0
+9,Lecce,Maleh,C,5.5,5.5,0
+9,Lecce,Monteiro J.,C,6.5,9.5,0
+9,Lecce,N'Dri,,5.0,5.0,0
+9,Lecce,Ndaba,D,5.5,5.5,0
+9,Lecce,Ngom,C,5.0,4.5,0
+9,Lecce,Siebert,D,4.5,4.0,0
+9,Lecce,Stulic,A,5.0,5.0,0
 9,Lecce,Tiago Gabriel,D,5.0,4.5,0
 9,Lecce,Veiga D.,D,5.0,5.0,0
-9,Lecce,Ndaba,D,5.5,5.5,0
-9,Lecce,Siebert,D,4.5,4.0,0
-9,Lecce,Maleh,C,5.5,5.5,0
-9,Lecce,Kaba,C,55.0,55.0,0
-9,Lecce,Gorter,C,6.0,7.0,0
-9,Lecce,Gandelman,C,5.5,5.5,0
-9,Lecce,Ngom,C,5.0,4.5,0
-9,Lecce,Monteiro J.,C,6.5,9.5,0
-9,Lecce,N&#x27;Dri,,5.0,5.0,0
-9,Lecce,Stulic,A,5.0,5.0,0
-9,Lecce,Fatah,A,5.5,5.5,0
-9,Lecce,Esteban,A,5.0,5.0,0
-9,Milan,Maignan,P,6.0,2.0,4
-9,Milan,Tomori,D,6.5,7.5,0
-9,Milan,Pavlovic,D,5.5,5.5,0
-9,Milan,Estupinan,D,5.5,5.5,0
-9,Milan,De Winter,D,5.0,5.0,0
 9,Milan,Bartesaghi,D,5.0,3.0,0
+9,Milan,Camarda,A,5.0,5.0,0
+9,Milan,Cissè A.,,7.5,13.5,0
+9,Milan,De Winter,D,5.0,5.0,0
 9,Milan,Diawara S.,D,5.0,5.0,0
-9,Milan,Pulisic,C,5.0,5.0,0
+9,Milan,Estupinan,D,5.5,5.5,0
+9,Milan,Hutchinson,C,6.5,6.5,0
+9,Milan,Jashari,C,5.5,5.5,0
+9,Milan,Maignan,P,6.0,2.0,4
 9,Milan,Modric,C,5.5,5.5,0
 9,Milan,Musah,C,5.5,5.5,0
-9,Milan,Ciss&#xE8; A.,,7.5,13.5,0
-9,Milan,Jashari,C,5.5,5.5,0
-9,Milan,Comotto,C,55.0,55.0,0
-9,Milan,Hutchinson,C,6.5,6.5,0
+9,Milan,Pavlovic,D,5.5,5.5,0
+9,Milan,Pulisic,C,5.0,5.0,0
 9,Milan,Ramos G.,A,5.0,5.0,0
-9,Milan,Camarda,A,5.0,5.0,0
-9,Monza,Tornqvist,P,6.5,2.5,4
-9,Monza,Carboni A.,D,5.5,5.5,0
+9,Milan,Tomori,D,6.5,7.5,0
+9,Monza,Akinsanmiro,C,5.0,5.0,0
 9,Monza,Antov,D,6.0,6.0,0
+9,Monza,Bakoune,D,5.5,5.5,0
 9,Monza,Birindelli,D,5.0,5.0,0
+9,Monza,Carboni A.,D,5.5,5.5,0
+9,Monza,Colombo L.,C,5.5,5.0,0
+9,Monza,Colpani,C,5.5,5.5,0
+9,Monza,Foe Ondoa,C,5.5,5.0,0
 9,Monza,Goglichidze,D,5.0,4.5,0
 9,Monza,Lucchesi,D,5.5,5.5,0
-9,Monza,Bakoune,D,5.5,5.5,0
 9,Monza,Mangas,D,5.0,5.0,0
-9,Monza,Colpani,C,5.5,5.5,0
-9,Monza,Akinsanmiro,C,5.0,5.0,0
-9,Monza,Colombo L.,C,5.5,5.0,0
-9,Monza,Foe Ondoa,C,5.5,5.0,0
 9,Monza,Ngonge,A,5.5,5.5,0
-9,Monza,Varela G.,A,7.0,10.0,0
 9,Monza,Robinson J.,A,6.0,7.0,0
+9,Monza,Tornqvist,P,6.5,2.5,4
+9,Monza,Varela G.,A,7.0,10.0,0
 9,Monza,Zeballos,A,6.0,6.0,0
-9,Napoli,Milinkovic-Savic V.,P,7.0,6.0,1
-9,Napoli,Di Lorenzo,D,6.0,7.0,0
-9,Napoli,Rrahmani,D,6.0,6.0,0
-9,Napoli,Olivera,D,6.0,6.0,0
-9,Napoli,Marin R.,D,6.5,9.5,0
-9,Napoli,Marianucci,D,6.0,6.0,0
-9,Napoli,Politano,C,7.0,11.0,0
 9,Napoli,De Bruyne,C,7.0,10.0,0
-9,Napoli,Zambo Anguissa,C,6.0,6.0,0
-9,Napoli,Lobotka,C,55.0,55.0,0
-9,Napoli,McTominay,C,6.5,6.5,0
+9,Napoli,Di Lorenzo,D,6.0,7.0,0
 9,Napoli,Gilmour,C,6.5,6.5,0
-9,Napoli,Vergara,C,6.0,6.0,0
 9,Napoli,Hojlund,A,7.0,10.0,0
-9,Napoli,Lucca,A,55.0,55.0,0
 9,Napoli,Lang,A,7.0,8.0,0
-9,Parma,Daffara,P,6.5,6.5,0
-9,Parma,Valeri,D,6.0,6.0,0
-9,Parma,Carboni F.,D,6.0,6.0,0
-9,Parma,Delprato,D,6.5,6.5,0
-9,Parma,Troilo,D,7.5,7.5,0
+9,Napoli,Marianucci,D,6.0,6.0,0
+9,Napoli,Marin R.,D,6.5,9.5,0
+9,Napoli,McTominay,C,6.5,6.5,0
+9,Napoli,Milinkovic-Savic V.,P,7.0,6.0,1
+9,Napoli,Olivera,D,6.0,6.0,0
+9,Napoli,Politano,C,7.0,11.0,0
+9,Napoli,Rrahmani,D,6.0,6.0,0
+9,Napoli,Vergara,C,6.0,6.0,0
+9,Napoli,Zambo Anguissa,C,6.0,6.0,0
+9,Parma,Bernabè,,5.0,2.0,0
 9,Parma,Britschgi,D,5.5,5.5,0
+9,Parma,Carboni F.,D,6.0,6.0,0
+9,Parma,Daffara,P,6.5,6.5,0
+9,Parma,Delprato,D,6.5,6.5,0
 9,Parma,Drobnic,D,6.0,6.0,0
 9,Parma,Fabbian,C,5.5,5.5,0
-9,Parma,Almqvist,C,55.0,55.0,0
-9,Parma,Bernab&#xE8;,,5.0,2.0,0
-9,Parma,Keita M.,C,6.5,6.5,0
-9,Parma,Sierro,C,5.5,5.5,0
-9,Parma,Tour&#xE8; E.,,5.0,5.0,0
 9,Parma,Frigan,A,5.5,5.5,0
-9,Parma,Romero D.,A,5.5,5.5,0
+9,Parma,Keita M.,C,6.5,6.5,0
 9,Parma,Lontani,A,5.5,5.0,0
-9,Roma,Gollini,P,7.0,5.0,2
-9,Roma,Mancini,D,5.5,5.5,0
-9,Roma,N&#x27;Dicka,,6.0,6.0,0
-9,Roma,Molina N.,D,6.5,7.5,0
+9,Parma,Romero D.,A,5.5,5.5,0
+9,Parma,Sierro,C,5.5,5.5,0
+9,Parma,Tourè E.,,5.0,5.0,0
+9,Parma,Troilo,D,7.5,7.5,0
+9,Parma,Valeri,D,6.0,6.0,0
+9,Roma,Castro S.,A,5.5,5.5,0
+9,Roma,Cristante,C,6.0,6.0,0
+9,Roma,De Roon,C,6.0,6.0,0
 9,Roma,Ghilardi,D,6.5,7.5,0
-9,Roma,Rensch,D,5.0,5.0,0
-9,Roma,Wesley,D,6.0,6.0,0
+9,Roma,Gollini,P,7.0,5.0,2
 9,Roma,Koulierakis,D,6.0,6.0,0
 9,Roma,Lulli,D,7.5,11.5,0
-9,Roma,De Roon,C,6.0,6.0,0
-9,Roma,Cristante,C,6.0,6.0,0
-9,Roma,Pisilli,C,6.5,9.5,0
-9,Roma,Mora,C,7.5,10.5,0
 9,Roma,Malen,A,7.0,10.0,0
-9,Roma,Soul&#xE8;,,6.0,6.0,0
-9,Roma,Castro S.,A,5.5,5.5,0
-9,Sassuolo,Turati,P,7.0,7.0,0
-9,Sassuolo,Caleta-Car,D,3.5,3.5,0
-9,Sassuolo,Walukiewicz,D,55.0,55.0,0
-9,Sassuolo,Doig,D,5.5,5.5,0
-9,Sassuolo,Cand&#xE8;,,5.5,5.5,0
-9,Sassuolo,Odenthal,D,4.0,4.0,0
-9,Sassuolo,Cinquegrano,D,5.0,6.0,0
-9,Sassuolo,Ghion,,6.0,6.0,0
-9,Sassuolo,Thorstvedt,C,5.0,4.0,0
-9,Sassuolo,Sulemana I.,C,5.0,5.0,0
-9,Sassuolo,Lipani,C,4.0,4.0,0
+9,Roma,Mancini,D,5.5,5.5,0
+9,Roma,Molina N.,D,6.5,7.5,0
+9,Roma,Mora,C,7.5,10.5,0
+9,Roma,N'Dicka,,6.0,6.0,0
+9,Roma,Pisilli,C,6.5,9.5,0
+9,Roma,Rensch,D,5.0,5.0,0
+9,Roma,Soulè,,6.0,6.0,0
+9,Roma,Wesley,D,6.0,6.0,0
 9,Sassuolo,Bakola,C,5.5,5.5,0
 9,Sassuolo,Berardi,A,5.0,4.5,0
-9,Sassuolo,Esposito Se.,A,7.0,10.0,0
-9,Sassuolo,Laurient&#xE8;,,5.5,5.5,0
 9,Sassuolo,Bowie,A,5.5,5.5,0
-9,Torino,Perri,P,6.0,3.0,3
-9,Torino,Ismajli,D,5.0,5.0,0
-9,Torino,Patterson,D,5.0,5.0,0
-9,Torino,Comuzzo,D,5.5,5.5,0
-9,Torino,Coco,D,5.0,5.0,0
-9,Torino,Belghali,D,6.5,6.0,0
-9,Torino,Vlasic,C,5.5,5.5,0
-9,Torino,Ilkhan,C,55.0,55.0,0
-9,Torino,Gineitis,C,6.0,6.0,0
-9,Torino,Oristanio,C,55.0,55.0,0
-9,Torino,Cacciamani,C,6.0,6.0,0
-9,Torino,Fitz-Jim,C,6.5,7.5,0
-9,Torino,Braganca,C,5.5,5.5,0
-9,Torino,Simeone,A,6.5,6.5,0
+9,Sassuolo,Caleta-Car,D,3.5,3.5,0
+9,Sassuolo,Candè,,5.5,5.5,0
+9,Sassuolo,Cinquegrano,D,5.0,6.0,0
+9,Sassuolo,Doig,D,5.5,5.5,0
+9,Sassuolo,Esposito Se.,A,7.0,10.0,0
+9,Sassuolo,Ghion,,6.0,6.0,0
+9,Sassuolo,Laurientè,,5.5,5.5,0
+9,Sassuolo,Lipani,C,4.0,4.0,0
+9,Sassuolo,Odenthal,D,4.0,4.0,0
+9,Sassuolo,Sulemana I.,C,5.0,5.0,0
+9,Sassuolo,Thorstvedt,C,5.0,4.0,0
+9,Sassuolo,Turati,P,7.0,7.0,0
 9,Torino,Adams C.,A,7.0,10.0,0
+9,Torino,Belghali,D,6.5,6.0,0
+9,Torino,Braganca,C,5.5,5.5,0
+9,Torino,Cacciamani,C,6.0,6.0,0
+9,Torino,Coco,D,5.0,5.0,0
+9,Torino,Comuzzo,D,5.5,5.5,0
+9,Torino,Fitz-Jim,C,6.5,7.5,0
+9,Torino,Gineitis,C,6.0,6.0,0
+9,Torino,Ismajli,D,5.0,5.0,0
 9,Torino,Kulenovic,A,5.5,5.5,0
-9,Udinese,Okoye,P,6.5,9.5,0
-9,Udinese,Kabasele,D,6.5,6.5,0
-9,Udinese,Vojvoda,D,6.0,6.0,0
-9,Udinese,Kamara H.,D,5.5,5.5,0
-9,Udinese,Bertola,D,6.0,6.0,0
-9,Udinese,Ebosse,D,6.0,6.0,0
+9,Torino,Patterson,D,5.0,5.0,0
+9,Torino,Perri,P,6.0,3.0,3
+9,Torino,Simeone,A,6.5,6.5,0
+9,Torino,Vlasic,C,5.5,5.5,0
 9,Udinese,Abankwah,D,5.5,5.5,0
-9,Udinese,Palma,D,6.5,6.5,0
-9,Udinese,Zaniolo,C,6.0,5.5,0
-9,Udinese,Karlstrom,C,5.5,5.0,0
-9,Udinese,Ekkelenkamp,C,6.0,6.0,0
-9,Udinese,Unai Gomez,C,55.0,55.0,0
-9,Udinese,Piotrowski,C,6.0,6.0,0
-9,Udinese,Miller L.,C,55.0,55.0,0
+9,Udinese,Bertola,D,6.0,6.0,0
 9,Udinese,Chakvetadze,C,5.5,5.5,0
 9,Udinese,Davis K.,A,5.5,5.5,0
-9,Venezia,Stankovic F.,P,6.0,4.0,2
-9,Venezia,Juan Jesus,D,6.0,6.0,0
-9,Venezia,Mazzocchi,D,6.0,6.0,0
-9,Venezia,Haps,D,5.5,5.5,0
-9,Venezia,Hainaut,D,6.0,6.0,0
-9,Venezia,Moreno M.,D,5.5,3.5,0
-9,Venezia,Halhal,D,6.0,4.0,0
-9,Venezia,Sohm,C,5.5,5.5,0
-9,Venezia,Busio,C,5.0,5.0,0
-9,Venezia,Basic,C,6.0,6.0,0
-9,Venezia,Helgason,C,6.5,6.5,0
-9,Venezia,Perez K.,C,6.5,6.5,0
-9,Venezia,Yeboah J.,A,5.5,5.5,0
-9,Venezia,Lauberbach,A,6.5,6.5,0
+9,Udinese,Ebosse,D,6.0,6.0,0
+9,Udinese,Ekkelenkamp,C,6.0,6.0,0
+9,Udinese,Kabasele,D,6.5,6.5,0
+9,Udinese,Kamara H.,D,5.5,5.5,0
+9,Udinese,Karlstrom,C,5.5,5.0,0
+9,Udinese,Okoye,P,6.5,9.5,0
+9,Udinese,Palma,D,6.5,6.5,0
+9,Udinese,Piotrowski,C,6.0,6.0,0
+9,Udinese,Vojvoda,D,6.0,6.0,0
+9,Udinese,Zaniolo,C,6.0,5.5,0
 9,Venezia,Adams A.,A,6.5,6.5,0
-10,Bologna,Skorupski,P,7.0,9.0,0
-10,Bologna,Darmian,D,6.0,6.0,0
-10,Bologna,Zortea,D,5.0,4.5,0
-10,Bologna,Miranda J.,D,7.0,8.0,0
+9,Venezia,Basic,C,6.0,6.0,0
+9,Venezia,Busio,C,5.0,5.0,0
+9,Venezia,Hainaut,D,6.0,6.0,0
+9,Venezia,Halhal,D,6.0,4.0,0
+9,Venezia,Haps,D,5.5,5.5,0
+9,Venezia,Helgason,C,6.5,6.5,0
+9,Venezia,Juan Jesus,D,6.0,6.0,0
+9,Venezia,Lauberbach,A,6.5,6.5,0
+9,Venezia,Mazzocchi,D,6.0,6.0,0
+9,Venezia,Moreno M.,D,5.5,3.5,0
+9,Venezia,Perez K.,C,6.5,6.5,0
+9,Venezia,Sohm,C,5.5,5.5,0
+9,Venezia,Stankovic F.,P,6.0,4.0,2
+9,Venezia,Yeboah J.,A,5.5,5.5,0
+10,Bologna,Bernardeschi,C,6.5,9.5,0
+10,Bologna,Cambiaghi,C,6.5,6.5,0
 10,Bologna,Casale,D,6.5,6.5,0
+10,Bologna,Darmian,D,6.0,6.0,0
+10,Bologna,El Azzouzi O.,C,6.0,6.0,0
+10,Bologna,Ferguson,C,6.0,6.0,0
+10,Bologna,Mbangula,C,5.5,5.5,0
+10,Bologna,Miranda J.,D,7.0,8.0,0
+10,Bologna,Odgaard,C,5.5,5.0,0
+10,Bologna,Pobega,C,7.0,9.5,0
+10,Bologna,Skorupski,P,7.0,9.0,0
 10,Bologna,Theate,D,5.5,5.5,0
 10,Bologna,Vitik,D,6.0,6.0,0
-10,Bologna,Bernardeschi,C,6.5,9.5,0
-10,Bologna,Odgaard,C,5.5,5.0,0
-10,Bologna,Cambiaghi,C,6.5,6.5,0
-10,Bologna,Pobega,C,7.0,9.5,0
-10,Bologna,Ferguson,C,6.0,6.0,0
-10,Bologna,El Azzouzi O.,C,6.0,6.0,0
-10,Bologna,Mbangula,C,5.5,5.5,0
-10,Bologna,Amondarain,C,55.0,55.0,0
-10,Bologna,Dovbyk,A,55.0,55.0,0
+10,Bologna,Zortea,D,5.0,4.5,0
+10,Cagliari,Adopo,C,5.5,5.5,0
 10,Cagliari,Caprile,P,6.5,4.5,2
+10,Cagliari,Deiola,C,5.5,5.5,0
+10,Cagliari,Fadera,C,6.5,7.5,0
+10,Cagliari,Fazzini,C,5.5,5.0,0
+10,Cagliari,Kofler,D,5.5,5.5,0
+10,Cagliari,Liteta,C,6.0,6.0,0
+10,Cagliari,Maldini,A,6.0,6.0,0
+10,Cagliari,Mendy P.,A,5.5,5.5,0
+10,Cagliari,Nzola,A,7.0,10.0,0
 10,Cagliari,Obert,D,5.0,4.0,0
 10,Cagliari,Rodriguez Ju.,D,6.0,5.5,0
-10,Cagliari,Z&#xE8; Pedro,,5.5,5.5,0
-10,Cagliari,Kofler,D,5.5,5.5,0
-10,Cagliari,Deiola,C,5.5,5.5,0
-10,Cagliari,Adopo,C,5.5,5.5,0
-10,Cagliari,Fazzini,C,5.5,5.0,0
-10,Cagliari,Fadera,C,6.5,7.5,0
-10,Cagliari,Liteta,C,6.0,6.0,0
 10,Cagliari,Romano,C,5.5,5.5,0
-10,Cagliari,Maldini,A,6.0,6.0,0
-10,Cagliari,Nzola,A,7.0,10.0,0
 10,Cagliari,Trepy,A,6.0,6.0,0
-10,Cagliari,Mendy P.,A,5.5,5.5,0
-10,Cagliari,Kevin Carlos,A,55.0,55.0,0
-10,Como,Butez,P,6.0,6.0,0
-10,Como,Couto,D,6.5,6.5,0
-10,Como,Valle,D,55.0,55.0,0
-10,Como,Ramon,D,6.5,6.5,0
-10,Como,Kempf,D,6.5,6.5,0
-10,Como,Smolcic I.,D,55.0,55.0,0
-10,Como,Kaiki,D,6.0,5.5,0
-10,Como,Caqueret,C,6.0,6.0,0
-10,Como,Ricci S.,C,6.0,6.0,0
-10,Como,Da Cunha,C,7.0,10.0,0
-10,Como,Perrone,C,6.0,6.0,0
-10,Como,Liberali,C,6.0,6.0,0
-10,Como,Paz N.,C,6.0,6.0,0
+10,Cagliari,Zè Pedro,,5.5,5.5,0
 10,Como,Baturina,C,6.5,6.5,0
-10,Como,Milla,C,5.5,5.5,0
+10,Como,Butez,P,6.0,6.0,0
+10,Como,Caqueret,C,6.0,6.0,0
+10,Como,Couto,D,6.5,6.5,0
+10,Como,Da Cunha,C,7.0,10.0,0
 10,Como,Douvikas,A,6.5,6.5,0
-10,Frosinone,Palmisani,P,6.0,6.0,0
-10,Frosinone,Monterisi,D,7.0,7.0,0
+10,Como,Kaiki,D,6.0,5.5,0
+10,Como,Kempf,D,6.5,6.5,0
+10,Como,Liberali,C,6.0,6.0,0
+10,Como,Milla,C,5.5,5.5,0
+10,Como,Paz N.,C,6.0,6.0,0
+10,Como,Perrone,C,6.0,6.0,0
+10,Como,Ramon,D,6.5,6.5,0
+10,Como,Ricci S.,C,6.0,6.0,0
 10,Frosinone,Amey,D,6.5,7.5,0
-10,Frosinone,Calvani,D,6.5,6.5,0
-10,Frosinone,Bracaglia,D,6.5,6.5,0
-10,Frosinone,Tchato,D,5.5,5.5,0
-10,Frosinone,Zerbin,C,55.0,55.0,0
-10,Frosinone,Hasa,C,6.5,6.5,0
-10,Frosinone,Masini,C,6.0,5.5,0
-10,Frosinone,Cal&#xF2;,,7.5,10.5,0
-10,Frosinone,Cichella,C,6.0,6.0,0
-10,Frosinone,Schmid,C,6.5,6.5,0
-10,Frosinone,Raimondo,A,6.0,6.0,0
-10,Frosinone,Kvernadze,A,7.0,8.0,0
-10,Frosinone,Ghedjemis,A,7.5,10.5,0
 10,Frosinone,Birligea,A,6.5,6.5,0
+10,Frosinone,Bracaglia,D,6.5,6.5,0
+10,Frosinone,Calvani,D,6.5,6.5,0
+10,Frosinone,Calò,,7.5,10.5,0
+10,Frosinone,Cichella,C,6.0,6.0,0
+10,Frosinone,Ghedjemis,A,7.5,10.5,0
+10,Frosinone,Hasa,C,6.5,6.5,0
+10,Frosinone,Kvernadze,A,7.0,8.0,0
+10,Frosinone,Masini,C,6.0,5.5,0
+10,Frosinone,Monterisi,D,7.0,7.0,0
+10,Frosinone,Palmisani,P,6.0,6.0,0
+10,Frosinone,Raimondo,A,6.0,6.0,0
+10,Frosinone,Schmid,C,6.5,6.5,0
+10,Frosinone,Tchato,D,5.5,5.5,0
 10,Genoa,Bijlow,P,6.5,5.5,1
-10,Genoa,Vasquez,D,6.5,6.5,0
-10,Genoa,Ostigard,D,6.5,6.5,0
 10,Genoa,Ehizibue,D,6.0,6.0,0
-10,Genoa,Marcandalli,D,6.0,6.0,0
 10,Genoa,El Shaarawy,C,6.5,7.5,0
-10,Genoa,Traor&#xE8; Hj.,,6.5,6.0,0
-10,Genoa,Messias,C,8.0,12.0,0
-10,Genoa,Frendrup,C,6.5,6.5,0
-10,Genoa,Sow,C,55.0,55.0,0
 10,Genoa,Ellertsson,C,6.0,6.0,0
-10,Genoa,Meichtry,C,55.0,55.0,0
-10,Genoa,Wiafe,C,6.0,6.0,0
-10,Genoa,Colombo,A,55.0,55.0,0
-10,Genoa,Vitinha O.,A,6.0,6.0,0
+10,Genoa,Frendrup,C,6.5,6.5,0
+10,Genoa,Marcandalli,D,6.0,6.0,0
+10,Genoa,Messias,C,8.0,12.0,0
 10,Genoa,Osmajic,A,7.0,10.0,0
-10,Inter,Martinez Jo.,P,6.0,3.0,3
-10,Inter,Dimarco,D,55.0,55.0,0
-10,Inter,Bastoni,D,6.5,9.5,0
+10,Genoa,Ostigard,D,6.5,6.5,0
+10,Genoa,Traorè Hj.,,6.5,6.0,0
+10,Genoa,Vasquez,D,6.5,6.5,0
+10,Genoa,Vitinha O.,A,6.0,6.0,0
+10,Genoa,Wiafe,C,6.0,6.0,0
 10,Inter,Akanji,D,6.0,7.0,0
-10,Inter,Carlos Augusto,D,4.5,4.0,0
-10,Inter,Spence,D,6.0,6.0,0
-10,Inter,Bisseck,D,5.5,5.5,0
-10,Inter,Zielinski,C,5.5,5.5,0
 10,Inter,Barella,C,5.0,5.0,0
+10,Inter,Bastoni,D,6.5,9.5,0
+10,Inter,Bisseck,D,5.5,5.5,0
 10,Inter,Calhanoglu,C,5.5,5.5,0
-10,Inter,Mkhitaryan,C,5.5,5.5,0
+10,Inter,Carlos Augusto,D,4.5,4.0,0
 10,Inter,Diouf,C,5.5,5.5,0
+10,Inter,Martinez Jo.,P,6.0,3.0,3
+10,Inter,Mkhitaryan,C,5.5,5.5,0
+10,Inter,Spence,D,6.0,6.0,0
 10,Inter,Sucic P.,C,5.0,5.0,0
 10,Inter,Thuram,A,5.0,5.0,0
-10,Inter,Bonny,A,55.0,55.0,0
-10,Inter,Esposito F.P.,A,55.0,55.0,0
-10,Juventus,Vicario,P,6.5,6.5,0
-10,Juventus,Bremer,D,6.0,6.0,0
-10,Juventus,Kalulu,D,6.0,6.0,0
-10,Juventus,Cambiaso,D,6.0,7.0,0
-10,Juventus,Gatti,D,6.0,6.0,0
-10,Juventus,Cabal,D,6.5,6.5,0
-10,Juventus,Lucum&#xEC;,,6.0,5.5,0
-10,Juventus,Kelly L.,D,6.0,6.0,0
-10,Juventus,Douglas Luiz,C,6.0,5.5,0
-10,Juventus,McKennie,C,5.5,5.5,0
-10,Juventus,Koopmeiners,C,5.5,5.5,0
-10,Juventus,Zhegrova,C,6.5,7.5,0
+10,Inter,Zielinski,C,5.5,5.5,0
 10,Juventus,Alajbegovic,C,7.5,10.0,0
 10,Juventus,Boga,A,7.0,10.0,0
+10,Juventus,Bremer,D,6.0,6.0,0
+10,Juventus,Cabal,D,6.5,6.5,0
+10,Juventus,Cambiaso,D,6.0,7.0,0
+10,Juventus,Douglas Luiz,C,6.0,5.5,0
+10,Juventus,Gatti,D,6.0,6.0,0
+10,Juventus,Kalulu,D,6.0,6.0,0
+10,Juventus,Kelly L.,D,6.0,6.0,0
 10,Juventus,Kolo Muani,A,5.0,5.0,0
+10,Juventus,Koopmeiners,C,5.5,5.5,0
+10,Juventus,Lucumì,,6.0,5.5,0
+10,Juventus,McKennie,C,5.5,5.5,0
+10,Juventus,Vicario,P,6.5,6.5,0
 10,Juventus,Woltemade,A,6.5,6.5,0
-10,Lazio,Mandas,P,6.0,5.0,1
-10,Lazio,Pedraza,D,6.5,7.5,0
-10,Lazio,Tavares N.,D,6.0,6.0,0
-10,Lazio,Leite,D,6.0,6.0,0
-10,Lazio,Provstgaard,D,6.0,6.0,0
-10,Lazio,Floriani Mussolini,D,6.0,6.0,0
-10,Lazio,Sutalo J.,D,5.5,5.5,0
-10,Lazio,Cataldi,C,55.0,55.0,0
-10,Lazio,Zaccagni,C,6.0,6.0,0
-10,Lazio,Frattesi,C,5.5,5.5,0
+10,Juventus,Zhegrova,C,6.5,7.5,0
 10,Lazio,Belahyane,C,5.5,5.5,0
-10,Lazio,Isaksen,C,7.5,10.5,0
 10,Lazio,Dele-Bashiru,C,6.0,6.0,0
-10,Lazio,Taylor K.,C,6.5,6.5,0
-10,Lazio,Pinamonti,A,7.0,9.5,0
+10,Lazio,Floriani Mussolini,D,6.0,6.0,0
+10,Lazio,Frattesi,C,5.5,5.5,0
+10,Lazio,Isaksen,C,7.5,10.5,0
+10,Lazio,Leite,D,6.0,6.0,0
+10,Lazio,Mandas,P,6.0,5.0,1
 10,Lazio,Noslin,A,6.5,7.5,0
+10,Lazio,Pedraza,D,6.5,7.5,0
+10,Lazio,Pinamonti,A,7.0,9.5,0
+10,Lazio,Provstgaard,D,6.0,6.0,0
+10,Lazio,Sutalo J.,D,5.5,5.5,0
+10,Lazio,Tavares N.,D,6.0,6.0,0
+10,Lazio,Taylor K.,C,6.5,6.5,0
+10,Lazio,Zaccagni,C,6.0,6.0,0
+10,Lecce,Dembelè A.,,6.0,6.0,0
+10,Lecce,Esteban,A,5.5,5.5,0
 10,Lecce,Falcone,P,6.0,4.0,2
+10,Lecce,Fatah,A,6.0,6.0,0
 10,Lecce,Gallo,D,6.0,6.0,0
-10,Lecce,Dembel&#xE8; A.,,6.0,6.0,0
+10,Lecce,Gandelman,C,6.0,6.0,0
+10,Lecce,Gorter,C,5.5,5.5,0
+10,Lecce,Kaba,C,6.0,5.5,0
+10,Lecce,Maleh,C,6.0,9.0,0
+10,Lecce,Monteiro J.,C,6.0,6.0,0
+10,Lecce,N'Dri,,5.5,5.5,0
+10,Lecce,Ngom,C,5.5,5.5,0
+10,Lecce,Siebert,D,4.5,4.0,0
+10,Lecce,Stulic,A,5.0,5.0,0
 10,Lecce,Tiago Gabriel,D,5.0,5.0,0
 10,Lecce,Veiga D.,D,5.0,5.0,0
-10,Lecce,Siebert,D,4.5,4.0,0
-10,Lecce,Maleh,C,6.0,9.0,0
-10,Lecce,Kaba,C,6.0,5.5,0
-10,Lecce,Gorter,C,5.5,5.5,0
-10,Lecce,Gandelman,C,6.0,6.0,0
-10,Lecce,Ngom,C,5.5,5.5,0
-10,Lecce,Monteiro J.,C,6.0,6.0,0
-10,Lecce,N&#x27;Dri,,5.5,5.5,0
-10,Lecce,Stulic,A,5.0,5.0,0
-10,Lecce,Fatah,A,6.0,6.0,0
-10,Lecce,Esteban,A,5.5,5.5,0
-10,Milan,Maignan,P,7.0,6.0,1
-10,Milan,Pavlovic,D,7.0,7.0,0
 10,Milan,De Winter,D,6.5,6.0,0
-10,Milan,Terracciano F.,D,55.0,55.0,0
-10,Milan,Gila,D,6.5,6.5,0
-10,Milan,Bartesaghi,D,55.0,55.0,0
 10,Milan,Diawara S.,D,6.5,6.5,0
-10,Milan,Rabiot,C,7.0,10.0,0
-10,Milan,Pulisic,C,7.0,10.0,0
+10,Milan,Gila,D,6.5,6.5,0
+10,Milan,Maignan,P,7.0,6.0,1
 10,Milan,Modric,C,7.0,7.0,0
-10,Milan,Musah,C,6.5,6.5,0
 10,Milan,Moreira,C,8.0,12.5,0
-10,Milan,Ciss&#xE8; A.,,55.0,55.0,0
-10,Milan,Jashari,C,55.0,55.0,0
-10,Milan,Hutchinson,C,55.0,55.0,0
+10,Milan,Musah,C,6.5,6.5,0
+10,Milan,Pavlovic,D,7.0,7.0,0
+10,Milan,Pulisic,C,7.0,10.0,0
+10,Milan,Rabiot,C,7.0,10.0,0
 10,Milan,Ramos G.,A,6.0,6.0,0
-10,Monza,Tornqvist,P,6.0,4.0,2
 10,Monza,Birindelli,D,6.0,6.0,0
-10,Monza,Goglichidze,D,6.0,6.0,0
-10,Monza,Lucchesi,D,5.0,4.5,0
-10,Monza,Kouadio,D,6.0,6.0,0
-10,Monza,Mangas,D,6.0,5.5,0
-10,Monza,Tour&#xE8; I.,,5.5,5.0,0
 10,Monza,Colombo L.,C,6.0,6.0,0
-10,Monza,Foe Ondoa,C,5.5,5.5,0
-10,Monza,Mout,C,5.5,5.5,0
 10,Monza,Cutrone,A,4.5,1.5,0
+10,Monza,Foe Ondoa,C,5.5,5.5,0
+10,Monza,Goglichidze,D,6.0,6.0,0
+10,Monza,Kouadio,D,6.0,6.0,0
+10,Monza,Lucchesi,D,5.0,4.5,0
+10,Monza,Mangas,D,6.0,5.5,0
 10,Monza,Mota,A,6.5,6.5,0
+10,Monza,Mout,C,5.5,5.5,0
 10,Monza,Ngonge,A,5.5,5.5,0
-10,Monza,Varela G.,A,7.0,10.0,0
 10,Monza,Robinson J.,A,6.5,6.5,0
+10,Monza,Tornqvist,P,6.0,4.0,2
+10,Monza,Tourè I.,,5.5,5.0,0
+10,Monza,Varela G.,A,7.0,10.0,0
 10,Monza,Zeballos,A,5.5,5.5,0
-10,Napoli,Meret,P,6.5,4.5,2
-10,Napoli,Di Lorenzo,D,5.5,5.5,0
-10,Napoli,Rrahmani,D,6.0,6.0,0
-10,Napoli,Olivera,D,5.5,5.5,0
-10,Napoli,Beukema,D,55.0,55.0,0
-10,Napoli,Marin R.,D,6.0,5.5,0
-10,Napoli,Marianucci,D,5.0,4.0,0
-10,Napoli,Politano,C,5.5,5.5,0
 10,Napoli,De Bruyne,C,6.0,6.0,0
-10,Napoli,Zambo Anguissa,C,5.5,5.5,0
-10,Napoli,McTominay,C,5.0,5.0,0
+10,Napoli,Di Lorenzo,D,5.5,5.5,0
 10,Napoli,Gilmour,C,5.5,5.5,0
-10,Napoli,Vergara,C,5.5,5.5,0
-10,Napoli,Lucca,A,6.5,6.5,0
 10,Napoli,Lang,A,5.5,5.5,0
-10,Napoli,Giovane,A,55.0,55.0,0
-10,Roma,Gollini,P,6.0,4.0,2
-10,Roma,Mancini,D,55.0,55.0,0
-10,Roma,N&#x27;Dicka,,6.5,9.5,0
-10,Roma,Hermoso,D,6.0,6.0,0
-10,Roma,Molina N.,D,6.0,6.0,0
-10,Roma,Ghilardi,D,7.0,10.0,0
-10,Roma,Rensch,D,55.0,55.0,0
-10,Roma,Wesley,D,6.5,7.5,0
-10,Roma,Koulierakis,D,55.0,55.0,0
-10,Roma,De Roon,C,6.5,6.5,0
-10,Roma,Cristante,C,7.5,11.0,0
-10,Roma,Pisilli,C,6.0,6.0,0
-10,Roma,Mora,C,7.0,10.0,0
-10,Roma,Malen,A,7.0,10.0,0
-10,Roma,Soul&#xE8;,,7.5,9.5,0
+10,Napoli,Lucca,A,6.5,6.5,0
+10,Napoli,Marianucci,D,5.0,4.0,0
+10,Napoli,Marin R.,D,6.0,5.5,0
+10,Napoli,McTominay,C,5.0,5.0,0
+10,Napoli,Meret,P,6.5,4.5,2
+10,Napoli,Olivera,D,5.5,5.5,0
+10,Napoli,Politano,C,5.5,5.5,0
+10,Napoli,Rrahmani,D,6.0,6.0,0
+10,Napoli,Vergara,C,5.5,5.5,0
+10,Napoli,Zambo Anguissa,C,5.5,5.5,0
 10,Roma,Castro S.,A,6.5,7.5,0
-10,Torino,Perri,P,5.5,3.5,2
-10,Torino,Ismajli,D,6.5,6.5,0
-10,Torino,Patterson,D,5.0,5.0,0
-10,Torino,Comuzzo,D,5.5,5.5,0
-10,Torino,Coco,D,7.0,6.5,0
-10,Torino,Belghali,D,6.0,6.0,0
-10,Torino,Vlasic,C,5.5,5.5,0
-10,Torino,Ilkhan,C,5.0,5.0,0
-10,Torino,Gineitis,C,6.0,5.5,0
-10,Torino,Oristanio,C,5.5,5.5,0
+10,Roma,Cristante,C,7.5,11.0,0
+10,Roma,De Roon,C,6.5,6.5,0
+10,Roma,Ghilardi,D,7.0,10.0,0
+10,Roma,Gollini,P,6.0,4.0,2
+10,Roma,Hermoso,D,6.0,6.0,0
+10,Roma,Malen,A,7.0,10.0,0
+10,Roma,Molina N.,D,6.0,6.0,0
+10,Roma,Mora,C,7.0,10.0,0
+10,Roma,N'Dicka,,6.5,9.5,0
+10,Roma,Pisilli,C,6.0,6.0,0
+10,Roma,Soulè,,7.5,9.5,0
+10,Roma,Wesley,D,6.5,7.5,0
 10,Torino,Aboukhlal,C,5.5,5.0,0
-10,Torino,Braganca,C,5.5,5.5,0
-10,Torino,Zapata D.,A,5.5,5.5,0
-10,Torino,Simeone,A,5.5,5.5,0
 10,Torino,Adams C.,A,5.5,5.5,0
-10,Torino,Kulenovic,A,55.0,55.0,0
-10,Udinese,Okoye,P,5.0,0.0,5
-10,Udinese,Kabasele,D,4.0,4.0,0
-10,Udinese,Vojvoda,D,5.0,5.0,0
-10,Udinese,Kamara H.,D,5.5,6.5,0
+10,Torino,Belghali,D,6.0,6.0,0
+10,Torino,Braganca,C,5.5,5.5,0
+10,Torino,Coco,D,7.0,6.5,0
+10,Torino,Comuzzo,D,5.5,5.5,0
+10,Torino,Gineitis,C,6.0,5.5,0
+10,Torino,Ilkhan,C,5.0,5.0,0
+10,Torino,Ismajli,D,6.5,6.5,0
+10,Torino,Oristanio,C,5.5,5.5,0
+10,Torino,Patterson,D,5.0,5.0,0
+10,Torino,Perri,P,5.5,3.5,2
+10,Torino,Simeone,A,5.5,5.5,0
+10,Torino,Vlasic,C,5.5,5.5,0
+10,Torino,Zapata D.,A,5.5,5.5,0
 10,Udinese,Abankwah,D,5.0,5.0,0
-10,Udinese,Palma,D,5.0,8.0,0
-10,Udinese,Arizala,D,55.0,55.0,0
-10,Udinese,Zaniolo,C,6.0,9.0,0
-10,Udinese,Karlstrom,C,5.0,5.0,0
-10,Udinese,Ekkelenkamp,C,5.5,5.5,0
-10,Udinese,Unai Gomez,C,6.0,6.0,0
-10,Udinese,Jovanovic,C,55.0,55.0,0
-10,Udinese,Piotrowski,C,5.5,5.5,0
-10,Udinese,Miller L.,C,5.5,5.0,0
 10,Udinese,Chakvetadze,C,5.5,5.5,0
 10,Udinese,Davis K.,A,5.0,5.0,0
-10,Venezia,Stankovic F.,P,6.5,5.5,1
-10,Venezia,Juan Jesus,D,5.0,4.5,0
-10,Venezia,Mazzocchi,D,6.0,6.0,0
-10,Venezia,Sagrado,D,5.5,5.5,0
-10,Venezia,Hainaut,D,5.5,5.5,0
-10,Venezia,Moreno M.,D,6.0,6.0,0
-10,Venezia,Halhal,D,6.0,6.0,0
-10,Venezia,Sohm,C,5.5,5.0,0
-10,Venezia,Busio,C,6.0,6.0,0
-10,Venezia,Basic,C,6.0,6.0,0
-10,Venezia,Helgason,C,6.0,6.0,0
-10,Venezia,Perez K.,C,6.0,6.0,0
-10,Venezia,Yeboah J.,A,5.5,5.5,0
-10,Venezia,Rrahmani Al.,A,55.0,55.0,0
-10,Venezia,Lauberbach,A,5.5,5.5,0
+10,Udinese,Ekkelenkamp,C,5.5,5.5,0
+10,Udinese,Kabasele,D,4.0,4.0,0
+10,Udinese,Kamara H.,D,5.5,6.5,0
+10,Udinese,Karlstrom,C,5.0,5.0,0
+10,Udinese,Miller L.,C,5.5,5.0,0
+10,Udinese,Okoye,P,5.0,0.0,5
+10,Udinese,Palma,D,5.0,8.0,0
+10,Udinese,Piotrowski,C,5.5,5.5,0
+10,Udinese,Unai Gomez,C,6.0,6.0,0
+10,Udinese,Vojvoda,D,5.0,5.0,0
+10,Udinese,Zaniolo,C,6.0,9.0,0
 10,Venezia,Adams A.,A,5.5,5.5,0
+10,Venezia,Basic,C,6.0,6.0,0
+10,Venezia,Busio,C,6.0,6.0,0
+10,Venezia,Hainaut,D,5.5,5.5,0
+10,Venezia,Halhal,D,6.0,6.0,0
+10,Venezia,Helgason,C,6.0,6.0,0
+10,Venezia,Juan Jesus,D,5.0,4.5,0
+10,Venezia,Lauberbach,A,5.5,5.5,0
+10,Venezia,Mazzocchi,D,6.0,6.0,0
+10,Venezia,Moreno M.,D,6.0,6.0,0
+10,Venezia,Perez K.,C,6.0,6.0,0
+10,Venezia,Sagrado,D,5.5,5.5,0
+10,Venezia,Sohm,C,5.5,5.0,0
+10,Venezia,Stankovic F.,P,6.5,5.5,1
+10,Venezia,Yeboah J.,A,5.5,5.5,0
+11,Atalanta,Bernasconi,,6.0,6.0,0
+11,Atalanta,Carnesecchi,,7.0,7.0,0
+11,Atalanta,De Ketelaere,,5.5,5.0,0
+11,Atalanta,Ederson D.S.,,5.5,5.0,0
+11,Atalanta,Elmas,,6.0,6.0,0
+11,Atalanta,Kolasinac,,6.5,6.5,0
+11,Atalanta,Krstovic,,7.0,10.0,0
+11,Atalanta,Pasalic,,6.0,6.0,0
+11,Atalanta,Rowe,,6.0,6.0,0
+11,Atalanta,Scalvini,,6.5,6.5,0
+11,Atalanta,Zalewski,,6.5,6.5,0
+11,Atalanta,Zappacosta,,6.0,6.0,0
+11,Bologna,Bernardeschi,,6.5,6.5,0
+11,Bologna,Cambiaghi,,7.0,8.0,0
+11,Bologna,Casale,,6.0,5.5,0
+11,Bologna,Darmian,,6.0,6.0,0
+11,Bologna,Ferguson,,6.5,6.5,0
+11,Bologna,Helland,,5.5,5.5,0
+11,Bologna,Mbangula,,6.5,6.5,0
+11,Bologna,Miranda J.,,6.0,6.0,0
+11,Bologna,Odgaard,,7.0,7.0,0
+11,Bologna,Orsolini,,7.0,10.0,0
+11,Bologna,Piccoli,,6.0,6.0,0
+11,Bologna,Pobega,,6.0,6.0,0
+11,Bologna,Skorupski,,6.5,5.5,1
+11,Bologna,Theate,,7.0,10.0,0
+11,Bologna,Vitik,,5.0,4.5,0
+11,Bologna,Zortea,,6.0,6.0,0
+11,Cagliari,Adopo,,7.0,10.0,0
+11,Cagliari,Caprile,,7.5,7.5,0
+11,Cagliari,Deiola,,6.5,6.5,0
+11,Cagliari,Fazzini,,6.0,5.5,0
+11,Cagliari,Grandu,,6.0,5.5,0
+11,Cagliari,Kevin Carlos,,5.5,5.5,0
+11,Cagliari,Kofler,,6.5,6.5,0
+11,Cagliari,Maldini,,6.5,6.5,0
+11,Cagliari,Mendy P.,,7.0,8.0,0
+11,Cagliari,Rodriguez Ju.,,6.5,6.5,0
+11,Cagliari,Romano,,6.0,6.0,0
+11,Cagliari,Sugamele,,6.5,6.5,0
+11,Cagliari,Trepy,,6.0,6.0,0
+11,Cagliari,Zè Pedro,,6.5,6.0,0
+11,Como,Baturina,,5.5,5.5,0
+11,Como,Caqueret,,6.0,6.0,0
+11,Como,Couto,,5.5,5.5,0
+11,Como,Da Cunha,,5.0,5.0,0
+11,Como,Douvikas,,5.0,5.0,0
+11,Como,Kaiki,,6.0,6.0,0
+11,Como,Kempf,,5.0,5.0,0
+11,Como,Liberali,,6.0,6.0,0
+11,Como,Milla,,5.5,5.5,0
+11,Como,Paz N.,,5.0,5.0,0
+11,Como,Perrone,,5.5,5.5,0
+11,Como,Ramon,,5.0,5.0,0
+11,Como,Ricci S.,,5.5,5.5,0
+11,Como,Sanchez Ro.,,6.0,4.0,2
+11,Como,Smolcic I.,,6.0,6.0,0
+11,Como,Valle,,5.0,5.0,0
+11,Fiorentina,Brescianini,,6.0,6.0,0
+11,Fiorentina,De Gea,,5.0,3.0,2
+11,Fiorentina,Dragusin,,5.0,5.0,0
+11,Fiorentina,Fagioli,,6.0,6.0,0
+11,Fiorentina,Goncalves P.,,6.5,7.5,0
+11,Fiorentina,Jimenez A.,,6.5,6.5,0
+11,Fiorentina,Joao Mario,,5.5,5.5,0
+11,Fiorentina,Mastantuono,,6.0,6.0,0
+11,Fiorentina,Ndour,,5.5,5.5,0
+11,Fiorentina,Njie,,7.0,10.0,0
+11,Fiorentina,Oulai,,6.5,6.0,0
+11,Fiorentina,Pellegrino M.,,7.0,10.0,0
+11,Fiorentina,Viery,,5.0,5.0,0
+11,Frosinone,Birligea,,5.5,5.5,0
+11,Frosinone,Bobcek,,6.0,6.0,0
+11,Frosinone,Bracaglia,,5.5,5.0,0
+11,Frosinone,Calvani,,6.0,6.0,0
+11,Frosinone,Calò,,6.5,6.5,0
+11,Frosinone,Cichella,,6.0,6.0,0
+11,Frosinone,Ghedjemis,,6.0,6.0,0
+11,Frosinone,Hasa,,6.0,6.0,0
+11,Frosinone,Kvernadze,,5.0,5.0,0
+11,Frosinone,Monterisi,,5.5,5.0,0
+11,Frosinone,Oyono A.,,6.0,5.5,0
+11,Frosinone,Palmisani,,6.5,5.5,1
+11,Frosinone,Schmid,,6.0,6.0,0
+11,Frosinone,Tchato,,5.5,5.5,0
+11,Frosinone,Zerbin,,5.5,5.5,0
+11,Genoa,Baldanzi,,6.0,7.0,0
+11,Genoa,Bijlow,,6.0,4.0,2
+11,Genoa,Colombo,,5.5,5.5,0
+11,Genoa,Ehizibue,,6.0,5.5,0
+11,Genoa,El Shaarawy,,6.0,6.0,0
+11,Genoa,Ellertsson,,6.5,9.5,0
+11,Genoa,Marcandalli,,5.0,4.5,0
+11,Genoa,Messias,,6.0,6.0,0
+11,Genoa,Osmajic,,5.5,5.5,0
+11,Genoa,Ostigard,,5.5,5.5,0
+11,Genoa,Traorè Hj.,,4.5,4.5,0
+11,Genoa,Vasquez,,4.5,4.5,0
+11,Genoa,Vitinha O.,,6.0,6.0,0
+11,Genoa,Wiafe,,6.0,6.0,0
+11,Inter,Akanji,,6.0,6.0,0
+11,Inter,Barella,,6.5,6.5,0
+11,Inter,Bastoni,,7.0,7.0,0
+11,Inter,Bonny,,6.0,6.0,0
+11,Inter,Calhanoglu,,6.0,6.0,0
+11,Inter,Carlos Augusto,,6.5,6.5,0
+11,Inter,Dimarco,,6.5,6.5,0
+11,Inter,Esposito F.P.,,7.0,9.5,0
+11,Inter,Martinez Jo.,,6.0,6.0,0
+11,Inter,Mkhitaryan,,6.0,6.0,0
+11,Inter,Spence,,6.5,7.5,0
+11,Inter,Thuram,,7.5,10.5,0
+11,Inter,Zielinski,,7.0,7.0,0
+11,Juventus,Alajbegovic,,6.0,6.0,0
+11,Juventus,Boga,,5.5,5.5,0
+11,Juventus,Bremer,,6.0,8.5,0
+11,Juventus,Cabal,,5.5,5.0,0
+11,Juventus,Celik,,6.0,6.0,0
+11,Juventus,Douglas Luiz,,6.0,7.0,0
+11,Juventus,Kalulu,,6.0,6.0,0
+11,Juventus,Kolo Muani,,7.0,7.5,0
+11,Juventus,Koopmeiners,,6.5,6.5,0
+11,Juventus,Lucumì,,5.0,5.0,0
+11,Juventus,McKennie,,6.0,6.0,0
+11,Juventus,Vicario,,6.5,4.5,2
+11,Juventus,Woltemade,,6.5,9.5,0
+11,Juventus,Zhegrova,,6.5,6.5,0
+11,Lazio,Belahyane,,6.5,6.5,0
+11,Lazio,Dele-Bashiru,,6.0,6.0,0
+11,Lazio,Floriani Mussolini,,6.0,6.0,0
+11,Lazio,Frattesi,,7.0,10.0,0
+11,Lazio,Isaksen,,6.5,6.5,0
+11,Lazio,Lazzari,,6.0,6.0,0
+11,Lazio,Leite,,6.0,6.0,0
+11,Lazio,Mandas,,7.0,6.0,1
+11,Lazio,Noslin,,6.5,7.5,0
+11,Lazio,Pedraza,,5.0,2.5,2
+11,Lazio,Pinamonti,,5.5,5.5,0
+11,Lazio,Provstgaard,,6.0,6.0,0
+11,Lazio,Sutalo J.,,6.5,6.5,0
+11,Lazio,Tavares N.,,6.5,6.5,0
+11,Lazio,Taylor K.,,6.5,6.5,0
+11,Lecce,Coulibaly L.,,6.5,6.5,0
+11,Lecce,Dembelè A.,,6.5,6.5,0
+11,Lecce,Falcone,,7.0,6.0,1
+11,Lecce,Fatah,,5.5,5.0,0
+11,Lecce,Gallo,,6.0,6.0,0
+11,Lecce,Gaspar K.,,5.5,3.5,2
+11,Lecce,Geubbels,,5.5,5.5,0
+11,Lecce,Kaba,,5.5,5.5,0
+11,Lecce,Maleh,,6.0,5.5,0
+11,Lecce,N'Dri,,7.0,7.0,0
+11,Lecce,Ngom,,5.5,5.5,0
+11,Lecce,Stulic,,5.5,5.5,0
+11,Lecce,Tiago Gabriel,,6.5,6.5,0
+11,Lecce,Veiga D.,,6.5,6.5,0
+11,Milan,Cissè A.,,7.0,10.0,0
+11,Milan,De Winter,,5.5,5.5,0
+11,Milan,Diawara S.,,6.0,5.5,0
+11,Milan,Gila,,6.5,6.0,0
+11,Milan,Hutchinson,,6.0,6.0,0
+11,Milan,Jashari,,5.5,5.5,0
+11,Milan,Maignan,,6.5,5.5,1
+11,Milan,Modric,,6.5,6.5,0
+11,Milan,Moreira,,6.5,6.5,0
+11,Milan,Musah,,6.0,6.0,0
+11,Milan,Pulisic,,7.0,9.5,0
+11,Milan,Rabiot,,6.5,7.0,0
+11,Milan,Ramos G.,,6.5,7.5,0
+11,Milan,Terracciano F.,,6.0,6.0,0
+11,Monza,Akinsanmiro,,5.5,5.5,0
+11,Monza,Bakoune,,6.0,6.0,0
+11,Monza,Carboni A.,,6.0,5.5,0
+11,Monza,Colombo L.,,5.5,5.0,0
+11,Monza,Goglichidze,,5.5,5.5,0
+11,Monza,Kouadio,,6.0,5.5,0
+11,Monza,Lucchesi,,6.5,6.5,0
+11,Monza,Mangas,,5.5,5.5,0
+11,Monza,Mota,,6.0,6.0,0
+11,Monza,Mout,,6.5,6.5,0
+11,Monza,Robinson J.,,6.5,6.5,0
+11,Monza,Tornqvist,,5.5,4.5,1
+11,Monza,Tourè I.,,6.0,6.0,0
+11,Monza,Varela G.,,5.5,5.5,0
+11,Monza,Zeballos,,5.5,5.5,0
+11,Napoli,Beukema,,6.0,6.0,0
+11,Napoli,De Bruyne,,6.0,6.0,0
+11,Napoli,Gilmour,,5.5,5.0,0
+11,Napoli,Hojlund,,5.5,5.5,0
+11,Napoli,Lang,,6.5,6.0,0
+11,Napoli,Lucca,,5.5,5.5,0
+11,Napoli,Marin R.,,5.5,5.5,0
+11,Napoli,McTominay,,6.0,6.0,0
+11,Napoli,Milinkovic-Savic V.,,6.5,5.5,1
+11,Napoli,Olivera,,6.0,6.0,0
+11,Napoli,Politano,,6.0,6.0,0
+11,Napoli,Rrahmani,,6.0,6.0,0
+11,Napoli,Vergara,,5.5,5.0,0
+11,Napoli,Zambo Anguissa,,5.5,5.5,0
+11,Parma,Britschgi,,5.0,5.0,0
+11,Parma,Cremaschi,,6.0,6.0,0
+11,Parma,Daffara,,7.0,5.0,2
+11,Parma,Delprato,,6.0,5.5,0
+11,Parma,Elphege,,5.0,5.0,0
+11,Parma,Fabbian,,6.5,6.5,0
+11,Parma,Keita M.,,6.0,6.0,0
+11,Parma,Lontani,,6.5,6.5,0
+11,Parma,Ndiaye,,4.0,3.0,1
+11,Parma,Romero D.,,6.0,5.5,0
+11,Parma,Sierro,,6.5,9.5,0
+11,Parma,Tourè E.,,5.0,5.0,0
+11,Parma,Troilo,,6.0,5.5,0
+11,Parma,Valeri,,5.5,5.5,0
+11,Roma,Balerdi,,6.5,6.5,0
+11,Roma,Cristante,,6.5,6.5,0
+11,Roma,De Roon,,6.0,6.0,0
+11,Roma,Hermoso,,7.5,10.5,0
+11,Roma,Konè M.,,6.5,6.5,0
+11,Roma,Malen,,6.5,7.5,0
+11,Roma,Molina N.,,6.5,6.5,0
+11,Roma,Mora,,7.0,10.0,0
+11,Roma,N'Dicka,,6.5,6.5,0
+11,Roma,Pisilli,,6.5,6.5,0
+11,Roma,Soulè,,6.5,6.5,0
+11,Roma,Vasquez D.,,6.0,6.0,0
+11,Roma,Wesley,,6.5,6.5,0
+11,Sassuolo,Adzic,,5.5,5.5,0
+11,Sassuolo,Bowie,,5.5,5.5,0
+11,Sassuolo,Caleta-Car,,5.5,5.5,0
+11,Sassuolo,Cinquegrano,,5.5,5.5,0
+11,Sassuolo,Doig,,5.5,5.5,0
+11,Sassuolo,Esposito Se.,,5.5,5.5,0
+11,Sassuolo,Idzes,,5.0,5.0,0
+11,Sassuolo,Laurientè,,5.0,5.0,0
+11,Sassuolo,Lipani,,5.5,5.5,0
+11,Sassuolo,Matic,,6.0,6.0,0
+11,Sassuolo,Muric,,6.0,3.0,3
+11,Sassuolo,Sulemana I.,,5.0,5.0,0
+11,Sassuolo,Thorstvedt,,5.0,5.0,0
+11,Sassuolo,Van Der Brempt,,5.5,5.5,0
+11,Sassuolo,Walukiewicz,,4.5,2.5,2
+11,Torino,Aboukhlal,,5.5,5.5,0
+11,Torino,Adams C.,,6.0,6.0,0
+11,Torino,Belghali,,6.5,6.5,0
+11,Torino,Braganca,,5.5,3.5,2
+11,Torino,Cacciamani,,6.0,6.0,0
+11,Torino,Coco,,6.0,6.0,0
+11,Torino,Comuzzo,,7.0,7.0,0
+11,Torino,Fitz-Jim,,5.0,5.0,0
+11,Torino,Gineitis,,5.5,5.5,0
+11,Torino,Ismajli,,6.0,6.0,0
+11,Torino,Kulenovic,,5.0,5.0,0
+11,Torino,Perri,,6.0,5.0,1
+11,Torino,Simeone,,6.5,6.5,0
+11,Torino,Vlasic,,5.5,5.5,0
+11,Udinese,Abankwah,,6.0,6.0,0
+11,Udinese,Chakvetadze,,5.0,5.0,0
+11,Udinese,Davis K.,,5.5,5.5,0
+11,Udinese,Ekkelenkamp,,6.0,6.0,0
+11,Udinese,Kabasele,,5.5,5.5,0
+11,Udinese,Kamara H.,,6.0,6.0,0
+11,Udinese,Karlstrom,,5.0,5.0,0
+11,Udinese,Okoye,,5.5,3.5,2
+11,Udinese,Palma,,5.5,5.0,0
+11,Udinese,Piotrowski,,5.5,5.5,0
+11,Udinese,Solet,,6.5,6.5,0
+11,Udinese,Unai Gomez,,5.5,5.5,0
+11,Udinese,Vojvoda,,5.5,5.5,0
+11,Udinese,Zaniolo,,5.5,5.5,0
+11,Venezia,Adams A.,,5.5,5.5,0
+11,Venezia,Basic,,7.0,10.0,0
+11,Venezia,Hainaut,,7.0,8.0,0
+11,Venezia,Halhal,,6.5,6.5,0
+11,Venezia,Haps,,6.0,6.0,0
+11,Venezia,Juan Jesus,,6.0,6.0,0
+11,Venezia,Mazzocchi,,6.5,7.0,0
+11,Venezia,Moreno M.,,5.0,3.0,2
+11,Venezia,Perez K.,,7.5,10.5,0
+11,Venezia,Sohm,,6.0,6.0,0
+11,Venezia,Stankovic F.,,6.5,5.5,1
+11,Venezia,Yeboah J.,,6.0,6.0,0
+12,Atalanta,Bellanova,,5.0,5.0,0
+12,Atalanta,De Ketelaere,,7.5,13.5,0
+12,Atalanta,Ederson D.S.,,5.5,5.5,0
+12,Atalanta,Elmas,,6.5,9.5,0
+12,Atalanta,Kessiè,,6.5,9.5,0
+12,Atalanta,Kolasinac,,4.5,4.5,0
+12,Atalanta,Krstovic,,5.5,5.5,0
+12,Atalanta,Pasalic,,6.0,6.0,0
+12,Atalanta,Raspadori,,6.0,6.0,0
+12,Atalanta,Rowe,,6.5,7.5,0
+12,Atalanta,Scalvini,,4.0,3.5,0
+12,Atalanta,Sportiello,,5.5,1.5,4
+12,Atalanta,Zalewski,,7.0,9.0,0
+12,Atalanta,Zappacosta,,5.0,4.5,0
+12,Bologna,Alhassane,,5.5,5.5,0
+12,Bologna,Bernardeschi,,6.0,5.5,0
+12,Bologna,Cambiaghi,,6.0,6.0,0
+12,Bologna,Casale,,6.0,6.0,0
+12,Bologna,Darmian,,6.0,6.0,0
+12,Bologna,Ferguson,,6.0,6.0,0
+12,Bologna,Odgaard,,6.0,6.0,0
+12,Bologna,Orsolini,,5.5,5.5,0
+12,Bologna,Pobega,,5.5,5.5,0
+12,Bologna,Skorupski,,6.5,5.5,1
+12,Bologna,Theate,,6.0,6.0,0
+12,Bologna,Zortea,,6.0,9.0,0
+12,Cagliari,Adopo,,6.0,6.0,0
+12,Cagliari,Caprile,,6.5,4.5,2
+12,Cagliari,Deiola,,5.5,5.5,0
+12,Cagliari,Fazzini,,6.0,6.0,0
+12,Cagliari,Grandu,,6.5,6.5,0
+12,Cagliari,Kofler,,5.0,5.0,0
+12,Cagliari,Maldini,,6.5,6.5,0
+12,Cagliari,Mendy P.,,5.5,5.5,0
+12,Cagliari,Nzola,,5.5,5.5,0
+12,Cagliari,Obert,,5.5,5.5,0
+12,Cagliari,Rodriguez Ju.,,5.5,5.5,0
+12,Cagliari,Romano,,5.5,5.5,0
+12,Cagliari,Trepy,,5.5,5.5,0
+12,Cagliari,Zè Pedro,,5.0,5.0,0
+12,Como,Baturina,,6.5,6.5,0
+12,Como,Butez,,6.0,6.0,0
+12,Como,Couto,,7.0,9.0,0
+12,Como,Da Cunha,,7.0,10.0,0
+12,Como,Douvikas,,6.0,6.0,0
+12,Como,Kaiki,,6.5,6.5,0
+12,Como,Kempf,,6.0,6.0,0
+12,Como,Lahdo,,6.5,6.5,0
+12,Como,Liberali,,6.0,6.0,0
+12,Como,Milla,,5.5,5.5,0
+12,Como,Paz N.,,6.0,6.0,0
+12,Como,Perrone,,6.0,6.0,0
+12,Como,Ramon,,7.5,10.5,0
+12,Como,Ricci S.,,6.0,6.0,0
+12,Como,Smolcic I.,,6.0,6.0,0
+12,Fiorentina,Beto,,6.0,6.0,0
+12,Fiorentina,De Gea,,5.5,2.5,3
+12,Fiorentina,Dragusin,,4.5,4.0,0
+12,Fiorentina,Gnonto,,5.0,5.0,0
+12,Fiorentina,Goncalves P.,,6.0,6.0,0
+12,Fiorentina,Jimenez A.,,5.0,5.0,0
+12,Fiorentina,Joao Mario,,5.0,5.0,0
+12,Fiorentina,Mastantuono,,5.0,5.0,0
+12,Fiorentina,Ndour,,4.5,4.5,0
+12,Fiorentina,Njie,,5.5,5.5,0
+12,Fiorentina,Oulai,,4.5,4.5,0
+12,Fiorentina,Pellegrino M.,,5.0,5.0,0
+12,Fiorentina,Ranieri L.,,5.0,5.0,0
+12,Fiorentina,Valdepenas,,5.5,5.5,0
+12,Fiorentina,Viery,,6.0,6.0,0
+12,Frosinone,Amey,,4.5,4.5,0
+12,Frosinone,Birligea,,5.5,5.5,0
+12,Frosinone,Calvani,,4.0,2.0,2
+12,Frosinone,Calò,,5.0,4.5,0
+12,Frosinone,Cittadini,,5.5,5.0,0
+12,Frosinone,Ghedjemis,,5.5,5.5,0
+12,Frosinone,Kvernadze,,6.0,6.0,0
+12,Frosinone,Masini,,6.5,9.5,0
+12,Frosinone,Monterisi,,4.5,4.0,0
+12,Frosinone,Oyono A.,,5.0,4.5,0
+12,Frosinone,Palmisani,,5.5,0.5,5
+12,Frosinone,Schmid,,5.5,5.5,0
+12,Frosinone,Tchato,,5.0,5.0,0
+12,Frosinone,Terzic,,5.5,5.5,0
+12,Genoa,Amorim,,5.5,5.5,0
+12,Genoa,Baldanzi,,6.0,6.0,0
+12,Genoa,Bijlow,,6.5,6.5,0
+12,Genoa,Ehizibue,,6.0,6.0,0
+12,Genoa,Ellertsson,,6.5,6.5,0
+12,Genoa,Frendrup,,6.0,6.0,0
+12,Genoa,Marcandalli,,6.0,6.0,0
+12,Genoa,Meichtry,,6.0,6.0,0
+12,Genoa,Messias,,6.5,7.5,0
+12,Genoa,Osmajic,,7.5,13.5,0
+12,Genoa,Ostigard,,6.5,6.5,0
+12,Genoa,Traorè Hj.,,6.5,7.5,0
+12,Genoa,Vasquez,,6.5,6.5,0
+12,Genoa,Vitinha O.,,6.0,6.0,0
+12,Inter,Akanji,,6.0,6.0,0
+12,Inter,Barella,,7.0,7.0,0
+12,Inter,Bastoni,,5.0,5.0,0
+12,Inter,Calhanoglu,,6.5,6.5,0
+12,Inter,Carlos Augusto,,5.5,5.0,0
+12,Inter,Dimarco,,6.5,7.5,0
+12,Inter,Esposito F.P.,,8.0,17.0,0
+12,Inter,Jones C.,,5.0,5.0,0
+12,Inter,Martinez Jo.,,7.0,3.0,4
+12,Inter,Mkhitaryan,,6.0,6.0,0
+12,Inter,Pavard,,5.5,5.5,0
+12,Inter,Spence,,5.5,5.5,0
+12,Inter,Sucic P.,,7.0,10.0,0
+12,Inter,Thuram,,7.0,8.0,0
+12,Juventus,Alajbegovic,,5.5,5.5,0
+12,Juventus,Bremer,,6.5,6.5,0
+12,Juventus,Cabal,,7.0,10.0,0
+12,Juventus,Cambiaso,,6.0,6.0,0
+12,Juventus,Celik,,6.0,6.0,0
+12,Juventus,Douglas Luiz,,5.5,5.5,0
+12,Juventus,Gatti,,6.0,6.0,0
+12,Juventus,Kelly L.,,6.5,6.5,0
+12,Juventus,Kolo Muani,,7.0,10.0,0
+12,Juventus,Koopmeiners,,7.5,10.5,0
+12,Juventus,McKennie,,6.5,6.5,0
+12,Juventus,Sarr P.,,6.0,6.0,0
+12,Juventus,Vicario,,6.0,6.0,0
+12,Juventus,Woltemade,,7.5,11.5,0
+12,Juventus,Zhegrova,,6.5,7.5,0
+12,Lazio,Belahyane,,6.5,6.5,0
+12,Lazio,Cancellieri,,6.0,7.0,0
+12,Lazio,Doekhi,,6.5,6.5,0
+12,Lazio,Floriani Mussolini,,6.5,6.5,0
+12,Lazio,Frattesi,,7.0,10.0,0
+12,Lazio,Isaksen,,6.5,7.5,0
+12,Lazio,Leite,,6.5,6.5,0
+12,Lazio,Mandas,,6.5,6.5,0
+12,Lazio,Noslin,,7.5,13.5,0
+12,Lazio,Pedraza,,6.0,6.0,0
+12,Lazio,Pinamonti,,6.0,6.0,0
+12,Lazio,Taylor K.,,7.0,8.0,0
+12,Lecce,Coulibaly L.,,6.0,6.0,0
+12,Lecce,Esteban,,5.5,5.5,0
+12,Lecce,Falcone,,6.0,3.0,3
+12,Lecce,Fatah,,6.0,6.0,0
+12,Lecce,Gallo,,5.0,5.0,0
+12,Lecce,Geubbels,,5.5,5.5,0
+12,Lecce,Kaba,,5.5,5.5,0
+12,Lecce,Maleh,,5.5,5.5,0
+12,Lecce,Monteiro J.,,5.5,5.5,0
+12,Lecce,N'Dri,,6.0,6.0,0
+12,Lecce,Ngom,,5.5,5.5,0
+12,Lecce,Siebert,,4.5,4.0,0
+12,Lecce,Tiago Gabriel,,5.5,5.5,0
+12,Lecce,Veiga D.,,5.0,4.5,0
+12,Milan,Bartesaghi,,6.0,6.0,0
+12,Milan,Cissè A.,,7.0,9.5,0
+12,Milan,De Winter,,6.5,6.5,0
+12,Milan,Diawara S.,,6.5,6.5,0
+12,Milan,Estupinan,,6.0,6.0,0
+12,Milan,Gila,,6.5,6.5,0
+12,Milan,Jashari,,7.0,10.0,0
+12,Milan,Maignan,,6.0,5.0,1
+12,Milan,Modric,,7.0,7.0,0
+12,Milan,Moreira,,7.0,8.0,0
+12,Milan,Musah,,6.5,6.5,0
+12,Milan,Pavlovic,,6.0,6.0,0
+12,Milan,Pulisic,,7.5,10.5,0
+12,Milan,Rabiot,,7.5,9.5,0
+12,Milan,Ramos G.,,7.0,10.0,0
+12,Monza,Akinsanmiro,,6.0,6.0,0
+12,Monza,Birindelli,,7.0,7.0,0
+12,Monza,Carboni A.,,6.5,6.5,0
+12,Monza,Colombo L.,,6.5,6.5,0
+12,Monza,Foe Ondoa,,6.0,6.0,0
+12,Monza,Goglichidze,,6.5,6.5,0
+12,Monza,Kouadio,,6.0,6.0,0
+12,Monza,Mangas,,6.5,6.5,0
+12,Monza,Mota,,6.5,6.5,0
+12,Monza,Pessina,,7.0,8.0,0
+12,Monza,Robinson J.,,7.5,10.5,0
+12,Monza,Thiam,,6.5,6.5,0
+12,Monza,Varela G.,,8.0,14.0,0
+12,Monza,Ziolkowski,,6.0,6.0,0
+12,Napoli,Beukema,,6.5,6.5,0
+12,Napoli,De Bruyne,,6.5,6.5,0
+12,Napoli,Gilmour,,6.5,6.0,0
+12,Napoli,Hojlund,,6.0,6.0,0
+12,Napoli,Lang,,6.5,7.5,0
+12,Napoli,Marin R.,,5.5,5.5,0
+12,Napoli,McTominay,,7.0,10.0,0
+12,Napoli,Milinkovic-Savic V.,,6.0,6.0,0
+12,Napoli,Olivera,,6.0,6.0,0
+12,Napoli,Politano,,6.5,6.5,0
+12,Napoli,Rrahmani,,6.5,6.5,0
+12,Napoli,Spinazzola,,6.0,6.0,0
+12,Napoli,Zambo Anguissa,,6.0,5.5,0
+12,Parma,Britschgi,,5.5,5.5,0
+12,Parma,Carboni F.,,5.0,5.0,0
+12,Parma,Daffara,,6.5,1.5,5
+12,Parma,Delprato,,5.0,5.0,0
+12,Parma,Elphege,,6.5,9.5,0
+12,Parma,Fabbian,,6.0,6.0,0
+12,Parma,Keita M.,,5.0,5.0,0
+12,Parma,Lontani,,5.5,5.5,0
+12,Parma,Ordonez C.,,5.5,5.5,0
+12,Parma,Sierro,,5.5,5.5,0
+12,Parma,Tourè E.,,6.0,6.0,0
+12,Parma,Troilo,,4.0,4.0,0
+12,Parma,Valeri,,5.0,4.5,0
+12,Roma,Balerdi,,5.5,5.5,0
+12,Roma,Cristante,,6.5,6.5,0
+12,Roma,Dybala,,6.0,6.0,0
+12,Roma,Hermoso,,6.5,6.5,0
+12,Roma,Konè M.,,6.5,6.5,0
+12,Roma,Lulli,,6.5,7.5,0
+12,Roma,Malen,,9.0,21.0,0
+12,Roma,Mancini,,6.5,6.5,0
+12,Roma,Molina N.,,5.5,5.5,0
+12,Roma,Mora,,7.0,10.0,0
+12,Roma,Ndicka,,6.5,6.5,0
+12,Roma,Soulè,,6.5,6.5,0
+12,Roma,Svilar,,7.0,6.0,1
+12,Roma,Wesley,,8.0,11.0,0
+12,Sassuolo,Berardi,,5.0,5.0,0
+12,Sassuolo,Bowie,,5.5,5.5,0
+12,Sassuolo,Candè,,4.5,4.5,0
+12,Sassuolo,Esposito Se.,,5.0,5.0,0
+12,Sassuolo,Idzes,,5.5,5.5,0
+12,Sassuolo,Laurientè,,6.0,6.0,0
+12,Sassuolo,Matic,,6.0,6.0,0
+12,Sassuolo,Muric,,6.0,4.0,2
+12,Sassuolo,Obrador,,5.5,5.5,0
+12,Sassuolo,Sulemana I.,,5.5,5.5,0
+12,Sassuolo,Thorstvedt,,5.5,5.0,0
+12,Sassuolo,Van Der Brempt,,5.5,5.5,0
+12,Sassuolo,Walukiewicz,,5.0,5.0,0
+12,Torino,Aboukhlal,,5.5,5.5,0
+12,Torino,Adams C.,,6.0,6.0,0
+12,Torino,Belghali,,6.0,6.0,0
+12,Torino,Braganca,,6.0,6.0,0
+12,Torino,Cacciamani,,5.5,5.5,0
+12,Torino,Casadei,,5.5,5.5,0
+12,Torino,Coco,,6.5,6.5,0
+12,Torino,Comert,,6.0,6.0,0
+12,Torino,Comuzzo,,5.5,5.0,0
+12,Torino,Gineitis,,5.5,5.5,0
+12,Torino,Ismajli,,7.0,7.0,0
+12,Torino,Mandragora,,5.5,5.5,0
+12,Torino,Perri,,7.0,6.0,1
+12,Torino,Simeone,,6.0,6.0,0
+12,Torino,Vlasic,,5.5,5.5,0
+12,Torino,Zapata D.,,6.0,6.0,0
+12,Udinese,Abankwah,,6.5,6.5,0
+12,Udinese,Bayo V.,,6.0,6.0,0
+12,Udinese,Ekkelenkamp,,6.0,6.0,0
+12,Udinese,Kabasele,,6.0,6.0,0
+12,Udinese,Kamara H.,,5.5,5.5,0
+12,Udinese,Karlstrom,,6.5,6.5,0
+12,Udinese,Lovric,,6.5,6.5,0
+12,Udinese,Okoye,,6.5,5.5,1
+12,Udinese,Palma,,5.5,5.0,0
+12,Udinese,Piotrowski,,6.0,6.0,0
+12,Udinese,Solet,,6.0,5.5,0
+12,Udinese,Zaniolo,,7.0,10.0,0
+12,Udinese,Zanoli,,6.0,6.0,0
+12,Venezia,Adams A.,,5.0,5.0,0
+12,Venezia,Busio,,5.5,5.5,0
+12,Venezia,Dagasso,,5.5,5.5,0
+12,Venezia,Hainaut,,6.0,6.0,0
+12,Venezia,Halhal,,4.0,4.0,0
+12,Venezia,Haps,,5.0,5.0,0
+12,Venezia,Juan Jesus,,5.0,5.0,0
+12,Venezia,Lauberbach,,5.5,5.5,0
+12,Venezia,Moreno M.,,4.5,4.5,0
+12,Venezia,Perez K.,,5.0,5.0,0
+12,Venezia,Sohm,,6.0,6.0,0
+12,Venezia,Stankovic F.,,6.0,2.0,4
+12,Venezia,Yeboah J.,,5.5,5.5,0
+13,Atalanta,Bellanova,,6.5,6.5,0
+13,Atalanta,De Ketelaere,,5.5,5.5,0
+13,Atalanta,Elmas,,6.5,9.5,0
+13,Atalanta,Kessiè,,5.0,2.0,3
+13,Atalanta,Kolasinac,,6.0,6.0,0
+13,Atalanta,Kristensen T.,,6.0,6.0,0
+13,Atalanta,Krstovic,,7.0,10.0,0
+13,Atalanta,Pasalic,,6.5,6.5,0
+13,Atalanta,Rowe,,6.0,6.0,0
+13,Atalanta,Scalvini,,6.5,6.5,0
+13,Atalanta,Sportiello,,6.5,5.5,1
+13,Atalanta,Zalewski,,7.0,9.0,0
+13,Atalanta,Zappacosta,,6.0,6.0,0
+13,Bologna,Alhassane,,6.5,6.5,0
+13,Bologna,Bernardeschi,,5.5,5.5,0
+13,Bologna,Cambiaghi,,5.5,5.5,0
+13,Bologna,Casale,,6.5,6.5,0
+13,Bologna,Darmian,,6.0,6.0,0
+13,Bologna,Ferguson,,5.5,5.5,0
+13,Bologna,Mbangula,,5.5,5.5,0
+13,Bologna,Odgaard,,5.5,5.0,0
+13,Bologna,Orsolini,,6.0,6.0,0
+13,Bologna,Piccoli,,5.5,5.5,0
+13,Bologna,Pobega,,6.5,6.5,0
+13,Bologna,Skorupski,,7.0,7.0,0
+13,Bologna,Theate,,6.5,6.5,0
+13,Bologna,Vitik,,5.5,5.0,0
+13,Bologna,Zortea,,5.5,5.0,0
+13,Cagliari,Adopo,,6.0,6.0,0
+13,Cagliari,Caprile,,4.5,3.5,1
+13,Cagliari,Deiola,,5.5,5.5,0
+13,Cagliari,Fadera,,5.5,5.5,0
+13,Cagliari,Fazzini,,6.0,6.0,0
+13,Cagliari,Grandu,,5.5,5.0,0
+13,Cagliari,Kofler,,5.5,5.5,0
+13,Cagliari,Maldini,,6.0,5.5,0
+13,Cagliari,Mendy P.,,6.0,6.0,0
+13,Cagliari,Nzola,,5.5,5.5,0
+13,Cagliari,Obert,,6.0,6.0,0
+13,Cagliari,Rodriguez Ju.,,5.5,5.5,0
+13,Cagliari,Romano,,6.0,6.0,0
+13,Cagliari,Trepy,,5.5,5.5,0
+13,Cagliari,Winks,,6.0,6.0,0
+13,Cagliari,Zè Pedro,,6.0,6.0,0
+13,Como,Baturina,,5.5,5.5,0
+13,Como,Butez,,6.0,6.0,0
+13,Como,Chalobah T.,,6.0,6.0,0
+13,Como,Couto,,6.5,6.5,0
+13,Como,Da Cunha,,6.5,6.0,0
+13,Como,Douvikas,,8.0,14.0,0
+13,Como,Kaiki,,6.0,6.0,0
+13,Como,Kempf,,6.0,6.0,0
+13,Como,Liberali,,6.0,6.0,0
+13,Como,Milla,,6.0,6.0,0
+13,Como,Paz N.,,8.0,12.0,0
+13,Como,Perrone,,6.0,6.0,0
+13,Como,Ramon,,7.0,7.0,0
+13,Como,Ricci S.,,6.0,6.0,0
+13,Como,Valle,,6.0,5.5,0
+13,Fiorentina,Beto,,5.5,5.5,0
+13,Fiorentina,Brescianini,,5.5,5.5,0
+13,Fiorentina,Christensen O.,,5.5,5.5,0
+13,Fiorentina,De Gea,,6.5,5.5,1
+13,Fiorentina,Dragusin,,5.0,5.0,0
+13,Fiorentina,Fagioli,,5.0,5.0,0
+13,Fiorentina,Goncalves P.,,6.0,6.0,0
+13,Fiorentina,Jimenez A.,,5.0,5.0,0
+13,Fiorentina,Joao Mario,,5.0,5.0,0
+13,Fiorentina,Mastantuono,,5.0,5.0,0
+13,Fiorentina,Ndour,,5.0,4.5,0
+13,Fiorentina,Njie,,5.5,5.5,0
+13,Fiorentina,Pellegrino M.,,5.5,5.5,0
+13,Fiorentina,Ranieri L.,,5.0,4.5,0
+13,Fiorentina,Valdepenas,,5.5,5.5,0
+13,Frosinone,Bobcek,,8.0,17.0,0
+13,Frosinone,Bracaglia,,6.0,6.0,0
+13,Frosinone,Calvani,,6.0,6.0,0
+13,Frosinone,Calò,,6.5,6.5,0
+13,Frosinone,Cittadini,,6.0,6.0,0
+13,Frosinone,Ghedjemis,,7.0,7.0,0
+13,Frosinone,Kvernadze,,6.0,6.0,0
+13,Frosinone,Masini,,7.0,8.0,0
+13,Frosinone,Monterisi,,6.5,6.0,0
+13,Frosinone,Oyono A.,,7.0,7.0,0
+13,Frosinone,Palmisani,,6.0,6.0,0
+13,Frosinone,Schmid,,6.0,6.0,0
+13,Frosinone,Zerbin,,6.5,7.5,0
+13,Genoa,Bijlow,,5.5,1.5,4
+13,Genoa,Ehizibue,,4.5,4.5,0
+13,Genoa,Ellertsson,,5.0,5.0,0
+13,Genoa,Frendrup,,5.5,5.5,0
+13,Genoa,Marcandalli,,4.5,4.0,0
+13,Genoa,Meichtry,,5.5,5.5,0
+13,Genoa,Messias,,5.0,5.0,0
+13,Genoa,Mitaj,,5.0,5.0,0
+13,Genoa,Osmajic,,5.5,5.5,0
+13,Genoa,Otoa,,4.0,4.0,0
+13,Genoa,Traorè Hj.,,5.0,5.0,0
+13,Genoa,Vasquez,,5.0,5.0,0
+13,Genoa,Venturino,,6.0,6.0,0
+13,Genoa,Vitinha O.,,5.5,5.5,0
+13,Genoa,Wiafe,,5.0,5.0,0
+13,Inter,Akanji,,6.5,6.5,0
+13,Inter,Barella,,7.5,7.0,0
+13,Inter,Bisseck,,6.5,6.5,0
+13,Inter,Carlos Augusto,,6.5,6.0,0
+13,Inter,Dimarco,,6.5,6.5,0
+13,Inter,Diouf,,7.0,8.0,0
+13,Inter,Esposito F.P.,,6.0,6.0,0
+13,Inter,Jones C.,,6.5,6.5,0
+13,Inter,Martinez L.,,7.5,10.5,0
+13,Inter,Provedel,,7.0,7.0,0
+13,Inter,Stones,,6.0,6.0,0
+13,Inter,Sucic P.,,7.0,10.0,0
+13,Inter,Thuram,,7.5,13.5,0
+13,Inter,Zielinski,,6.0,6.0,0
+13,Juventus,Alajbegovic,,5.5,5.5,0
+13,Juventus,Bremer,,5.0,5.0,0
+13,Juventus,Cambiaso,,6.5,6.5,0
+13,Juventus,Celik,,5.5,5.5,0
+13,Juventus,Conceicao,,5.5,5.5,0
+13,Juventus,Ekhator,,6.0,6.0,0
+13,Juventus,Kalulu,,5.5,5.5,0
+13,Juventus,Kolo Muani,,4.0,3.0,1
+13,Juventus,Koopmeiners,,5.0,5.0,0
+13,Juventus,Lucumì,,6.0,6.0,0
+13,Juventus,McKennie,,5.5,5.5,0
+13,Juventus,Sarr P.,,5.0,5.0,0
+13,Juventus,Vicario,,5.5,2.5,3
+13,Juventus,Woltemade,,6.0,6.0,0
+13,Lazio,Belahyane,,6.0,6.0,0
+13,Lazio,Dele-Bashiru,,6.0,6.0,0
+13,Lazio,Doekhi,,6.5,6.5,0
+13,Lazio,Floriani Mussolini,,5.5,5.5,0
+13,Lazio,Frattesi,,6.5,6.5,0
+13,Lazio,Gudmundsson A.,,6.0,6.0,0
+13,Lazio,Isaksen,,7.0,10.0,0
+13,Lazio,Mandas,,7.0,6.0,1
+13,Lazio,Noslin,,5.0,5.0,0
+13,Lazio,Pedraza,,6.0,6.0,0
+13,Lazio,Pinamonti,,5.5,5.5,0
+13,Lazio,Provstgaard,,7.5,10.5,0
+13,Lazio,Rovella,,6.0,6.0,0
+13,Lazio,Zaccagni,,7.0,9.0,0
+13,Lecce,Berisha M.,,7.0,10.0,0
+13,Lecce,Coulibaly L.,,6.5,6.5,0
+13,Lecce,Falcone,,6.0,4.0,2
+13,Lecce,Fatah,,5.5,5.5,0
+13,Lecce,Gallo,,5.5,5.5,0
+13,Lecce,Gandelman,,5.5,5.5,0
+13,Lecce,Gaspar K.,,5.0,4.5,0
+13,Lecce,Geubbels,,5.5,5.5,0
+13,Lecce,Maleh,,6.0,6.0,0
+13,Lecce,Monteiro J.,,5.0,4.5,0
+13,Lecce,N'Dri,,6.0,6.0,0
+13,Lecce,Ngom,,5.5,5.5,0
+13,Lecce,Siebert,,5.5,5.5,0
+13,Lecce,Stulic,,6.0,6.0,0
+13,Lecce,Veiga D.,,5.0,4.5,0
+13,Milan,Cissè A.,,6.0,6.0,0
+13,Milan,De Winter,,6.0,6.0,0
+13,Milan,Diawara S.,,5.5,5.5,0
+13,Milan,Gila,,6.5,6.5,0
+13,Milan,Hutchinson,,5.5,5.5,0
+13,Milan,Jashari,,6.0,6.0,0
+13,Milan,Maignan,,6.0,6.0,0
+13,Milan,Moreira,,6.5,6.0,0
+13,Milan,Musah,,6.0,6.0,0
+13,Milan,Pulisic,,5.5,5.5,0
+13,Milan,Rabiot,,7.0,10.0,0
+13,Milan,Ramos G.,,5.5,5.5,0
+13,Milan,Tomori,,6.0,6.0,0
+13,Monza,Birindelli,,5.0,5.0,0
+13,Monza,Carboni A.,,5.0,4.5,0
+13,Monza,Colombo L.,,5.5,5.5,0
+13,Monza,Goglichidze,,5.0,5.0,0
+13,Monza,Kouadio,,5.0,5.0,0
+13,Monza,Lucchesi,,5.5,5.5,0
+13,Monza,Mangas,,5.0,5.0,0
+13,Monza,Mota,,5.5,5.5,0
+13,Monza,Pessina,,5.5,5.5,0
+13,Monza,Robinson J.,,5.5,5.5,0
+13,Monza,Thiam,,6.0,2.0,4
+13,Monza,Varela G.,,5.5,5.5,0
+13,Monza,Zeballos,,6.0,6.0,0
+13,Monza,Ziolkowski,,5.5,5.5,0
+13,Napoli,Beukema,,6.0,6.0,0
+13,Napoli,Favasuli,,6.0,6.0,0
+13,Napoli,Gilmour,,6.0,6.0,0
+13,Napoli,Giovane,,6.0,6.0,0
+13,Napoli,Hojlund,,5.0,5.0,0
+13,Napoli,Lang,,6.5,6.5,0
+13,Napoli,McTominay,,5.5,5.5,0
+13,Napoli,Milinkovic-Savic V.,,6.0,6.0,0
+13,Napoli,Neres,,6.0,5.5,0
+13,Napoli,Olivera,,5.5,5.5,0
+13,Napoli,Politano,,5.5,5.5,0
+13,Napoli,Rrahmani,,6.0,6.0,0
+13,Napoli,Spinazzola,,6.5,6.5,0
+13,Napoli,Zambo Anguissa,,6.0,6.0,0
+13,Parma,Almqvist,,5.5,5.5,0
+13,Parma,Bernabè,,5.5,5.5,0
+13,Parma,Britschgi,,5.5,5.5,0
+13,Parma,Carboni F.,,5.5,5.5,0
+13,Parma,Cremaschi,,6.0,6.0,0
+13,Parma,Daffara,,6.0,3.0,3
+13,Parma,Delprato,,5.0,4.5,0
+13,Parma,Elphege,,5.0,4.5,0
+13,Parma,Fabbian,,5.5,5.5,0
+13,Parma,Frigan,,5.5,5.5,0
+13,Parma,Keita M.,,6.0,6.0,0
+13,Parma,Ndiaye,,6.0,6.0,0
+13,Parma,Nicolussi Caviglia,,5.5,5.0,0
+13,Parma,Tourè E.,,5.5,5.5,0
+13,Parma,Troilo,,4.5,4.5,0
+13,Roma,Balerdi,,6.5,6.0,0
+13,Roma,Castro S.,,6.5,9.5,0
+13,Roma,Cristante,,6.5,6.5,0
+13,Roma,Dybala,,6.0,6.0,0
+13,Roma,Ghilardi,,6.5,7.5,0
+13,Roma,Hermoso,,7.0,7.0,0
+13,Roma,Konè M.,,6.5,7.5,0
+13,Roma,Koulierakis,,6.0,6.0,0
+13,Roma,Lulli,,6.5,6.5,0
+13,Roma,Malen,,7.5,11.5,0
+13,Roma,Mora,,7.0,8.0,0
+13,Roma,Ndicka,,6.5,6.5,0
+13,Roma,Soulè,,8.0,14.0,0
+13,Roma,Svilar,,6.0,6.0,0
+13,Roma,Wesley,,6.5,6.5,0
+13,Sassuolo,Bakola,,6.0,6.0,0
+13,Sassuolo,Berardi,,5.5,5.5,0
+13,Sassuolo,Bowie,,5.5,5.5,0
+13,Sassuolo,Caleta-Car,,6.5,6.5,0
+13,Sassuolo,Doig,,6.0,6.0,0
+13,Sassuolo,Dominguez B.,,6.0,6.0,0
+13,Sassuolo,Esposito Se.,,5.5,5.5,0
+13,Sassuolo,Idzes,,6.5,6.0,0
+13,Sassuolo,Laurientè,,5.5,5.5,0
+13,Sassuolo,Matic,,6.5,6.0,0
+13,Sassuolo,Muric,,7.0,7.0,0
+13,Sassuolo,Obrador,,6.0,6.0,0
+13,Sassuolo,Sulemana I.,,6.0,6.0,0
+13,Sassuolo,Thorstvedt,,6.0,6.0,0
+13,Sassuolo,Walukiewicz,,6.0,6.0,0
+13,Torino,Adams C.,,7.0,10.0,0
+13,Torino,Cacciamani,,5.5,5.5,0
+13,Torino,Casadei,,5.0,5.0,0
+13,Torino,Coco,,5.0,4.5,0
+13,Torino,Comuzzo,,5.5,5.5,0
+13,Torino,Fortini,,6.0,6.0,0
+13,Torino,Gineitis,,6.0,7.0,0
+13,Torino,Mandragora,,6.0,6.0,0
+13,Torino,Oristanio,,6.0,6.0,0
+13,Torino,Patterson,,5.5,5.5,0
+13,Torino,Perri,,6.5,4.5,2
+13,Torino,Simeone,,6.0,6.0,0
+13,Torino,Vlasic,,5.5,5.5,0
+13,Torino,Zapata D.,,5.5,5.5,0
+13,Udinese,Abankwah,,6.5,6.5,0
+13,Udinese,Bayo V.,,6.0,6.0,0
+13,Udinese,Ekkelenkamp,,6.5,6.0,0
+13,Udinese,Kabasele,,6.5,6.5,0
+13,Udinese,Kamara H.,,7.0,7.0,0
+13,Udinese,Karlstrom,,6.5,6.5,0
+13,Udinese,Lovric,,7.0,10.0,0
+13,Udinese,Okoye,,6.5,6.5,0
+13,Udinese,Solet,,6.5,6.5,0
+13,Udinese,Vojvoda,,6.0,6.0,0
+13,Udinese,Zaniolo,,7.0,8.0,0
+13,Udinese,Zanoli,,6.0,6.0,0
+13,Udinese,Zarraga,,6.0,6.0,0
+13,Venezia,Adams A.,,5.5,5.5,0
+13,Venezia,Busio,,6.5,6.5,0
+13,Venezia,Hainaut,,6.5,6.0,0
+13,Venezia,Halhal,,6.0,6.0,0
+13,Venezia,Haps,,6.5,6.5,0
+13,Venezia,Helgason,,6.0,6.0,0
+13,Venezia,Juan Jesus,,6.0,5.5,0
+13,Venezia,Lauberbach,,6.0,6.0,0
+13,Venezia,Moreno M.,,6.5,6.5,0
+13,Venezia,Perez K.,,5.5,5.5,0
+13,Venezia,Rrahmani Al.,,5.5,5.0,0
+13,Venezia,Sohm,,5.5,5.5,0
+13,Venezia,Stankovic F.,,7.5,7.5,0
+13,Venezia,Yeboah J.,,5.0,5.0,0

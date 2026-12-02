@@ -343,18 +343,44 @@ def load_official_stats_excel(file_path_or_buffer=None):
 def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
     """
     Scrapes missing matchday votes directly from Fantacalcio.it and updates voti_reali.csv.
+    Also sanitizes Fantacalcio S.V. sentinel values (e.g. Voto == 55.0) and HTML entities.
     """
+    import html as _html
     try:
-        if not os.path.exists(voti_file):
-            return
-        df_vr = pd.read_csv(voti_file)
+        if os.path.exists(voti_file):
+            df_vr = pd.read_csv(voti_file)
+            # Sanitize sentinel S.V. values (55.0) and HTML entities in existing file
+            orig_len = len(df_vr)
+            if 'Voto' in df_vr.columns:
+                df_vr = df_vr[(df_vr['Voto'] > 0) & (df_vr['Voto'] <= 10.0)].copy()
+            if 'FantaVoto' in df_vr.columns:
+                df_vr = df_vr[df_vr['FantaVoto'] <= 25.0].copy()
+            if 'Giocatore' in df_vr.columns:
+                df_vr['Giocatore'] = df_vr['Giocatore'].astype(str).apply(lambda s: _html.unescape(s).strip())
+            if len(df_vr) != orig_len:
+                df_vr.to_csv(voti_file, index=False)
+        else:
+            df_vr = pd.DataFrame(columns=['Giornata', 'Squadra', 'Giocatore', 'Ruolo', 'Voto', 'FantaVoto', 'GolSubiti'])
+
         cur_max = int(df_vr['Giornata'].max()) if ('Giornata' in df_vr.columns and not df_vr.empty) else 0
+
+        # Determine target matchday dynamically from calendar as well as df_master
+        cal_completed = 10
+        try:
+            from engine.fanta_calendar import get_matchday_from_date
+            cur_g, g_info = get_matchday_from_date()
+            cal_completed = max(1, int(cur_g) if g_info.get('status') == 'live' else int(cur_g) - 1)
+        except Exception:
+            pass
+
         if target_max_giornata is None:
-            target_max_giornata = 10
-            
+            target_max_giornata = cal_completed
+        else:
+            target_max_giornata = max(int(target_max_giornata), cal_completed)
+
         if target_max_giornata <= cur_max:
             return
-            
+
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36'}
         new_records = []
         for g in range(cur_max + 1, target_max_giornata + 1):
@@ -371,7 +397,7 @@ def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
                 )
                 seen = set()
                 for team_slug, player_slug, player_name, grade_str, fanta_grade_str in matches:
-                    pname = player_name.strip()
+                    pname = _html.unescape(player_name.strip())
                     if pname in seen:
                         continue
                     seen.add(pname)
@@ -379,6 +405,9 @@ def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
                         voto = float(grade_str.replace(',', '.'))
                         fv = float(fanta_grade_str.replace(',', '.'))
                     except ValueError:
+                        continue
+                    # Ignore Fantacalcio S.V. sentinel grades (e.g. 55.0) or invalid numbers
+                    if voto <= 0.0 or voto > 10.0 or fv > 25.0:
                         continue
                     new_records.append({
                         'Giornata': g,
@@ -391,15 +420,128 @@ def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
                     })
             except Exception as ex:
                 print(f"Error auto-syncing matchday {g} votes: {ex}")
-                
+
         if new_records:
             df_new = pd.DataFrame(new_records)
             df_combined = pd.concat([df_vr, df_new], ignore_index=True)
             df_combined = df_combined.drop_duplicates(subset=['Giornata', 'Giocatore'], keep='first')
+            df_combined = df_combined.sort_values(['Giornata', 'Squadra', 'Giocatore']).reset_index(drop=True)
             df_combined.to_csv(voti_file, index=False)
-            print(f"Auto-synced {len(new_records)} matchday votes up to Giornata {target_max_giornata}.")
+            print(f"Auto-synced {len(new_records)} valid matchday votes up to Giornata {int(df_combined['Giornata'].max())}.")
     except Exception as e:
         print(f"Matchday votes auto-sync notice: {e}")
+
+
+def compute_recent_form_metrics(df_master, voti_file=None):
+    """
+    Computes genuine recent match-by-match form and streak metrics from voti_reali.csv:
+    - MV_Ultime3 / FM_Ultime3: real mean Voto / FantaVoto over the player's last 3 played games.
+    - MV_Ultime5 / FM_Ultime5: real mean Voto / FantaVoto over the player's last 5 played games.
+    - Ultime3_Count: number of valid rated games in the last-3 window (0..3).
+    - Ultime5_Voti_Str / Ultime5_FV_Str: chronological streak strings (oldest -> newest).
+    - Forma_Delta_MV / Forma_Delta_FM: delta between recent 3-match form and seasonal average.
+    - Forma_Badge: '🟢 In Striscia', '🔴 In Calo', '🟡 Stabile', or '⚪ N/D'.
+    """
+    import unicodedata
+
+    def _norm_key(name):
+        s = str(name or "").strip().lower()
+        s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii')
+        return re.sub(r'\s+', ' ', s)
+
+    if voti_file is None:
+        voti_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voti_reali.csv")
+
+    target_g = int(df_master['Presenze'].max()) if ('Presenze' in df_master.columns and not df_master.empty) else 10
+    sync_missing_matchday_votes(voti_file, target_g)
+
+    history_by_exact = {}
+    history_by_norm = {}
+
+    if os.path.exists(voti_file):
+        try:
+            df_vr = pd.read_csv(voti_file)
+            df_vr = df_vr[(df_vr['Voto'] > 0.0) & (df_vr['Voto'] <= 10.0) & (df_vr['FantaVoto'] <= 25.0)].copy()
+            df_vr = df_vr.sort_values('Giornata', ascending=True)
+            for pname, grp in df_vr.groupby('Giocatore'):
+                recs = list(zip(grp['Giornata'].astype(int), grp['Voto'].astype(float), grp['FantaVoto'].astype(float)))
+                p_exact = str(pname).strip()
+                history_by_exact[p_exact] = recs
+                history_by_norm[_norm_key(p_exact)] = recs
+        except Exception as e:
+            print(f"Recent form load warning: {e}")
+
+    def _fmt_grade(val):
+        return f"{val:.1f}".rstrip('0').rstrip('.') if abs(val - round(val)) < 1e-6 else f"{val:.1f}"
+
+    mv_u3_list, fm_u3_list = [], []
+    mv_u5_list, fm_u5_list = [], []
+    u3_cnt_list = []
+    voti_str_list, fv_str_list = [], []
+    delta_mv_list, delta_fm_list = [], []
+    badge_list = []
+
+    for _, r in df_master.iterrows():
+        pname = str(r.get('Giocatore', '')).strip()
+        mv_s = float(r.get('MV_Stagione', 0.0) or 0.0)
+        fm_s = float(r.get('FM_Stagione', 0.0) or 0.0)
+
+        recs = history_by_exact.get(pname) or history_by_norm.get(_norm_key(pname)) or []
+
+        if recs:
+            last3 = recs[-3:]
+            last5 = recs[-5:]
+            n3 = len(last3)
+            mv3 = round(float(np.mean([x[1] for x in last3])), 2)
+            fm3 = round(float(np.mean([x[2] for x in last3])), 2)
+            mv5 = round(float(np.mean([x[1] for x in last5])), 2)
+            fm5 = round(float(np.mean([x[2] for x in last5])), 2)
+
+            v_str = " · ".join(_fmt_grade(x[1]) for x in last5)
+            fv_str = " · ".join(_fmt_grade(x[2]) for x in last5)
+
+            if n3 >= 2 and mv_s > 0:
+                d_mv = round(mv3 - mv_s, 2)
+                d_fm = round(fm3 - fm_s, 2)
+                if d_fm >= 0.50 or d_mv >= 0.25:
+                    badge = "🟢 In Striscia"
+                elif d_fm <= -0.50 or d_mv <= -0.25:
+                    badge = "🔴 In Calo"
+                else:
+                    badge = "🟡 Stabile"
+            else:
+                d_mv, d_fm = 0.0, 0.0
+                badge = "⚪ N/D"
+        else:
+            n3 = 0
+            mv3, fm3 = mv_s, fm_s
+            mv5, fm5 = mv_s, fm_s
+            v_str, fv_str = "", ""
+            d_mv, d_fm = 0.0, 0.0
+            badge = "⚪ N/D"
+
+        mv_u3_list.append(mv3)
+        fm_u3_list.append(fm3)
+        mv_u5_list.append(mv5)
+        fm_u5_list.append(fm5)
+        u3_cnt_list.append(n3)
+        voti_str_list.append(v_str)
+        fv_str_list.append(fv_str)
+        delta_mv_list.append(d_mv)
+        delta_fm_list.append(d_fm)
+        badge_list.append(badge)
+
+    df_master['MV_Ultime3'] = mv_u3_list
+    df_master['FM_Ultime3'] = fm_u3_list
+    df_master['MV_Ultime5'] = mv_u5_list
+    df_master['FM_Ultime5'] = fm_u5_list
+    df_master['Ultime3_Count'] = u3_cnt_list
+    df_master['Ultime5_Voti_Str'] = voti_str_list
+    df_master['Ultime5_FV_Str'] = fv_str_list
+    df_master['Forma_Delta_MV'] = delta_mv_list
+    df_master['Forma_Delta_FM'] = delta_fm_list
+    df_master['Forma_Badge'] = badge_list
+    return df_master
 
 
 def compute_sufficiency_metrics(df_master, voti_file=None):
@@ -420,7 +562,7 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
     if os.path.exists(voti_file):
         try:
             df_vr = pd.read_csv(voti_file)
-            df_vr = df_vr[df_vr['Voto'] > 0]
+            df_vr = df_vr[(df_vr['Voto'] > 0) & (df_vr['Voto'] <= 10.0)]
             agg = df_vr.groupby('Giocatore').agg(
                 n=('Voto', 'count'),
                 ge6=('Voto', lambda x: int((x >= 6.0).sum()))
@@ -699,6 +841,13 @@ def sync_and_build_database(stats_file=None, force_live_scrape=True, return_stat
         print("Enriched with real match sufficiency metrics (Pct_Sufficienza >= 6.0).")
     except Exception as e:
         print(f"Sufficiency enrichment notice: {e}")
+
+    # 3.5. Enrich with real recent form & matchday streak (MV_Ultime3, FM_Ultime3, Ultime5_Voti_Str, Forma_Badge)
+    try:
+        df_master = compute_recent_form_metrics(df_master)
+        print("Enriched with real recent form & matchday streak metrics (Ultime 3 / Ultime 5).")
+    except Exception as e:
+        print(f"Recent form enrichment notice: {e}")
 
     # 4. Enrich with Advanced Goalkeeping Metrics (PSxG, Goals Prevented, Errors Leading to Goal)
     try:

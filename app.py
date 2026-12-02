@@ -2647,6 +2647,8 @@ with tab_esplora:
                     options=[
                         ("FM_Stagione", "FantaMedia Stagionale (FM)"),
                         ("MV_Stagione", "Media Voto Pura (MV)"),
+                        ("FM_Ultime3", "Forma Ultime 3 (FM U3)"),
+                        ("MV_Ultime3", "Forma Ultime 3 (MV U3)"),
                         ("xG_Tot", "xG Totali (Gol Attesi)"),
                         ("xG_90", "xG per 90 min"),
                         ("xA_Tot", "xA Totali (Assist Attesi)"),
@@ -2699,12 +2701,14 @@ with tab_esplora:
             if is_gk_filter:
                 display_cols = [
                     'Giocatore', 'Squadra', role_col_sc, 'Presenze', 'MV_Stagione', 'FM_Stagione',
+                    'MV_Ultime3', 'FM_Ultime3', 'Forma_Badge', 'Ultime5_Voti_Str',
                     'Pct_Sufficienza', 'GS', 'Goals_Prevented', 'Goals_Prevented_90', 'Pct_Parate',
                     'Clean_Sheets_Tot', 'Errors_Leading_To_Goal'
                 ]
             else:
                 display_cols = [
                     'Giocatore', 'Squadra', role_col_sc, 'Presenze', 'MV_Stagione', 'FM_Stagione',
+                    'MV_Ultime3', 'FM_Ultime3', 'Forma_Badge', 'Ultime5_Voti_Str',
                     'Pct_Sufficienza', 'GF', 'xG_Tot', 'xG_90', 'Delta_xG',
                     'ASS', 'xA_Tot', 'xA_90', 'Tiri_90', 'Key_Passes_90', 'Signal'
                 ]

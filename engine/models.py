@@ -69,7 +69,12 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
     # Baselines
     mv_stag = float(player_row.get('MV_Stagione', 6.0))
     fm_stag = float(player_row.get('FM_Stagione', 6.0))
-    mv_last3 = float(player_row.get('MV_Ultime3', mv_stag))
+    mv_last3 = float(player_row.get('MV_Ultime3', mv_stag) or mv_stag)
+    fm_last3 = float(player_row.get('FM_Ultime3', fm_stag) or fm_stag)
+    u3_count = int(player_row.get('Ultime3_Count', 0) or 0)
+    ultime5_voti_str = str(player_row.get('Ultime5_Voti_Str', '') or '')
+    ultime5_fv_str = str(player_row.get('Ultime5_FV_Str', '') or '')
+    forma_badge = str(player_row.get('Forma_Badge', '⚪ N/D') or '⚪ N/D')
     mv_triennio = float(player_row.get('MV_Triennio', mv_stag))
     
     # Real In-Game Underlying Metrics (Understat & Match Data)
@@ -160,10 +165,12 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
     # Medical Availability & Suspension Override (Calendar & Matchday Aware)
     try:
         from engine.injuries_manager import get_player_status, parse_injury_details
+        from engine.fanta_calendar import get_matchday_from_date
+        cur_cal_g, _ = get_matchday_from_date()
         raw_inj = get_player_status(giocatore)
         st_inj = raw_inj.get('Stato', 'Disponibile')
         if st_inj in ['Infortunato', 'Squalificato', 'In dubbio']:
-            parsed = parse_injury_details(raw_inj.get('Dettaglio', ''), st_inj, current_giornata=10)
+            parsed = parse_injury_details(raw_inj.get('Dettaglio', ''), st_inj, current_giornata=cur_cal_g)
             target_g = parsed.get('Giornata_Target')
             
             # Check if player is still unavailable for the specific projection matchday
@@ -174,24 +181,31 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
                 elif target_g is None:
                     is_still_out = True
             elif st_inj == 'Squalificato':
-                if matchday <= 10:  # Suspended for current round only
+                if matchday <= cur_cal_g:  # Suspended for current round only
                     is_still_out = True
             
             if is_still_out:
                 p_voto = 0.01
                 status_titolarita = "🔴 INFORTUNATO" if st_inj == 'Infortunato' else "🔴 SQUALIFICATO"
-            elif st_inj == 'In dubbio' and matchday == 10:
+            elif st_inj == 'In dubbio' and matchday == cur_cal_g:
                 p_voto = min(0.35, p_voto * 0.40)
                 status_titolarita = "🟠 IN DUBBIO"
     except Exception:
         pass
 
-    # 1. Bayesian Shrinkage on Sample Size (Small Sample Correction)
+    # 1. Bayesian Shrinkage on Sample Size & Recent Streak Form (Ultime 3)
     # A player with only 1 or 2 matches has high noise in MV and Sufficiency; regress towards prior
     prior_mv = mv_triennio if mv_triennio > 0 else 6.0
     w_sample = raw_presenze / (raw_presenze + 3.0) if raw_presenze > 0 else 0.0
     regressed_mv_stag = (w_sample * mv_stag) + ((1.0 - w_sample) * prior_mv)
-    regressed_mv_last3 = mv_last3 if raw_presenze >= 3 else regressed_mv_stag
+
+    if u3_count >= 2 and mv_last3 > 0:
+        w_u3 = u3_count / (u3_count + 1.5)
+        regressed_mv_last3 = (w_u3 * mv_last3) + ((1.0 - w_u3) * regressed_mv_stag)
+        form_momentum = round(float(np.clip((fm_last3 - fm_stag) * 0.12, -0.35, 0.35)), 2)
+    else:
+        regressed_mv_last3 = mv_last3 if (raw_presenze >= 3 and mv_last3 > 0) else regressed_mv_stag
+        form_momentum = 0.0
 
     # Sufficiency rate (% of match votes >= 6.0)
     pct_suff = float(player_row.get('Pct_Sufficienza', 0.0))
@@ -202,9 +216,9 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
         else:
             pct_suff = round(bayesian_suff, 1)
 
-    # Pure Vote Prediction (Voto Puro) using regressed ratings
+    # Pure Vote Prediction (Voto Puro) using regressed seasonal + recent-streak ratings
     if is_dfactor_role:
-        base_mv = (regressed_mv_stag * 0.60) + (regressed_mv_last3 * 0.20) + (prior_mv * 0.20)
+        base_mv = (regressed_mv_stag * 0.55) + (regressed_mv_last3 * 0.25) + (prior_mv * 0.20)
     else:
         base_mv = (regressed_mv_stag * 0.45) + (regressed_mv_last3 * 0.35) + (prior_mv * 0.20)
     
@@ -351,8 +365,8 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
         exp_imbattibilita = round(1.0 * p_clean_sheet, 2)
         exp_cards = round(0.04, 2)
         
-        # Goalkeeper xFV: Voto - Malus Gol Subiti + Bonus Imbattibilita - Malus Cartellini + D-Factor
-        raw_xfv = round(pred_voto - exp_gs + exp_imbattibilita - (exp_cards * 0.5) + dfactor_val_add, 2)
+        # Goalkeeper xFV: Voto - Malus Gol Subiti + Bonus Imbattibilita - Malus Cartellini + D-Factor + Form Momentum
+        raw_xfv = round(pred_voto - exp_gs + exp_imbattibilita - (exp_cards * 0.5) + dfactor_val_add + form_momentum, 2)
         # SV penalty for second/third keepers who rarely play:
         sv_penalty = round((1.0 - p_voto) * 2.0, 2)
         if p_voto <= 0.02:
@@ -465,14 +479,15 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
         exp_ass = round(max(0.0, regressed_xa * opp_factor * venue_factor * min_factor), 3)
         exp_cards = round(amm_rate, 2)
         
-        # Outfield xFV including D-Factor reliability value-add
+        # Outfield xFV including D-Factor reliability value-add and recent-streak momentum
         raw_xfv = round(
             pred_voto +
             (3.0 * exp_gf) +
             (1.0 * exp_ass) -
             (0.5 * exp_cards) -
             (1.0 * 0.015) +
-            dfactor_val_add,
+            dfactor_val_add +
+            form_momentum,
             2
         )
 
@@ -556,6 +571,13 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
     details['Nota_Campo'] = prob_info.get('Nota_Campo', '') if prob_info else ''
     details['Dettaglio_Indisponibile'] = prob_info.get('Dettaglio_Indisponibile', '') if prob_info else ''
     details['Prob_Tier'] = prob_info.get('Tier_Code', '') if prob_info else ''
+    details['MV_Ultime3'] = round(mv_last3, 2)
+    details['FM_Ultime3'] = round(fm_last3, 2)
+    details['Ultime3_Count'] = u3_count
+    details['Ultime5_Voti_Str'] = ultime5_voti_str
+    details['Ultime5_FV_Str'] = ultime5_fv_str
+    details['Forma_Badge'] = forma_badge
+    details['Form_Momentum'] = form_momentum
 
     return details
 
