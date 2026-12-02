@@ -1,5 +1,5 @@
 {
-  "Theate of Dreams": [
+  "Pando F.C.": [
     {
       "Cod": 7625,
       "Giocatore": "Goncalves P.",
@@ -950,8 +950,19 @@
       "Costo": 18,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "Tonny Rio Malen by Pedony"
+      "Prestito_OUT": false
+    },
+    {
+      "Cod": 7301,
+      "Giocatore": "Tornqvist",
+      "NomeGrezzo": "Tornqvist",
+      "Squadra": "Monza",
+      "RuoloClassic": "P",
+      "RuoloMantra": "Por",
+      "Costo": 1,
+      "FuoriSerieA": false,
+      "InPrestito": false,
+      "Prestito_OUT": false
     },
     {
       "Cod": 7255,
@@ -1014,18 +1025,6 @@
       "Prestito_OUT": false
     },
     {
-      "Cod": 6814,
-      "Giocatore": "Norton-Cuffy",
-      "NomeGrezzo": "Norton-Cuffy",
-      "Squadra": "Genoa",
-      "RuoloClassic": "D",
-      "RuoloMantra": "Dd;E",
-      "Costo": 22,
-      "FuoriSerieA": false,
-      "InPrestito": false,
-      "Prestito_OUT": false
-    },
-    {
       "Cod": 6783,
       "Giocatore": "Unai Gomez",
       "NomeGrezzo": "Unai Gomez",
@@ -1059,8 +1058,7 @@
       "Costo": 1,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "Tonny Rio Malen by Pedony"
+      "Prestito_OUT": false
     },
     {
       "Cod": 6294,
@@ -1156,8 +1154,7 @@
       "Costo": 12,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "Tonny Rio Malen by Pedony"
+      "Prestito_OUT": false
     },
     {
       "Cod": 5507,
@@ -1278,32 +1275,6 @@
       "FuoriSerieA": false,
       "InPrestito": false,
       "Prestito_OUT": false
-    },
-    {
-      "Cod": 2521,
-      "Giocatore": "De Gea",
-      "NomeGrezzo": "De Gea",
-      "Squadra": "Fiorentina",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "Tonny Rio Malen by Pedony"
-    },
-    {
-      "Cod": 6403,
-      "Giocatore": "Christensen O.",
-      "NomeGrezzo": "Christensen O.",
-      "Squadra": "Fiorentina",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "Tonny Rio Malen by Pedony"
     }
   ],
   "I lestofantii": [
@@ -2380,8 +2351,7 @@
       "Costo": 54,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "Tonny Rio Malen by Pedony"
+      "Prestito_OUT": false
     },
     {
       "Cod": 6531,
@@ -2403,18 +2373,6 @@
       "RuoloClassic": "A",
       "RuoloMantra": "Pc",
       "Costo": 17,
-      "FuoriSerieA": false,
-      "InPrestito": false,
-      "Prestito_OUT": false
-    },
-    {
-      "Cod": 6462,
-      "Giocatore": "Okoye",
-      "NomeGrezzo": "Okoye",
-      "Squadra": "Udinese",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 29,
       "FuoriSerieA": false,
       "InPrestito": false,
       "Prestito_OUT": false
@@ -2698,19 +2656,6 @@
       "InPrestito": true,
       "Prestito_OUT": false,
       "Controparte": "I lestofantii"
-    },
-    {
-      "Cod": 4137,
-      "Giocatore": "Diego Carlos",
-      "NomeGrezzo": "Diego Carlos",
-      "Squadra": "Parma",
-      "RuoloClassic": "D",
-      "RuoloMantra": "Dc",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "Tonny Rio Malen by Pedony"
     }
   ],
   "Next Braccetto U23": [
@@ -4356,6 +4301,18 @@
       "Prestito_OUT": false
     },
     {
+      "Cod": 6814,
+      "Giocatore": "Norton-Cuffy",
+      "NomeGrezzo": "Norton-Cuffy",
+      "Squadra": "Genoa",
+      "RuoloClassic": "D",
+      "RuoloMantra": "Dd;E",
+      "Costo": 22,
+      "FuoriSerieA": false,
+      "InPrestito": false,
+      "Prestito_OUT": false
+    },
+    {
       "Cod": 6601,
       "Giocatore": "Kambwala",
       "NomeGrezzo": "Kambwala",
@@ -4569,18 +4526,6 @@
       "RuoloClassic": "A",
       "RuoloMantra": "A",
       "Costo": 64,
-      "FuoriSerieA": false,
-      "InPrestito": false,
-      "Prestito_OUT": false
-    },
-    {
-      "Cod": 2134,
-      "Giocatore": "Falcone",
-      "NomeGrezzo": "Falcone",
-      "Squadra": "Lecce",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 25,
       "FuoriSerieA": false,
       "InPrestito": false,
       "Prestito_OUT": false
@@ -4878,6 +4823,18 @@
       "Prestito_OUT": false
     },
     {
+      "Cod": 6462,
+      "Giocatore": "Okoye",
+      "NomeGrezzo": "Okoye",
+      "Squadra": "Udinese",
+      "RuoloClassic": "P",
+      "RuoloMantra": "Por",
+      "Costo": 29,
+      "FuoriSerieA": false,
+      "InPrestito": false,
+      "Prestito_OUT": false
+    },
+    {
       "Cod": 6403,
       "Giocatore": "Christensen O.",
       "NomeGrezzo": "Christensen O.",
@@ -4887,8 +4844,7 @@
       "Costo": 1,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "BORTETA FC"
+      "Prestito_OUT": false
     },
     {
       "Cod": 6398,
@@ -5021,8 +4977,7 @@
       "Costo": 39,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "MAULUX FC"
+      "Prestito_OUT": false
     },
     {
       "Cod": 2816,
@@ -5046,8 +5001,7 @@
       "Costo": 45,
       "FuoriSerieA": false,
       "InPrestito": false,
-      "Prestito_OUT": true,
-      "Controparte": "BORTETA FC"
+      "Prestito_OUT": false
     },
     {
       "Cod": 2379,
@@ -5110,58 +5064,6 @@
       "Prestito_OUT": false
     },
     {
-      "Cod": 5555,
-      "Giocatore": "Kamara H.",
-      "NomeGrezzo": "Kamara H.",
-      "Squadra": "Udinese",
-      "RuoloClassic": "D",
-      "RuoloMantra": "Ds;E",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "BORTETA FC"
-    },
-    {
-      "Cod": 6569,
-      "Giocatore": "Stolz",
-      "NomeGrezzo": "Stolz",
-      "Squadra": "Genoa",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "BORTETA FC"
-    },
-    {
-      "Cod": 7332,
-      "Giocatore": "Bijlow",
-      "NomeGrezzo": "Bijlow",
-      "Squadra": "Genoa",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "BORTETA FC"
-    },
-    {
-      "Cod": 6534,
-      "Giocatore": "Perri",
-      "NomeGrezzo": "Perri",
-      "Squadra": "Torino",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 0,
-      "FuoriSerieA": false,
-      "InPrestito": true,
-      "Prestito_OUT": false,
-      "Controparte": "MAULUX FC"
-    },
-    {
       "Cod": 6659,
       "Giocatore": "Lucchesi",
       "NomeGrezzo": "Lucchesi",
@@ -5220,18 +5122,6 @@
       "RuoloClassic": "C",
       "RuoloMantra": "M;C",
       "Costo": 3,
-      "FuoriSerieA": false,
-      "InPrestito": false,
-      "Prestito_OUT": false
-    },
-    {
-      "Cod": 7301,
-      "Giocatore": "Tornqvist",
-      "NomeGrezzo": "Tornqvist",
-      "Squadra": "Monza",
-      "RuoloClassic": "P",
-      "RuoloMantra": "Por",
-      "Costo": 1,
       "FuoriSerieA": false,
       "InPrestito": false,
       "Prestito_OUT": false
@@ -5557,6 +5447,18 @@
       "RuoloClassic": "A",
       "RuoloMantra": "Pc",
       "Costo": 30,
+      "FuoriSerieA": false,
+      "InPrestito": false,
+      "Prestito_OUT": false
+    },
+    {
+      "Cod": 2134,
+      "Giocatore": "Falcone",
+      "NomeGrezzo": "Falcone",
+      "Squadra": "Lecce",
+      "RuoloClassic": "P",
+      "RuoloMantra": "Por",
+      "Costo": 25,
       "FuoriSerieA": false,
       "InPrestito": false,
       "Prestito_OUT": false

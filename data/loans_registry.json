@@ -2,86 +2,6 @@
   "league_id": "Lega_Piombo_Fuso",
   "loans": [
     {
-      "player_name": "De Gea",
-      "player_cod": 2521,
-      "owner_team": "Tonny Rio Malen by Pedony",
-      "owner_team_id": 13274036,
-      "borrower_team": "BORTETA FC",
-      "borrower_team_id": 4894660,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Christensen O.",
-      "player_cod": 6403,
-      "owner_team": "Tonny Rio Malen by Pedony",
-      "owner_team_id": 13274036,
-      "borrower_team": "BORTETA FC",
-      "borrower_team_id": 4894660,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Kamara H.",
-      "player_cod": 5555,
-      "owner_team": "BORTETA FC",
-      "owner_team_id": 4894660,
-      "borrower_team": "Tonny Rio Malen by Pedony",
-      "borrower_team_id": 13274036,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Stolz",
-      "player_cod": 6569,
-      "owner_team": "BORTETA FC",
-      "owner_team_id": 4894660,
-      "borrower_team": "Tonny Rio Malen by Pedony",
-      "borrower_team_id": 13274036,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Bijlow",
-      "player_cod": 7332,
-      "owner_team": "BORTETA FC",
-      "owner_team_id": 4894660,
-      "borrower_team": "Tonny Rio Malen by Pedony",
-      "borrower_team_id": 13274036,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
       "player_name": "Cambiaghi",
       "player_cod": 4436,
       "owner_team": "I lestofantii",
@@ -125,38 +45,6 @@
       "sDay": 13,
       "eDay": 17,
       "scadenza_giornata": 17,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Diego Carlos",
-      "player_cod": 4137,
-      "owner_team": "Tonny Rio Malen by Pedony",
-      "owner_team_id": 13274036,
-      "borrower_team": "MAULUX FC",
-      "borrower_team_id": 4902315,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
-      "cost": 1,
-      "loan_fee": 0,
-      "status": "active"
-    },
-    {
-      "player_name": "Perri",
-      "player_cod": 6534,
-      "owner_team": "MAULUX FC",
-      "owner_team_id": 4902315,
-      "borrower_team": "Tonny Rio Malen by Pedony",
-      "borrower_team_id": 13274036,
-      "start_matchday": 9,
-      "end_matchday": 13,
-      "sDay": 9,
-      "eDay": 13,
-      "scadenza_giornata": 13,
       "cost": 1,
       "loan_fee": 0,
       "status": "active"
@@ -268,19 +156,19 @@
       "player_name": "Thiam",
       "owner_team": "MAULUX FC",
       "borrower_team": "AMIT Partizan Folagra",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G9)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G9)"
     },
     {
       "player_name": "Lucchesi",
       "owner_team": "AMIT Partizan Folagra",
       "borrower_team": "MAULUX FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G9)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G9)"
     },
     {
       "player_name": "Unai Gomez",
       "owner_team": "Tonny Rio Malen by Pedony",
       "borrower_team": "MAULUX FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G3)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G3)"
     },
     {
       "player_name": "Romero D.",
@@ -291,13 +179,13 @@
       "player_name": "Liberali",
       "owner_team": "I lestofantii",
       "borrower_team": "Tonny Rio Malen by Pedony",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G6)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G6)"
     },
     {
       "player_name": "Marin R.",
       "owner_team": "I lestofantii",
       "borrower_team": "BORTETA FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G7)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G7)"
     },
     {
       "player_name": "Liteta",
@@ -308,37 +196,37 @@
       "player_name": "Piotrowski",
       "owner_team": "I lestofantii",
       "borrower_team": "BORTETA FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G4)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G4)"
     },
     {
       "player_name": "Zalewski",
       "owner_team": "I lestofantii",
       "borrower_team": "BORTETA FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G7)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G7)"
     },
     {
       "player_name": "Milla",
       "owner_team": "Tonny Rio Malen by Pedony",
       "borrower_team": "La Joya",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G11)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G11)"
     },
     {
       "player_name": "Kaiki",
       "owner_team": "La Joya",
       "borrower_team": "Tonny Rio Malen by Pedony",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G11)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G11)"
     },
     {
       "player_name": "Theate",
-      "owner_team": "Theate of Dreams",
+      "owner_team": "Pando F.C.",
       "borrower_team": "BORTETA FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G12)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G12)"
     },
     {
       "player_name": "Mrozek",
-      "owner_team": "Theate of Dreams",
+      "owner_team": "Pando F.C.",
       "borrower_team": "BORTETA FC",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G12)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G12)"
     },
     {
       "player_name": "Corvi",
@@ -350,33 +238,81 @@
       "player_name": "Saelemaekers",
       "owner_team": "BORTETA FC",
       "borrower_team": "I lestofantii",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G4)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G4)"
     },
     {
       "player_name": "Liteta",
       "owner_team": "BORTETA FC",
       "borrower_team": "I lestofantii",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G7)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G7)"
     },
     {
       "player_name": "Romero D.",
       "owner_team": "BORTETA FC",
       "borrower_team": "I lestofantii",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G7)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G7)"
     },
     {
       "player_name": "Baldanzi",
       "owner_team": "Tonny Rio Malen by Pedony",
       "borrower_team": "I lestofantii",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G6)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G6)"
     },
     {
       "player_name": "Ghedjemis",
       "owner_team": "MAULUX FC",
       "borrower_team": "Tonny Rio Malen by Pedony",
-      "terminated_at": "Auto-scaduto alla G13 (scadenza: G3)"
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G3)"
+    },
+    {
+      "player_name": "Corvi",
+      "owner_team": "BORTETA FC",
+      "borrower_team": "Pando F.C.",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G12)"
+    },
+    {
+      "player_name": "De Gea",
+      "owner_team": "Tonny Rio Malen by Pedony",
+      "borrower_team": "BORTETA FC",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Christensen O.",
+      "owner_team": "Tonny Rio Malen by Pedony",
+      "borrower_team": "BORTETA FC",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Kamara H.",
+      "owner_team": "BORTETA FC",
+      "borrower_team": "Tonny Rio Malen by Pedony",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Stolz",
+      "owner_team": "BORTETA FC",
+      "borrower_team": "Tonny Rio Malen by Pedony",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Bijlow",
+      "owner_team": "BORTETA FC",
+      "borrower_team": "Tonny Rio Malen by Pedony",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Diego Carlos",
+      "owner_team": "Tonny Rio Malen by Pedony",
+      "borrower_team": "MAULUX FC",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
+    },
+    {
+      "player_name": "Perri",
+      "owner_team": "MAULUX FC",
+      "borrower_team": "Tonny Rio Malen by Pedony",
+      "terminated_at": "Auto-scaduto alla G14 (scadenza: G13)"
     }
   ],
-  "last_updated": "2026-11-27 16:55:58",
+  "last_updated": "2026-12-02 15:33:17",
   "sync_source": "Fantacalcio.it API"
 }

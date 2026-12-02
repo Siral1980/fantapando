@@ -1,12 +1,14 @@
 """
 Fantacalcio.it Direct API Integration for FantaPando.
 Communicates directly with apileague.fantacalcio.it microservices using the official
-app_key and the user's league Bearer token.
+app_key and the user's league Bearer token, with automatic token refresh via
+/onboarding/v1/refresh whenever Fantacalcio invalidates the league JWT (ATH011/ATH004).
 
 Features:
 - Live synchronization of league teams and rosters.
 - Native loan synchronization (extracting sDay and eDay).
 - Automatic matchday-based loan expiration and cleanup.
+- Automatic JWT refresh using TokenAuth when league state rotates.
 - Resilient local persistence (fallback to offline cache).
 """
 
@@ -37,57 +39,16 @@ PROD_APP_KEY = "ICiELOObd5DF5uJEATi77CRvHiiRuMU0"
 BASE_API_URL = "https://apileague.fantacalcio.it"
 
 
-def get_stored_api_token(league_id=None) -> str:
-    """Retrieves the stored Fantacalcio API token from the league configuration."""
-    paths = get_league_paths(league_id)
-    cfg_file = paths.get('config')
-    if cfg_file and os.path.exists(cfg_file):
-        try:
-            with open(cfg_file, 'r', encoding='utf-8') as f:
-                cfg = json.load(f)
-                return str(cfg.get('fantacalcio_token', '')).strip()
-        except Exception:
-            pass
-    return ""
-
-
-def save_stored_api_token(token: str, league_id=None) -> bool:
-    """Saves the Fantacalcio API token into the league configuration."""
-    paths = get_league_paths(league_id)
-    cfg_file = paths.get('config')
-    if not cfg_file:
-        return False
-    try:
-        cfg = {}
-        if os.path.exists(cfg_file):
-            with open(cfg_file, 'r', encoding='utf-8') as f:
-                cfg = json.load(f)
-        cfg['fantacalcio_token'] = str(token).strip()
-        cfg['token_updated_at'] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        with open(cfg_file, 'w', encoding='utf-8') as f:
-            json.dump(cfg, f, indent=2, ensure_ascii=False)
-        return True
-    except Exception:
-        return False
-
-
-def fetch_raw_league_data(token: str) -> dict:
-    """
-    Calls the apileague.fantacalcio.it endpoint to fetch all teams, rosters, and loans.
-    Uses exact browser headers to pass WAF verification.
-    """
-    clean_token = str(token).strip()
-    if clean_token.startswith("Bearer "):
-        clean_token = clean_token[7:].strip()
-
-    if not clean_token:
-        raise ValueError("Token API non fornito o vuoto.")
-
+def _build_browser_headers(jwt_token: str, extra: dict = None) -> dict:
+    """Builds the exact browser headers expected by apileague.fantacalcio.it / CloudFront WAF."""
+    clean = str(jwt_token or "").strip()
+    if clean.startswith("Bearer "):
+        clean = clean[7:].strip()
     headers = {
         'accept': 'application/json, text/plain, */*',
         'accept-language': 'it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7',
         'app_key': PROD_APP_KEY,
-        'authorization': f'Bearer {clean_token}',
+        'authorization': f'Bearer {clean}',
         'origin': 'https://leghe.fantacalcio.it',
         'referer': 'https://leghe.fantacalcio.it/',
         'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"',
@@ -98,40 +59,248 @@ def fetch_raw_league_data(token: str) -> dict:
         'sec-fetch-site': 'same-site',
         'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36'
     }
+    if extra:
+        headers.update(extra)
+    return headers
 
-    # Primary endpoint: onboarding league teams with pageSize=50 to fetch all teams
+
+def parse_auth_input(raw_input) -> dict:
+    """
+    Normalizes either a bare JWT string, a JSON string (optionally quote-wrapped),
+    or a dict into a standard auth dict: {jwt, tokenAuth, userId, leagueId}.
+    """
+    if isinstance(raw_input, dict):
+        jwt_val = str(raw_input.get('jwt') or raw_input.get('token') or raw_input.get('fantacalcio_token') or '').strip()
+        if jwt_val.startswith("Bearer "):
+            jwt_val = jwt_val[7:].strip()
+        return {
+            'jwt': jwt_val,
+            'tokenAuth': str(raw_input.get('tokenAuth') or raw_input.get('fantacalcio_token_auth') or '').strip(),
+            'userId': raw_input.get('userId') or raw_input.get('fantacalcio_user_id'),
+            'leagueId': raw_input.get('leagueId') or raw_input.get('fantacalcio_league_id')
+        }
+
+    text = str(raw_input or "").strip()
+    # Strip accidental outer single/double quotes from browser console copy
+    if (text.startswith("'") and text.endswith("'")) or (text.startswith('"') and text.endswith('"')):
+        inner = text[1:-1].strip()
+        if inner.startswith("{") and inner.endswith("}"):
+            text = inner
+
+    if text.startswith("{") and text.endswith("}"):
+        try:
+            parsed = json.loads(text)
+            if isinstance(parsed, dict):
+                return parse_auth_input(parsed)
+        except Exception:
+            pass
+
+    if text.startswith("Bearer "):
+        text = text[7:].strip()
+
+    return {
+        'jwt': text,
+        'tokenAuth': '',
+        'userId': None,
+        'leagueId': None
+    }
+
+
+def get_stored_api_auth(league_id=None) -> dict:
+    """Retrieves the full stored Fantacalcio API auth bundle from league_config.json."""
+    paths = get_league_paths(league_id)
+    cfg_file = paths.get('config')
+    if cfg_file and os.path.exists(cfg_file):
+        try:
+            with open(cfg_file, 'r', encoding='utf-8') as f:
+                cfg = json.load(f)
+                return {
+                    'jwt': str(cfg.get('fantacalcio_token', '')).strip(),
+                    'tokenAuth': str(cfg.get('fantacalcio_token_auth', '')).strip(),
+                    'userId': cfg.get('fantacalcio_user_id'),
+                    'leagueId': cfg.get('fantacalcio_league_id'),
+                    'token_updated_at': cfg.get('token_updated_at', '')
+                }
+        except Exception:
+            pass
+    return {'jwt': '', 'tokenAuth': '', 'userId': None, 'leagueId': None, 'token_updated_at': ''}
+
+
+def save_stored_api_auth(auth_bundle: dict, league_id=None) -> bool:
+    """Saves the full Fantacalcio API auth bundle (including auto-refresh credentials) into league_config.json."""
+    paths = get_league_paths(league_id)
+    cfg_file = paths.get('config')
+    if not cfg_file:
+        return False
+    try:
+        cfg = {}
+        if os.path.exists(cfg_file):
+            with open(cfg_file, 'r', encoding='utf-8') as f:
+                cfg = json.load(f)
+
+        norm = parse_auth_input(auth_bundle)
+        cfg['fantacalcio_token'] = norm.get('jwt', '')
+        if norm.get('tokenAuth'):
+            cfg['fantacalcio_token_auth'] = norm['tokenAuth']
+        elif norm.get('jwt') == '':
+            # Explicit clear
+            cfg.pop('fantacalcio_token_auth', None)
+            cfg.pop('fantacalcio_user_id', None)
+            cfg.pop('fantacalcio_league_id', None)
+
+        if norm.get('userId') is not None:
+            try:
+                cfg['fantacalcio_user_id'] = int(norm['userId'])
+            except Exception:
+                cfg['fantacalcio_user_id'] = norm['userId']
+        if norm.get('leagueId') is not None:
+            try:
+                cfg['fantacalcio_league_id'] = int(norm['leagueId'])
+            except Exception:
+                cfg['fantacalcio_league_id'] = norm['leagueId']
+
+        cfg['token_updated_at'] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        with open(cfg_file, 'w', encoding='utf-8') as f:
+            json.dump(cfg, f, indent=2, ensure_ascii=False)
+        return True
+    except Exception:
+        return False
+
+
+def get_stored_api_token(league_id=None) -> str:
+    """Retrieves the stored Fantacalcio API JWT token from the league configuration."""
+    return get_stored_api_auth(league_id).get('jwt', '')
+
+
+def save_stored_api_token(token: str, league_id=None) -> bool:
+    """Saves the Fantacalcio API token (or JSON auth bundle) into the league configuration."""
+    return save_stored_api_auth(parse_auth_input(token), league_id=league_id)
+
+
+def refresh_league_jwt(auth_bundle: dict, league_id=None) -> dict:
+    """
+    Calls POST /onboarding/v1/refresh using TokenAuth, UserId, LeagueId and the previous JWT
+    to obtain a fresh valid league JWT whenever Fantacalcio invalidates the old one (ATH011/ATH004).
+    """
+    norm = parse_auth_input(auth_bundle)
+    if not norm.get('tokenAuth') or not norm.get('userId') or not norm.get('leagueId'):
+        return {}
+
+    headers = _build_browser_headers(
+        norm.get('jwt', ''),
+        extra={
+            'Content-Type': 'application/json',
+            'X-Retry': 'true'
+        }
+    )
+    payload = {
+        "LeagueId": int(norm['leagueId']),
+        "JWT": "",
+        "UserId": int(norm['userId']),
+        "TokenAuth": norm['tokenAuth']
+    }
+    try:
+        resp = requests.post(
+            f"{BASE_API_URL}/onboarding/v1/refresh",
+            headers=headers,
+            json=payload,
+            timeout=15
+        )
+        if resp.status_code == 200:
+            res = resp.json()
+            new_jwt = str(res.get('jwt') or '').strip()
+            new_ta = str(res.get('tokenAuth') or norm['tokenAuth']).strip()
+            if new_jwt:
+                updated = {
+                    'jwt': new_jwt,
+                    'tokenAuth': new_ta,
+                    'userId': res.get('userId') or norm['userId'],
+                    'leagueId': res.get('leagueId') or norm['leagueId']
+                }
+                if league_id:
+                    save_stored_api_auth(updated, league_id=league_id)
+                return updated
+    except Exception:
+        pass
+    return {}
+
+
+def fetch_raw_league_data(token_or_bundle, league_id=None) -> tuple:
+    """
+    Calls the apileague.fantacalcio.it endpoint to fetch all teams, rosters, and loans.
+    Automatically triggers /onboarding/v1/refresh on 401 (ATH011/ATH004) if TokenAuth is available.
+    Returns: (raw_payload: dict|list, effective_auth: dict)
+    """
+    auth = parse_auth_input(token_or_bundle)
+    # Merge stored auto-refresh fields if only a bare JWT was passed
+    if league_id and (not auth.get('tokenAuth') or not auth.get('userId') or not auth.get('leagueId')):
+        stored = get_stored_api_auth(league_id)
+        if not auth.get('jwt'):
+            auth['jwt'] = stored.get('jwt', '')
+        if not auth.get('tokenAuth'):
+            auth['tokenAuth'] = stored.get('tokenAuth', '')
+        if not auth.get('userId'):
+            auth['userId'] = stored.get('userId')
+        if not auth.get('leagueId'):
+            auth['leagueId'] = stored.get('leagueId')
+
+    if not auth.get('jwt') and not auth.get('tokenAuth'):
+        raise ValueError("Token API non fornito o vuoto.")
+
     endpoints_to_try = [
         f"{BASE_API_URL}/onboarding/v1/league/teams?page=1&pageSize=50",
         f"{BASE_API_URL}/market/v1/user/action/teamplayers/A"
     ]
 
+    refreshed_once = False
     last_error = None
-    for ep in endpoints_to_try:
-        try:
-            resp = requests.get(ep, headers=headers, timeout=15)
-            if resp.status_code == 200:
-                data = resp.json()
-                if isinstance(data, (dict, list)):
-                    return data
-            elif resp.status_code == 401 or resp.status_code == 403:
-                last_error = f"Errore autorizzazione ({resp.status_code}): Token di sessione scaduto o non valido."
-            else:
-                last_error = f"Errore HTTP {resp.status_code} su endpoint {ep}."
-        except Exception as e:
-            last_error = f"Errore di rete: {str(e)}"
+
+    for _attempt in range(2):
+        headers = _build_browser_headers(auth.get('jwt', ''))
+        needs_refresh = False
+
+        for ep in endpoints_to_try:
+            try:
+                resp = requests.get(ep, headers=headers, timeout=15)
+                if resp.status_code == 200:
+                    data = resp.json()
+                    if isinstance(data, (dict, list)):
+                        return data, auth
+                elif resp.status_code in (401, 403):
+                    err_code = ""
+                    try:
+                        err_code = str(resp.json().get("code", ""))
+                    except Exception:
+                        pass
+                    last_error = f"Errore autorizzazione ({resp.status_code} {err_code}): Token di sessione scaduto o non valido."
+                    if resp.status_code == 401 and not refreshed_once and auth.get('tokenAuth'):
+                        needs_refresh = True
+                        break
+                else:
+                    last_error = f"Errore HTTP {resp.status_code} su endpoint {ep}."
+            except Exception as e:
+                last_error = f"Errore di rete: {str(e)}"
+
+        if needs_refresh and not refreshed_once:
+            refreshed_once = True
+            new_auth = refresh_league_jwt(auth, league_id=league_id)
+            if new_auth and new_auth.get('jwt'):
+                auth = new_auth
+                continue
+        break
 
     raise RuntimeError(last_error or "Impossibile recuperare i dati da Fantacalcio.it.")
 
 
-def sync_league_from_fantacalcio_api(token: str, league_id=None, df_master=None) -> tuple:
+def sync_league_from_fantacalcio_api(token, league_id=None, df_master=None) -> tuple:
     """
     Performs full end-to-end synchronization from Fantacalcio.it:
-    1. Fetches teams, players, and active loans with sDay and eDay.
+    1. Fetches teams, players, and active loans with sDay and eDay (auto-refreshing JWT if needed).
     2. Maps players to official master dataset (names, Mantra roles, stats).
     3. Auto-expires loans where eDay < current_matchday.
     4. Updates loans_registry.json and league_rosters.json.
-    5. Stores token for continuous zero-click background sync.
-    
+    5. Stores auth bundle for continuous zero-click background sync.
+
     Returns: (success: bool, message: str, stats: dict)
     """
     lid = league_id or get_active_league_id()
@@ -155,7 +324,7 @@ def sync_league_from_fantacalcio_api(token: str, league_id=None, df_master=None)
                 pass
 
     try:
-        raw_payload = fetch_raw_league_data(token)
+        raw_payload, effective_auth = fetch_raw_league_data(token, league_id=lid)
     except Exception as e:
         return False, str(e), {}
 
@@ -350,8 +519,8 @@ def sync_league_from_fantacalcio_api(token: str, league_id=None, df_master=None)
     reconcile_rosters_with_loans(parsed_league_rosters, league_id=lid, df_master=df_master)
     save_league_rosters(parsed_league_rosters, league_id=lid)
 
-    # Save token for continuous background synchronization
-    save_stored_api_token(token, league_id=lid)
+    # Save full auth bundle (including auto-refresh TokenAuth)
+    save_stored_api_auth(effective_auth, league_id=lid)
 
     # Update metadata
     save_league_metadata(
@@ -363,7 +532,8 @@ def sync_league_from_fantacalcio_api(token: str, league_id=None, df_master=None)
             'teams_count': len(parsed_league_rosters),
             'players_count': total_players,
             'active_loans_count': len(active_loans_reg),
-            'expired_loans_count': len(terminated_loans_reg)
+            'expired_loans_count': len(terminated_loans_reg),
+            'auto_refresh_enabled': bool(effective_auth.get('tokenAuth'))
         }
     )
 
@@ -379,7 +549,9 @@ def sync_league_from_fantacalcio_api(token: str, league_id=None, df_master=None)
         'teams_count': len(parsed_league_rosters),
         'players_count': total_players,
         'active_loans': len(active_loans_reg),
-        'expired_loans': len(terminated_loans_reg)
+        'expired_loans': len(terminated_loans_reg),
+        'auto_refresh_enabled': bool(effective_auth.get('tokenAuth')),
+        'current_giornata': current_giornata
     }
 
     msg = f"Sincronizzazione API completata: {len(parsed_league_rosters)} squadre, {total_players} calciatori e {len(active_loans_reg)} prestiti attivi (G{current_giornata})."

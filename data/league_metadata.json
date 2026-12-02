@@ -1,10 +1,11 @@
 {
-  "last_updated": "27/11/2026 alle ore 16:55",
+  "last_updated": "02/12/2026 alle ore 15:33",
   "source": "Fantacalcio.it API Live Sync",
   "filename": "API_Live_Lega_Piombo_Fuso",
   "last_imported_file": "Fantacalcio.it Direct API",
   "teams_count": 12,
   "players_count": 446,
-  "active_loans_count": 16,
-  "expired_loans_count": 17
+  "active_loans_count": 9,
+  "expired_loans_count": 24,
+  "auto_refresh_enabled": true
 }
