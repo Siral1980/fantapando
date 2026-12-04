@@ -378,12 +378,16 @@ def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
         else:
             target_max_giornata = max(int(target_max_giornata), cal_completed)
 
-        if target_max_giornata <= cur_max:
+        # Build list of matchdays to fetch: missing matchdays + any incomplete matchday (< 250 valid votes)
+        g_counts = df_vr.groupby('Giornata').size().to_dict() if ('Giornata' in df_vr.columns and not df_vr.empty) else {}
+        giornate_to_fetch = [g for g in range(1, target_max_giornata + 1) if g_counts.get(g, 0) < 250]
+
+        if not giornate_to_fetch:
             return
 
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36'}
         new_records = []
-        for g in range(cur_max + 1, target_max_giornata + 1):
+        for g in giornate_to_fetch:
             url = f"https://www.fantacalcio.it/voti-fantacalcio-serie-a/2026-27/{g}"
             try:
                 r = requests.get(url, headers=headers, timeout=12)
@@ -570,7 +574,13 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
             for _, r in agg.iterrows():
                 obs_map[r['Giocatore']] = (int(r['n']), int(r['ge6']))
                 
-            df_pors = df_vr[df_vr['Ruolo'] == 'P']
+            gk_names_set = set(
+                df_master[
+                    (df_master['RuoloClassic'].astype(str) == 'P') |
+                    (df_master['RuoloMantra'].astype(str).str.contains('Por', na=False))
+                ]['Giocatore'].astype(str).str.strip()
+            )
+            df_pors = df_vr[df_vr['Giocatore'].astype(str).str.strip().isin(gk_names_set)]
             if not df_pors.empty:
                 p_agg = df_pors.groupby('Giocatore').agg(
                     cs=('GolSubiti', lambda x: int((x == 0).sum()))
@@ -619,18 +629,25 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
         pcts.append(pct_suff)
         
         # Goalkeeper Shot-Stopping Save % and Clean Sheet Count
+        # Preserve real Opta metrics from FotMob when already populated
         is_gk = ('Por' in str(r.get('RuoloMantra', ''))) or (str(r.get('RuoloClassic', '')) == 'P')
         if is_gk:
-            pv = float(r.get('Presenze', 0))
-            gs = float(r.get('GS', 0))
-            if pv > 0:
-                est_sot = max(gs + 2.0, pv * 4.2)
-                base_save_pct = ((est_sot - gs) / est_sot) * 100.0
-                mv_adj = (mv - 6.0) * 8.0
-                save_pct = round(max(50.0, min(88.0, base_save_pct + mv_adj)), 1)
+            existing_sp = float(r.get('Pct_Parate', 0.0) or 0.0)
+            has_fm_gk = bool(r.get('FotMob_Matched', False))
+            if has_fm_gk and existing_sp > 0 and existing_sp != 70.0:
+                save_pct = round(existing_sp, 1)
             else:
-                save_pct = 70.0
-            cs_count = gk_cs_map.get(pname, 0)
+                pv = float(r.get('Presenze', 0))
+                gs = float(r.get('GS', 0))
+                if pv > 0:
+                    est_sot = max(gs + 2.0, pv * 4.2)
+                    base_save_pct = ((est_sot - gs) / est_sot) * 100.0
+                    mv_adj = (mv - 6.0) * 8.0
+                    save_pct = round(max(50.0, min(88.0, base_save_pct + mv_adj)), 1)
+                else:
+                    save_pct = 70.0
+            existing_cs = int(r.get('Clean_Sheets_Tot', 0) or 0)
+            cs_count = existing_cs if (has_fm_gk and existing_cs > 0) else gk_cs_map.get(pname, existing_cs)
         else:
             save_pct = 0.0
             cs_count = 0
@@ -649,46 +666,51 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
 def compute_goalkeeper_advanced_metrics(df_master):
     """
     Computes real-world advanced goalkeeping metrics:
-    - PSxG: Post-Shot Expected Goals faced (derived from match-level Understat xGA and shot difficulty)
-    - Goals_Prevented: PSxG minus Goals Allowed (PSxG - GA)
-    - Goals_Prevented_90: Goals Prevented normalized per 90 minutes
-    - Errors_Leading_To_Goal: Goals conceded from unforced blunders / 'paperoni' (Voto <= 5.0 with goals conceded or own goal)
-    - Blunder_Rate_90: Blunders per 90 minutes
+    - PSxG, Goals_Prevented, Goals_Prevented_90: preserves official Opta values from FotMob when available;
+      for backup GKs not in FotMob's GK leaderboard, scales live team xGA/game cleanly by appearances.
+    - Errors_Leading_To_Goal ('paperoni'): computed across all played matchdays from voti_reali.csv
+      (Voto <= 5.0 with GolSubiti >= 1).
     """
-    understat_path = os.path.join(DATA_DIR, "understat_serie_a_2026.json")
-    voti_path = os.path.join(DATA_DIR, "voti_dettaglio.csv")
-    
-    mapping = {
-        'Atalanta': 'Atalanta', 'Bologna': 'Bologna', 'Cagliari': 'Cagliari', 'Como': 'Como',
-        'Fiorentina': 'Fiorentina', 'Frosinone': 'Frosinone', 'Genoa': 'Genoa', 'Inter': 'Inter',
-        'Juventus': 'Juventus', 'Lazio': 'Lazio', 'Lecce': 'Lecce', 'Milan': 'AC Milan',
-        'Monza': 'Monza', 'Napoli': 'Napoli', 'Parma': 'Parma Calcio 1913', 'Roma': 'Roma',
-        'Sassuolo': 'Sassuolo', 'Torino': 'Torino', 'Udinese': 'Udinese', 'Venezia': 'Venezia'
-    }
-    
-    u_teams = {}
-    if os.path.exists(understat_path):
+    voti_reali_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voti_reali.csv")
+    voti_det_path = os.path.join(DATA_DIR, "voti_dettaglio.csv")
+
+    # Live team xGA per game (FotMob Opta primary, Understat fallback)
+    team_xga_map = {}
+    try:
+        from engine.understat_loader import get_understat_teams_metrics
+        tm = get_understat_teams_metrics()
+        for sq, vals in (tm or {}).items():
+            team_xga_map[sq] = float(vals.get('xGA_per_game', 1.30))
+    except Exception:
+        pass
+
+    # Compute blunders across ALL completed matchdays from voti_reali.csv
+    blunders_by_gk = {}
+    if os.path.exists(voti_reali_path):
         try:
-            with open(understat_path, "r", encoding="utf-8") as f:
-                u_data = json.load(f)
-                u_teams = {t['title']: t['history'] for t in u_data.get('teams', {}).values()}
+            df_vr = pd.read_csv(voti_reali_path)
+            df_vr = df_vr[(df_vr['Voto'] > 0.0) & (df_vr['Voto'] <= 10.0)]
+            for pname, grp in df_vr.groupby('Giocatore'):
+                b_cnt = int(((grp['Voto'] <= 5.0) & (grp['GolSubiti'] >= 1)).sum())
+                blunders_by_gk[str(pname).strip()] = b_cnt
         except Exception as e:
-            print(f"Goalkeeper Understat load notice: {e}")
-            
-    df_voti_gk = pd.DataFrame()
-    if os.path.exists(voti_path):
+            print(f"Goalkeeper voti_reali blunder notice: {e}")
+    elif os.path.exists(voti_det_path):
         try:
-            df_voti = pd.read_csv(voti_path)
+            df_voti = pd.read_csv(voti_det_path)
             df_voti_gk = df_voti[df_voti['RuoloClassic'] == 'P']
-        except Exception as e:
-            print(f"Goalkeeper voti_dettaglio load notice: {e}")
+            for pname, grp in df_voti_gk.groupby('Giocatore'):
+                b_cnt = int((((grp['Voto'] <= 5.0) & (grp['GS'] >= 1)) | (grp['AU'] > 0)).sum())
+                blunders_by_gk[str(pname).strip()] = b_cnt
+        except Exception:
+            pass
 
     psxg_list = []
     gp_list = []
     gp90_list = []
     blunder_list = []
     blunder_rate_list = []
-    
+
     for _, r in df_master.iterrows():
         is_gk = ('Por' in str(r.get('RuoloMantra', ''))) or (str(r.get('RuoloClassic', '')) == 'P')
         if not is_gk:
@@ -698,12 +720,12 @@ def compute_goalkeeper_advanced_metrics(df_master):
             blunder_list.append(0)
             blunder_rate_list.append(0.0)
             continue
-            
-        pname = r['Giocatore']
-        squadra = r['Squadra']
-        pres = float(r.get('Presenze', 0))
-        gs = float(r.get('GS', 0))
-        
+
+        pname = str(r['Giocatore']).strip()
+        squadra = str(r['Squadra']).strip()
+        pres = float(r.get('Presenze', 0) or 0)
+        gs = float(r.get('GS', 0) or 0)
+
         if pres <= 0:
             psxg_list.append(0.0)
             gp_list.append(0.0)
@@ -711,37 +733,27 @@ def compute_goalkeeper_advanced_metrics(df_master):
             blunder_list.append(0)
             blunder_rate_list.append(0.0)
             continue
-            
-        under_team = mapping.get(squadra, squadra)
-        hist = u_teams.get(under_team, [])
-        team_tot_xga = sum(float(h.get('xGA', 1.30)) for h in hist) if hist else (pres * 1.30)
-        
-        # Calculate blunders from voti_dettaglio
-        blunders = 0
-        if not df_voti_gk.empty:
-            gk_rows = df_voti_gk[df_voti_gk['Giocatore'] == pname]
-            for _, v_row in gk_rows.iterrows():
-                voto = float(v_row.get('Voto', 6.0))
-                gs_match = float(v_row.get('GS', 0))
-                au_match = float(v_row.get('AU', 0))
-                # Error leading to goal (Blunder / Papera):
-                if (voto <= 5.0 and gs_match >= 1.0) or au_match > 0:
-                    blunders += 1
-                    
-        # Total PSxG: scale to appearances
-        team_matches = float(len(hist)) if hist else pres
-        match_denom = max(1.0, team_matches, pres)
-        psxg = round(team_tot_xga * (pres / match_denom), 2)
-        goals_prevented = round(psxg - gs, 2)
-        gp_90 = round(goals_prevented / pres, 2) if pres > 0 else 0.0
-        blunder_rate = round(blunders / pres, 2) if pres > 0 else 0.0
-        
+
+        blunders = int(blunders_by_gk.get(pname, 0))
+        blunder_rate = round(blunders / pres, 2)
+
+        # Keep authentic Opta PSxG & Goals Prevented from FotMob when available
+        if bool(r.get('FotMob_GK_Matched', False)) and float(r.get('PSxG', 0.0) or 0.0) > 0:
+            psxg = round(float(r.get('PSxG', 0.0)), 2)
+            goals_prevented = round(float(r.get('Goals_Prevented', 0.0)), 2)
+            gp_90 = round(float(r.get('Goals_Prevented_90', goals_prevented / pres)), 2)
+        else:
+            xga_pg = team_xga_map.get(squadra, 1.30)
+            psxg = round(xga_pg * pres, 2)
+            goals_prevented = round(psxg - gs, 2)
+            gp_90 = round(goals_prevented / pres, 2)
+
         psxg_list.append(psxg)
         gp_list.append(goals_prevented)
         gp90_list.append(gp_90)
         blunder_list.append(blunders)
         blunder_rate_list.append(blunder_rate)
-        
+
     df_master['PSxG'] = psxg_list
     df_master['Goals_Prevented'] = gp_list
     df_master['Goals_Prevented_90'] = gp90_list
@@ -823,17 +835,29 @@ def sync_and_build_database(stats_file=None, force_live_scrape=True, return_stat
         except Exception as e:
             print(f"Historical enrichment notice: {e}")
             
-    # 2. Enrich with real Understat metrics if available
+    # 2. Enrich with live Opta metrics from FotMob (Primary) with Understat fallback
+    fotmob_ok = False
     try:
-        from engine.understat_loader import fetch_understat_serie_a, sync_understat_metrics
-        try:
-            fetch_understat_serie_a(force_refresh=True)
-        except Exception:
-            pass
-        df_master = sync_understat_metrics(df_master)
-        print("Enriched with real Understat xG / xA metrics.")
+        from engine.fotmob_loader import sync_fotmob_metrics
+        df_fm, fm_matched = sync_fotmob_metrics(df_master, force_refresh=force_live_scrape)
+        if fm_matched >= 150:
+            df_master = df_fm
+            fotmob_ok = True
+            print(f"Enriched with live FotMob (Opta) metrics ({fm_matched} players matched).")
     except Exception as e:
-        print(f"Understat enrichment notice: {e}")
+        print(f"FotMob enrichment notice: {e}")
+
+    if not fotmob_ok:
+        try:
+            from engine.understat_loader import fetch_understat_serie_a, sync_understat_metrics
+            try:
+                fetch_understat_serie_a(force_refresh=True)
+            except Exception:
+                pass
+            df_master = sync_understat_metrics(df_master)
+            print("Fallback: Enriched with cached Understat xG / xA metrics.")
+        except Exception as e:
+            print(f"Understat fallback notice: {e}")
 
     # 3. Enrich with real match sufficiency metrics (P(Voto >= 6.0)) from voti_reali.csv
     try:

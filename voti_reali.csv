@@ -2605,6 +2605,19 @@ Giornata,Squadra,Giocatore,Ruolo,Voto,FantaVoto,GolSubiti
 9,Venezia,Sohm,C,5.5,5.5,0
 9,Venezia,Stankovic F.,P,6.0,4.0,2
 9,Venezia,Yeboah J.,A,5.5,5.5,0
+10,Atalanta,Bernasconi,,5.0,5.0,0
+10,Atalanta,Carnesecchi,,5.5,2.5,3
+10,Atalanta,De Ketelaere,,5.5,5.5,0
+10,Atalanta,Ederson D.S.,,5.0,5.0,0
+10,Atalanta,Elmas,,5.5,5.5,0
+10,Atalanta,Krstovic,,5.0,5.0,0
+10,Atalanta,Obric,,5.0,5.0,0
+10,Atalanta,Pasalic,,5.0,5.0,0
+10,Atalanta,Rowe,,5.0,5.0,0
+10,Atalanta,Scalvini,,5.0,5.0,0
+10,Atalanta,Sulemana K.,,5.5,5.5,0
+10,Atalanta,Zalewski,,5.5,5.5,0
+10,Atalanta,Zappacosta,,4.5,2.5,2
 10,Bologna,Bernardeschi,C,6.5,9.5,0
 10,Bologna,Cambiaghi,C,6.5,6.5,0
 10,Bologna,Casale,D,6.5,6.5,0
@@ -2648,6 +2661,22 @@ Giornata,Squadra,Giocatore,Ruolo,Voto,FantaVoto,GolSubiti
 10,Como,Perrone,C,6.0,6.0,0
 10,Como,Ramon,D,6.5,6.5,0
 10,Como,Ricci S.,C,6.0,6.0,0
+10,Fiorentina,Beto,,6.0,6.0,0
+10,Fiorentina,Brescianini,,6.0,7.0,0
+10,Fiorentina,De Gea,,5.0,3.0,2
+10,Fiorentina,Dragusin,,5.0,4.5,0
+10,Fiorentina,Fagioli,,5.5,5.5,0
+10,Fiorentina,Gnonto,,6.0,5.5,0
+10,Fiorentina,Goncalves P.,,7.0,8.0,0
+10,Fiorentina,Jimenez A.,,5.0,5.0,0
+10,Fiorentina,Joao Mario,,6.0,6.0,0
+10,Fiorentina,Mastantuono,,7.0,10.0,0
+10,Fiorentina,Ndour,,6.5,7.5,0
+10,Fiorentina,Njie,,7.5,11.0,0
+10,Fiorentina,Oulai,,6.0,6.0,0
+10,Fiorentina,Pellegrino M.,,7.0,10.0,0
+10,Fiorentina,Valdepenas,,6.5,9.5,0
+10,Fiorentina,Viery,,6.0,6.0,0
 10,Frosinone,Amey,D,6.5,7.5,0
 10,Frosinone,Birligea,A,6.5,6.5,0
 10,Frosinone,Bracaglia,D,6.5,6.5,0
@@ -2777,6 +2806,21 @@ Giornata,Squadra,Giocatore,Ruolo,Voto,FantaVoto,GolSubiti
 10,Napoli,Rrahmani,D,6.0,6.0,0
 10,Napoli,Vergara,C,5.5,5.5,0
 10,Napoli,Zambo Anguissa,C,5.5,5.5,0
+10,Parma,Britschgi,,6.0,6.0,0
+10,Parma,Daffara,,7.0,7.0,0
+10,Parma,Delprato,,6.5,6.5,0
+10,Parma,Drobnic,,6.0,6.0,0
+10,Parma,Elphege,,6.0,6.0,0
+10,Parma,Fabbian,,7.5,11.5,0
+10,Parma,Frigan,,6.0,6.0,0
+10,Parma,Keita M.,,6.5,6.5,0
+10,Parma,Lontani,,7.0,10.0,0
+10,Parma,Ndiaye,,6.5,6.5,0
+10,Parma,Ordonez C.,,6.0,6.0,0
+10,Parma,Sierro,,7.0,8.0,0
+10,Parma,Tourè E.,,6.5,6.5,0
+10,Parma,Troilo,,7.0,7.0,0
+10,Parma,Valeri,,6.5,6.5,0
 10,Roma,Castro S.,A,6.5,7.5,0
 10,Roma,Cristante,C,7.5,11.0,0
 10,Roma,De Roon,C,6.5,6.5,0
@@ -2790,6 +2834,21 @@ Giornata,Squadra,Giocatore,Ruolo,Voto,FantaVoto,GolSubiti
 10,Roma,Pisilli,C,6.0,6.0,0
 10,Roma,Soulè,,7.5,9.5,0
 10,Roma,Wesley,D,6.5,7.5,0
+10,Sassuolo,Adzic,,5.0,5.0,0
+10,Sassuolo,Bakola,,6.0,6.0,0
+10,Sassuolo,Berardi,,5.5,5.5,0
+10,Sassuolo,Bowie,,5.5,5.5,0
+10,Sassuolo,Candè,,5.5,5.5,0
+10,Sassuolo,Cinquegrano,,5.5,5.5,0
+10,Sassuolo,Doig,,6.0,6.0,0
+10,Sassuolo,Esposito Se.,,6.5,7.5,0
+10,Sassuolo,Idzes,,5.5,5.5,0
+10,Sassuolo,Laurientè,,8.0,14.0,0
+10,Sassuolo,Matic,,6.5,7.5,0
+10,Sassuolo,Obrador,,5.5,5.5,0
+10,Sassuolo,Sulemana I.,,6.0,5.5,0
+10,Sassuolo,Turati,,6.0,2.0,4
+10,Sassuolo,Walukiewicz,,5.0,5.0,0
 10,Torino,Aboukhlal,C,5.5,5.0,0
 10,Torino,Adams C.,A,5.5,5.5,0
 10,Torino,Belghali,D,6.0,6.0,0

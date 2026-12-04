@@ -215,8 +215,8 @@ def run_full_sync_pipeline(force_live_scrape: bool = True, source: str = "auto",
         except Exception as e_inj:
             print(f"[SyncManager] Warning refreshing injuries/lineups: {e_inj}")
 
-        # Step 2: Database master stats, Understat, Sufficiency
-        print(f"[SyncManager] Step 2/3: Building master database with live stats and Understat...")
+        # Step 2: Database master stats, FotMob (Opta), Sufficiency, Recent Form
+        print(f"[SyncManager] Step 2/3: Building master database with live stats and FotMob (Opta)...")
         df_master, _, live_ok, live_err = sync_and_build_database(force_live_scrape=force_live_scrape, return_status=True)
 
         # Step 3: Synchronize all league rosters and user squads with master data
@@ -241,7 +241,7 @@ def run_full_sync_pipeline(force_live_scrape: bool = True, source: str = "auto",
             if roster_imported:
                 details = f"{roster_summary} ({count} calciatori Serie A sincronizzati live fino alla {max_p}ª giornata)."
             else:
-                details = f"Sincronizzati live {count} calciatori Serie A (fino alla {max_p}ª giornata) e tutte le rose di lega con Fantacalcio.it e Understat."
+                details = f"Sincronizzati live {count} calciatori Serie A (fino alla {max_p}ª giornata) e tutte le rose di lega con Fantacalcio.it e FotMob (Opta)."
             save_sync_state(status="success", details=details, source=source, roster_imported=roster_imported, roster_details=roster_summary)
             print(f"[SyncManager] Sync completed successfully! ({details})")
             return True, details

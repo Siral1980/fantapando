@@ -277,11 +277,21 @@ _TEAMS_METRICS_CACHE = {}
 def get_understat_teams_metrics(season="2026"):
     """
     Returns team-level xG and xGA per match, useful for team strength / difficulty ranking.
+    Uses live FotMob (Opta) team xG/xGA as primary source, with Understat cache as fallback.
     """
     global _TEAMS_METRICS_CACHE
     if season in _TEAMS_METRICS_CACHE:
         return _TEAMS_METRICS_CACHE[season]
-        
+
+    try:
+        from engine.fotmob_loader import get_fotmob_teams_metrics
+        fm_metrics = get_fotmob_teams_metrics()
+        if fm_metrics and len(fm_metrics) >= 15:
+            _TEAMS_METRICS_CACHE[season] = fm_metrics
+            return fm_metrics
+    except Exception:
+        pass
+
     data = fetch_understat_serie_a(season=season)
     dates = data.get("dates", [])
     if not dates:

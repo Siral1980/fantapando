@@ -395,7 +395,7 @@ def render_player_profile_content(player_name_or_row, df_master, calendar=None, 
         # 3 IN-DEPTH SUBTABS (Compact Layout with Large Legible Fonts)
         tab_fanta, tab_real, tab_next = st.tabs([
             " Fantacalcio",
-            " Dati Reali & Understat",
+            " Dati Reali & Opta (FotMob)",
             " Calendario 5G"
         ])
 
@@ -466,12 +466,13 @@ def render_player_profile_content(player_name_or_row, df_master, calendar=None, 
                     </div>
                     """), unsafe_allow_html=True)
                 else:
+                    tackles_90 = float(p_row.get('Tackles_90', 0.0) or 0.0)
                     st.markdown(clean_html(f"""
                     <div class="profile-card-subtab">
-                        <div>️ <b>xGChain:</b> <span style="color:#00f0ff; font-weight:800; font-size:1.15rem;">{xg_chain:.2f}</span></div>
-                        <div> <b>Precisione Passaggi:</b> <span style="color:#38bdf8; font-weight:800; font-size:1.15rem;">{pass_acc:.0f}%</span></div>
-                        <div> <b>Duelli Vinti:</b> <span style="color:#4ade80; font-weight:800; font-size:1.15rem;">{duels:.0f}%</span></div>
-                        <div>️ <b>Recuperi/90:</b> <span style="color:#cbd5e1; font-weight:800; font-size:1.15rem;">{rec_90:.1f}</span></div>
+                        <div><b>xG + xA / 90:</b> <span style="color:#00f0ff; font-weight:800; font-size:1.15rem;">{(xg_90 + xa_90):.2f}</span></div>
+                        <div><b>Precisione Passaggi:</b> <span style="color:#38bdf8; font-weight:800; font-size:1.15rem;">{pass_acc:.1f}%</span></div>
+                        <div><b>Tackles/90:</b> <span style="color:#4ade80; font-weight:800; font-size:1.15rem;">{tackles_90:.1f}</span></div>
+                        <div><b>Recuperi/90:</b> <span style="color:#cbd5e1; font-weight:800; font-size:1.15rem;">{rec_90:.1f}</span></div>
                     </div>
                     """), unsafe_allow_html=True)
 

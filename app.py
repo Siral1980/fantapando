@@ -3307,7 +3307,7 @@ with tab_impostazioni:
                     <span style="font-size: 0.8rem; background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.3); padding: 3px 8px; border-radius: 6px;">Auto-Check all'Avvio: <b>Attivo</b></span>
                 </div>
                 <div style="font-size: 0.88rem; color: #cbd5e1; margin-bottom: 8px;">
-                    Il sistema verifica all'avvio dell'app se sono trascorse più di <b>12 ore</b> dall'ultimo aggiornamento. Se necessario, scarica automaticamente i nuovi voti, le statistiche ufficiali da Fantacalcio.it, le metriche Understat (xG, xA) e il bollettino infortuni.
+                    Il sistema verifica all'avvio dell'app se sono trascorse più di <b>12 ore</b> dall'ultimo aggiornamento. Se necessario, scarica automaticamente i nuovi voti, le statistiche ufficiali da Fantacalcio.it, le metriche Opta da FotMob (xG, xA, Tiri, Parate, Goals Prevented) e il bollettino infortuni.
                 </div>
                 <div style="display: flex; gap: 20px; font-size: 0.82rem; color: #94a3b8; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px; flex-wrap: wrap;">
                     <div>Ultimo Aggiornamento: <b style="color: #f8fafc;">{current_sync.get('last_sync_datetime', 'N/D')}</b> ({sync_dt_disp})</div>
@@ -3496,13 +3496,13 @@ with tab_impostazioni:
 
             col_sync1, col_sync2 = st.columns([2, 1])
             with col_sync1:
-                if st.button("🟢 Sincronizza Tutti i Dati Live Adesso (Fantacalcio.it + Understat + Infortuni)", type="primary", width='stretch'):
+                if st.button("🟢 Sincronizza Tutti i Dati Live Adesso (Fantacalcio.it + FotMob Opta + Infortuni)", type="primary", width='stretch'):
                     st.cache_data.clear()
                     st.cache_resource.clear()
-                    with st.spinner("Sincronizzazione completa in corso da Fantacalcio.it e Understat..."):
+                    with st.spinner("Sincronizzazione completa in corso da Fantacalcio.it e FotMob (Opta)..."):
                         ok_sync, msg_sync = run_full_sync_pipeline(force_live_scrape=True, source="manual_settings")
                     if ok_sync:
-                        st.success("Database, statistiche, metriche Understat e infortuni aggiornati con successo!")
+                        st.success("Database, statistiche, metriche FotMob (Opta) e infortuni aggiornati con successo!")
                     else:
                         st.error(f"Errore durante la sincronizzazione: {msg_sync}")
                     st.rerun()
@@ -3539,15 +3539,17 @@ with tab_impostazioni:
                 st.markdown("---")
                 c_adv1, c_adv2 = st.columns(2)
                 with c_adv1:
-                    if st.button("Aggiorna Solo Understat (xG/xA)", key="sync_understat_btn", width='stretch'):
-                        with st.spinner("Aggiornamento metriche Understat in corso..."):
-                            df_updated = sync_understat_metrics(df_master)
-                            from engine.data_loader import compute_sufficiency_metrics
+                    if st.button("Aggiorna Solo FotMob Opta (xG/xA/Portieri)", key="sync_understat_btn", width='stretch'):
+                        with st.spinner("Aggiornamento metriche Opta da FotMob in corso..."):
+                            from engine.fotmob_loader import sync_fotmob_metrics
+                            from engine.data_loader import compute_sufficiency_metrics, compute_goalkeeper_advanced_metrics
+                            df_updated, _ = sync_fotmob_metrics(df_master, force_refresh=True)
                             df_updated = compute_sufficiency_metrics(df_updated)
+                            df_updated = compute_goalkeeper_advanced_metrics(df_updated)
                             master_csv = os.path.join(APP_DIR, "data", "players_master.csv")
                             df_updated.to_csv(master_csv, index=False)
                             st.cache_data.clear()
-                        st.success("Dati Understat aggiornati!")
+                        st.success("Dati FotMob (Opta) aggiornati!")
                         st.rerun()
                 with c_adv2:
                     if st.button("Aggiorna Solo Infortuni Live", key="btn_sync_injuries_sidebar", width='stretch'):

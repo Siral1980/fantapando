@@ -99,7 +99,17 @@ def compute_current_standings(refresh=False):
     if _STANDINGS_CACHE is not None and not refresh:
         return _STANDINGS_CACHE
 
-    # 1. Prefer live Understat data if available (covers all matchdays through 9+)
+    # 0. Primary source: live FotMob (Opta) Serie A standings (updated to latest matchday)
+    try:
+        from engine.fotmob_loader import get_fotmob_standings_df
+        df_fm_stand = get_fotmob_standings_df(force_refresh=refresh)
+        if df_fm_stand is not None and len(df_fm_stand) >= 18:
+            _STANDINGS_CACHE = df_fm_stand
+            return df_fm_stand
+    except Exception as e_fm:
+        print(f"FotMob standings calculation notice: {e_fm}")
+
+    # 1. Fallback: cached Understat data if available
     if os.path.exists(UNDERSTAT_FILE):
         try:
             with open(UNDERSTAT_FILE, 'r', encoding='utf-8') as f_u:
