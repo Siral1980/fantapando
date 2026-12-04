@@ -114,19 +114,26 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
     is_dfactor_role = any(r in ruolo_mantra for r in ['Por', 'Dd', 'Ds', 'Dc', 'B', 'E', 'M']) or is_por
 
     # 0. Titolarità & Probabilità di Andare a Voto (P_Voto)
-    min_per_app = (minuti_reali / raw_presenze) if raw_presenze > 0 else 0.0
-    pct_min_tot = min(100.0, (minuti_reali / (tot_giornate * 90.0)) * 100.0) if tot_giornate > 0 else 0.0
-    
+    # Prefer Understat-aligned Min_Per_Pres so Understat lag never artificially shrinks min_per_app
+    explicit_mpp = float(player_row.get('Min_Per_Pres', 0.0) or 0.0)
+    if explicit_mpp > 0.0:
+        min_per_app = min(90.0, explicit_mpp)
+    else:
+        min_per_app = min(90.0, (minuti_reali / raw_presenze)) if raw_presenze > 0 else 0.0
+    effective_minutes = min_per_app * raw_presenze if raw_presenze > 0 else minuti_reali
+    pct_min_tot = min(100.0, (effective_minutes / (tot_giornate * 90.0)) * 100.0) if tot_giornate > 0 else 0.0
+
     if raw_presenze <= 0:
         p_voto = 0.05
         status_titolarita = "🔴 RISERVA"
     else:
-        # Realistic blend between attendance rate and actual minutes played per game:
-        # A sub entering at minute 75 is NOT a full starter and faces high S.V. / low-rating risk.
-        density = min(1.0, min_per_app / 70.0)
+        # Separate P(gets a vote) from minute volume (f_vol handles output scaling without double-penalizing):
+        # Historical vote frequency is driven primarily by attendance rate (Presenze / Tot_Giornate),
+        # with an S.V. discount only for very late cameo subs (< 28 min/app).
         att_frac = min(1.0, raw_presenze / tot_giornate)
+        sv_cameo_factor = min(1.0, max(0.55, min_per_app / 28.0)) if min_per_app > 0 else 0.85
         p_voto = float(np.clip(
-            0.05 + 0.35 * att_frac + 0.60 * (att_frac * density),
+            0.06 + 0.90 * (att_frac * sv_cameo_factor),
             0.05,
             0.98
         ))
@@ -153,11 +160,21 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
 
     if prob_info:
         live_p = float(prob_info.get('Live_P_Voto', p_voto))
+        p_start_live = float(prob_info.get('P_Start', prob_info.get('Fanta_Pct', 50) / 100.0))
         tier_code = prob_info.get('Tier_Code', '')
         if tier_code == 'OUT':
             p_voto = live_p
         elif tier_code == 'TITOLARE_CERTO':
             p_voto = max(live_p, 0.80 * live_p + 0.20 * p_voto)
+        elif tier_code == 'BALLOTTAGGIO':
+            if is_por:
+                # Goalkeepers in a ballot almost never get subbed on from the bench -> P(vote) ~= P(start)
+                p_voto = float(np.clip(0.80 * p_start_live + 0.20 * p_voto, 0.10, 0.96))
+            else:
+                # Outfield ballot contenders get a vote either by starting or entering via 5-sub rule
+                p_voto = float(np.clip(0.70 * live_p + 0.30 * p_voto, 0.55, 0.96))
+        elif is_por and tier_code in ('SUBENTRANTE', 'RISERVA'):
+            p_voto = float(np.clip(min(0.10, p_start_live), 0.02, 0.15))
         else:
             p_voto = float(np.clip(0.75 * live_p + 0.25 * p_voto, 0.02, 0.98))
         status_titolarita = prob_info.get('Status_Badge', status_titolarita)

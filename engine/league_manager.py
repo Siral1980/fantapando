@@ -2513,6 +2513,8 @@ def get_team_roster_df(team_name, league_data_or_master=None, df_master=None, le
             'FuoriSerieA': is_out,
             'Presenze': m_info.get('Presenze', p.get('Presenze', 0)),
             'Minuti_Reali': m_info.get('Minuti_Reali', 0),
+            'Min_Per_Pres': m_info.get('Min_Per_Pres', 0.0),
+            'Understat_Games': m_info.get('Understat_Games', 0),
             'MV_Stagione': m_info.get('MV_Stagione', p.get('MV_Stagione', 0.0)),
             'Pct_Sufficienza': m_info.get('Pct_Sufficienza', 0.0),
             'FM_Stagione': m_info.get('FM_Stagione', p.get('FM_Stagione', 0.0)),

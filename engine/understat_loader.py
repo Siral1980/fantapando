@@ -204,40 +204,57 @@ def sync_understat_metrics(df_master, season="2026"):
         
         if p_name in matched_data:
             u_row = matched_data[p_name]
-            
+
+            u_games = max(1.0, float(u_row.get('games', 0) or 0))
             real_time = float(u_row['time'])
-            real_xg = round(float(u_row['xG']), 2)
-            real_xa = round(float(u_row['xA']), 2)
-            real_npxg = round(float(u_row['npxG']), 2)
+            real_xg = float(u_row['xG'])
+            real_xa = float(u_row['xA'])
+            real_npxg = float(u_row['npxG'])
             real_shots = float(u_row['shots'])
             real_kp = float(u_row['key_passes'])
-            real_xg_chain = round(float(u_row['xGChain']), 2)
-            real_xg_buildup = round(float(u_row['xGBuildup']), 2)
-            
+            real_xg_chain = float(u_row['xGChain'])
+            real_xg_buildup = float(u_row['xGBuildup'])
+
+            # True minutes per appearance strictly from Understat's own game count
+            true_min_per_pres = min(90.0, real_time / u_games) if real_time > 0 else 0.0
+
+            # If Fantacalcio Presenze is ahead of Understat cache (e.g., G13 vs G9),
+            # project cumulative totals (Minuti_Reali, xG_Tot, xA_Tot) proportionally
+            # so Min_Per_App and Delta_xG/Delta_xA stay apples-to-apples on the same game count.
+            fanta_pres = float(r_dict.get('Presenze', 0) or 0)
+            lag_scale = (fanta_pres / u_games) if (fanta_pres > u_games and u_games >= 1.0) else 1.0
+            lag_scale = min(2.0, max(1.0, lag_scale))
+
             p90 = max(0.5, real_time / 90.0) if real_time > 0 else 1.0
-            
-            r_dict['xG_Tot'] = real_xg
+            aligned_xg = round(real_xg * lag_scale, 2)
+            aligned_xa = round(real_xa * lag_scale, 2)
+            aligned_time = int(round(real_time * lag_scale))
+
+            r_dict['xG_Tot'] = aligned_xg
             r_dict['xG_90'] = round(real_xg / p90, 2)
             r_dict['npxG_90'] = round(real_npxg / p90, 2)
-            r_dict['xA_Tot'] = real_xa
+            r_dict['xA_Tot'] = aligned_xa
             r_dict['xA_90'] = round(real_xa / p90, 2)
             r_dict['Tiri_90'] = round(real_shots / p90, 1)
             r_dict['Key_Passes_90'] = round(real_kp / p90, 1)
-            r_dict['xGChain'] = real_xg_chain
-            r_dict['xGBuildup'] = real_xg_buildup
-            r_dict['Minuti_Reali'] = int(real_time)
+            r_dict['xGChain'] = round(real_xg_chain * lag_scale, 2)
+            r_dict['xGBuildup'] = round(real_xg_buildup * lag_scale, 2)
+            r_dict['Minuti_Reali'] = aligned_time
+            r_dict['Understat_Minutes'] = int(real_time)
+            r_dict['Understat_Games'] = int(u_games)
+            r_dict['Min_Per_Pres'] = round(true_min_per_pres, 1)
             r_dict['Understat_Matched'] = True
-            
-            # Recalculate Delta based on Fantacalcio actual goals & assists
+
+            # Recalculate Delta based on Fantacalcio actual goals & assists vs aligned xG/xA
             gf = float(r_dict.get('GF', 0.0))
             ass = float(r_dict.get('ASS', 0.0))
-            delta_xg = round(gf - real_xg, 2)
-            delta_xa = round(ass - real_xa, 2)
+            delta_xg = round(gf - aligned_xg, 2)
+            delta_xa = round(ass - aligned_xa, 2)
             r_dict['Delta_xG'] = delta_xg
             r_dict['Delta_xA'] = delta_xa
-            
+
             # Dynamic signal based on real underlying metrics
-            if delta_xg <= -0.75 or (real_xg >= 1.5 and gf == 0):
+            if delta_xg <= -0.75 or (aligned_xg >= 1.5 and gf == 0):
                 r_dict['Signal'] = "BUY-LOW (Sottoperforma xG)"
             elif delta_xg >= 1.40:
                 r_dict['Signal'] = "SELL-HIGH (Sovraperforma xG)"

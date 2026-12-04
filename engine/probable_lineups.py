@@ -658,40 +658,50 @@ def build_consensus_probable_lineups():
             consensus_ratio = start_cnt / max(1, total_sources)
             f_prob = f_pct / 100.0
 
+            p_start_est = f_prob
             if f_slot == 'SQUALIFICATO':
                 live_p_voto = 0.01
+                p_start_est = 0.0
                 status_badge = "🔴 SQUALIFICATO (0%)"
                 tier_code = "OUT"
             elif f_slot == 'INFORTUNATO':
                 live_p_voto = 0.01
+                p_start_est = 0.0
                 status_badge = "🔴 INFORTUNATO (0%)"
                 tier_code = "OUT"
             elif f_slot == 'IN_DUBBIO':
-                live_p_voto = 0.25
+                live_p_voto = 0.28
+                p_start_est = 0.15
                 status_badge = f"🟠 IN DUBBIO ({start_cnt}/{total_sources} • ~{f_pct}%)"
                 tier_code = "IN_DUBBIO"
             elif f_slot == 'NON_IN_LISTA' and start_cnt == 0:
                 live_p_voto = 0.02
+                p_start_est = 0.0
                 status_badge = f"🔴 OUT / TRIBUNA (0/{total_sources})"
                 tier_code = "OUT"
             elif start_cnt == total_sources and f_pct >= 70 and not ballottaggio_by_player.get(pname) and pname not in f_dubbio:
                 # Unanimous starter across all active sources and high % on Fantacalcio.it
-                live_p_voto = min(0.98, max(0.84, 0.55 * f_prob + 0.43 * consensus_ratio))
+                p_start_est = min(0.98, max(0.82, 0.65 * f_prob + 0.33 * consensus_ratio))
+                live_p_voto = min(0.98, max(0.88, 0.55 * f_prob + 0.43 * consensus_ratio))
                 status_badge = f"🟢 TITOLARE ({start_cnt}/{total_sources} • {f_pct}%)"
                 tier_code = "TITOLARE_CERTO"
             elif start_cnt > 0:
-                # In starting 11 on at least 1 source, or in a ballottaggio
-                live_p_voto = min(0.90, max(0.55, 0.65 * f_prob + 0.30 * consensus_ratio))
+                # In starting 11 on at least 1 source, or in a ballottaggio.
+                # Distinguish P(starts from min 1) vs P(gets a vote including 5-sub appearance from bench).
+                p_start_est = min(0.92, max(0.35, 0.65 * f_prob + 0.25 * consensus_ratio))
+                p_sub_if_bench = 0.52 + 0.22 * consensus_ratio
+                live_p_voto = min(0.93, max(0.68, p_start_est * 0.98 + (1.0 - p_start_est) * p_sub_if_bench))
                 status_badge = f"🟡 BALLOTTAGGIO ({start_cnt}/{total_sources} • {f_pct}%)"
                 tier_code = "BALLOTTAGGIO"
             else:
                 # On bench on all sources (0/total_sources)
+                p_start_est = 0.05
                 if f_pct >= 30:
-                    live_p_voto = min(0.68, max(0.25, f_prob * 0.90))
+                    live_p_voto = min(0.72, max(0.32, 0.12 + f_prob * 0.95))
                     status_badge = f"🟠 PANCHINA ({start_cnt}/{total_sources} • Sub. {f_pct}%)"
                     tier_code = "SUBENTRANTE"
                 else:
-                    live_p_voto = max(0.03, f_prob * 0.75)
+                    live_p_voto = max(0.04, f_prob * 0.80)
                     status_badge = f"⚪ RISERVA ({start_cnt}/{total_sources} • {f_pct}%)"
                     tier_code = "RISERVA"
 
@@ -709,6 +719,7 @@ def build_consensus_probable_lineups():
                 'Ballottaggio': bal_str,
                 'Dettaglio_Indisponibile': dettaglio_indisp,
                 'Is_Diffidato': pname in f_diff,
+                'P_Start': round(float(p_start_est), 3),
                 'Live_P_Voto': round(float(live_p_voto), 3),
                 'Status_Badge': status_badge,
                 'Tier_Code': tier_code,
