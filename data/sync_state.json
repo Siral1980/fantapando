@@ -1,9 +1,9 @@
 {
-  "last_sync_timestamp": 1796398630.5154889,
-  "last_sync_datetime": "04/12/2026 16:37:10",
+  "last_sync_timestamp": 1796402008.8018095,
+  "last_sync_datetime": "04/12/2026 17:33:28",
   "status": "success",
   "details": "Rose aggiornate con successo dall'export 'Fantacalcio.it API Live'. Sincronizzati tutti i dati ufficiali. (607 calciatori Serie A sincronizzati live fino alla 13ª giornata).",
-  "source": "fotmob_opta_migration",
+  "source": "bugfix_audit_verification",
   "roster_imported": true,
   "roster_details": "Rose aggiornate con successo dall'export 'Fantacalcio.it API Live'. Sincronizzati tutti i dati ufficiali.",
   "interval_hours": 12.0

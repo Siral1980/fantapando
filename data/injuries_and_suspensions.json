@@ -7,19 +7,19 @@
       "Stato": "Infortunato",
       "Dettaglio": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla metà di dicembre."
     },
-    "Carnesecchi": {
-      "Giocatore": "Carnesecchi",
-      "NomeOriginale": "Carnesecchi",
-      "Squadra": "Atalanta",
-      "Stato": "Infortunato",
-      "Dettaglio": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
-    },
     "Raspadori": {
       "Giocatore": "Raspadori",
       "NomeOriginale": "Raspadori",
       "Squadra": "Atalanta",
       "Stato": "Infortunato",
       "Dettaglio": "l'attaccante fuori a fine novembre contro il Lecce per una elongazione al bicipite femorale destro e punta a tornare convocabile dalla seconda metà di dicembre."
+    },
+    "Carnesecchi": {
+      "Giocatore": "Carnesecchi",
+      "NomeOriginale": "Carnesecchi",
+      "Squadra": "Atalanta",
+      "Stato": "Infortunato",
+      "Dettaglio": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
     },
     "Happonen": {
       "Giocatore": "Happonen",
@@ -49,19 +49,12 @@
       "Stato": "Infortunato",
       "Dettaglio": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Venezia, Udinese, Parma, Milan e Monza, forfait anche per venerdì contro la Roma. Da valutare rientro tra i convocati in vista della 15a giornata."
     },
-    "Kofler": {
-      "Giocatore": "Kofler",
-      "NomeOriginale": "Kofler",
+    "Felici": {
+      "Giocatore": "Felici",
+      "NomeOriginale": "Felici",
       "Squadra": "Cagliari",
       "Stato": "Infortunato",
-      "Dettaglio": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro. Assente di certo lunedì a Firenze, da valutare in vista della 15a giornata di campionato."
-    },
-    "Mina": {
-      "Giocatore": "Mina",
-      "NomeOriginale": "Mina",
-      "Squadra": "Cagliari",
-      "Stato": "Infortunato",
-      "Dettaglio": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale, rientro dalla seconda metà di dicembre."
+      "Dettaglio": "il centrocampista KO il 7 settembre contro il Lecce in casa vittima della rottura del legamento crociato anteriore. Verrà operato e costretto a un lungo stop (ipotizziamo un rientro da marzo)."
     },
     "Liteta": {
       "Giocatore": "Liteta",
@@ -70,12 +63,19 @@
       "Stato": "Infortunato",
       "Dettaglio": "il centrocampista frenato da noie fisiche, da valutare in vista di lunedì nella 14a di campionato contro la Fiorentina."
     },
-    "Felici": {
-      "Giocatore": "Felici",
-      "NomeOriginale": "Felici",
+    "Mina": {
+      "Giocatore": "Mina",
+      "NomeOriginale": "Mina",
       "Squadra": "Cagliari",
       "Stato": "Infortunato",
-      "Dettaglio": "il centrocampista KO il 7 settembre contro il Lecce in casa vittima della rottura del legamento crociato anteriore. Verrà operato e costretto a un lungo stop (ipotizziamo un rientro da marzo)."
+      "Dettaglio": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale, rientro dalla seconda metà di dicembre."
+    },
+    "Kofler": {
+      "Giocatore": "Kofler",
+      "NomeOriginale": "Kofler",
+      "Squadra": "Cagliari",
+      "Stato": "Infortunato",
+      "Dettaglio": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro. Assente di certo lunedì a Firenze, da valutare in vista della 15a giornata di campionato."
     },
     "Deiola": {
       "Giocatore": "Deiola",
@@ -89,7 +89,7 @@
       "NomeOriginale": "Milla",
       "Squadra": "Como",
       "Stato": "Infortunato",
-      "Dettaglio": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba che andrà valutato. Assente di certo sabato a Monza."
+      "Dettaglio": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba e assente di certo sabato a Monza. Da valutare in vista della 15a di campionato."
     },
     "Rodriguez Je.": {
       "Giocatore": "Rodriguez Je.",
@@ -112,13 +112,6 @@
       "Stato": "Infortunato",
       "Dettaglio": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare."
     },
-    "Pongracic": {
-      "Giocatore": "Pongracic",
-      "NomeOriginale": "Pongracic",
-      "Squadra": "Fiorentina",
-      "Stato": "Infortunato",
-      "Dettaglio": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla prima metà di dicembre."
-    },
     "Viery": {
       "Giocatore": "Viery",
       "NomeOriginale": "Viery",
@@ -132,6 +125,13 @@
       "Squadra": "Fiorentina",
       "Stato": "Infortunato",
       "Dettaglio": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dalla seconda metà di dicembre."
+    },
+    "Pongracic": {
+      "Giocatore": "Pongracic",
+      "NomeOriginale": "Pongracic",
+      "Squadra": "Fiorentina",
+      "Stato": "Infortunato",
+      "Dettaglio": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla prima metà di dicembre."
     },
     "Kvernadze": {
       "Giocatore": "Kvernadze",
@@ -161,6 +161,13 @@
       "Stato": "Infortunato",
       "Dettaglio": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro. Operato il 3 dicembre a Lione, il suo campionato si è chiuso anzitempo."
     },
+    "Calhanoglu": {
+      "Giocatore": "Calhanoglu",
+      "NomeOriginale": "Calhanoglu",
+      "Squadra": "Inter",
+      "Stato": "Infortunato",
+      "Dettaglio": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
+    },
     "Bastoni": {
       "Giocatore": "Bastoni",
       "NomeOriginale": "Bastoni",
@@ -175,13 +182,6 @@
       "Stato": "Infortunato",
       "Dettaglio": "il difensore non verrà rischiato sabato a Frosinone per un fastidio alla caviglia. Da valutare il pieno recupero in vista della 15a giornata."
     },
-    "Calhanoglu": {
-      "Giocatore": "Calhanoglu",
-      "NomeOriginale": "Calhanoglu",
-      "Squadra": "Inter",
-      "Stato": "Infortunato",
-      "Dettaglio": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
-    },
     "Carlos Augusto": {
       "Giocatore": "Carlos Augusto",
       "NomeOriginale": "Carlos Augusto",
@@ -189,19 +189,12 @@
       "Stato": "Diffidato",
       "Dettaglio": "In diffida"
     },
-    "Grabara": {
-      "Giocatore": "Grabara",
-      "NomeOriginale": "Grabara",
+    "Cabal": {
+      "Giocatore": "Cabal",
+      "NomeOriginale": "Cabal",
       "Squadra": "Juventus",
       "Stato": "Infortunato",
-      "Dettaglio": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
-    },
-    "Thuram K.": {
-      "Giocatore": "Thuram K.",
-      "NomeOriginale": "Thuram K.",
-      "Squadra": "Juventus",
-      "Stato": "Infortunato",
-      "Dettaglio": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio."
+      "Dettaglio": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Assente in campionato domenica contro l'Udinese, verrà operato nei prossimi giorni e verranno poi valutati i tempi di recupero."
     },
     "Locatelli": {
       "Giocatore": "Locatelli",
@@ -210,12 +203,26 @@
       "Stato": "Infortunato",
       "Dettaglio": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
     },
+    "Thuram K.": {
+      "Giocatore": "Thuram K.",
+      "NomeOriginale": "Thuram K.",
+      "Squadra": "Juventus",
+      "Stato": "Infortunato",
+      "Dettaglio": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio."
+    },
     "Yildiz": {
       "Giocatore": "Yildiz",
       "NomeOriginale": "Yildiz",
       "Squadra": "Juventus",
       "Stato": "Infortunato",
       "Dettaglio": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro, sta ora riprendendo il lavoro sul campo d'allenamento. Rientro possibile tra i convocati dalla seconda metà di dicembre."
+    },
+    "Grabara": {
+      "Giocatore": "Grabara",
+      "NomeOriginale": "Grabara",
+      "Squadra": "Juventus",
+      "Stato": "Infortunato",
+      "Dettaglio": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
     },
     "Kolo Muani": {
       "Giocatore": "Kolo Muani",
@@ -231,13 +238,6 @@
       "Stato": "Diffidato",
       "Dettaglio": "In diffida"
     },
-    "Tavares N.": {
-      "Giocatore": "Tavares N.",
-      "NomeOriginale": "Tavares N.",
-      "Squadra": "Lazio",
-      "Stato": "Infortunato",
-      "Dettaglio": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla prima metà di dicembre, sta provando a recuperare in extremis per domenica contro l’Atalanta."
-    },
     "Marusic": {
       "Giocatore": "Marusic",
       "NomeOriginale": "Marusic",
@@ -251,6 +251,20 @@
       "Squadra": "Lazio",
       "Stato": "Infortunato",
       "Dettaglio": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
+    },
+    "Tavares N.": {
+      "Giocatore": "Tavares N.",
+      "NomeOriginale": "Tavares N.",
+      "Squadra": "Lazio",
+      "Stato": "Infortunato",
+      "Dettaglio": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla prima metà di dicembre, sta provando a recuperare in extremis per domenica contro l’Atalanta."
+    },
+    "Gandelman": {
+      "Giocatore": "Gandelman",
+      "NomeOriginale": "Gandelman",
+      "Squadra": "Lecce",
+      "Stato": "Infortunato",
+      "Dettaglio": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli. Da valutare in vista della 15a giornata di campionato."
     },
     "Ilic": {
       "Giocatore": "Ilic",
@@ -266,19 +280,19 @@
       "Stato": "Infortunato",
       "Dettaglio": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio."
     },
-    "Gandelman": {
-      "Giocatore": "Gandelman",
-      "NomeOriginale": "Gandelman",
-      "Squadra": "Lecce",
-      "Stato": "Infortunato",
-      "Dettaglio": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli. Da valutare in vista della 15a giornata di campionato."
-    },
     "Kaba": {
       "Giocatore": "Kaba",
       "NomeOriginale": "Kaba",
       "Squadra": "Lecce",
       "Stato": "Infortunato",
       "Dettaglio": "il centrocampista ai box per una lesione di primo grado al bicipite femorale della coscia destra, recuperabile dalla fine di dicembre."
+    },
+    "Tiago Gabriel": {
+      "Giocatore": "Tiago Gabriel",
+      "NomeOriginale": "Tiago Gabriel",
+      "Squadra": "Lecce",
+      "Stato": "Infortunato",
+      "Dettaglio": "il difensore non al meglio per noie fisiche e non figura tra i convocati per sabato sera al Maradona di Napoli. Da valutare in vista della 15a di campionato."
     },
     "Veiga D.": {
       "Giocatore": "Veiga D.",
@@ -301,26 +315,12 @@
       "Stato": "Diffidato",
       "Dettaglio": "In diffida"
     },
-    "Saelemaekers": {
-      "Giocatore": "Saelemaekers",
-      "NomeOriginale": "Saelemaekers",
+    "Terracciano": {
+      "Giocatore": "Terracciano",
+      "NomeOriginale": "Terracciano",
       "Squadra": "Milan",
       "Stato": "Infortunato",
-      "Dettaglio": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
-    },
-    "Chukwueze": {
-      "Giocatore": "Chukwueze",
-      "NomeOriginale": "Chukwueze",
-      "Squadra": "Milan",
-      "Stato": "Infortunato",
-      "Dettaglio": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
-    },
-    "Loftus-Cheek": {
-      "Giocatore": "Loftus-Cheek",
-      "NomeOriginale": "Loftus-Cheek",
-      "Squadra": "Milan",
-      "Stato": "Infortunato",
-      "Dettaglio": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dall'inizio di dicembre, punta a tornare convocabile già per domenica in casa contro il Parma."
+      "Dettaglio": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma. Condizioni da valutare nei prossimi allenamenti."
     },
     "Gabbia": {
       "Giocatore": "Gabbia",
@@ -329,12 +329,26 @@
       "Stato": "Infortunato",
       "Dettaglio": "il difensore KO l'11 ottobre contro il Sassuolo vittima di una lesione del flessore della coscia sinistra con parziale interessamento tendineo. Lo stop sarà lungo, anche con la terapia conservativa. Ipotesi rientro in campo da fine febbraio."
     },
-    "Terracciano": {
-      "Giocatore": "Terracciano",
-      "NomeOriginale": "Terracciano",
+    "Saelemaekers": {
+      "Giocatore": "Saelemaekers",
+      "NomeOriginale": "Saelemaekers",
       "Squadra": "Milan",
       "Stato": "Infortunato",
-      "Dettaglio": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma. Condizioni da valutare nei prossimi allenamenti."
+      "Dettaglio": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
+    },
+    "Loftus-Cheek": {
+      "Giocatore": "Loftus-Cheek",
+      "NomeOriginale": "Loftus-Cheek",
+      "Squadra": "Milan",
+      "Stato": "Infortunato",
+      "Dettaglio": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dall'inizio di dicembre, punta a tornare convocabile già per domenica in casa contro il Parma."
+    },
+    "Chukwueze": {
+      "Giocatore": "Chukwueze",
+      "NomeOriginale": "Chukwueze",
+      "Squadra": "Milan",
+      "Stato": "Infortunato",
+      "Dettaglio": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
     },
     "Ngonge": {
       "Giocatore": "Ngonge",
@@ -343,12 +357,26 @@
       "Stato": "Infortunato",
       "Dettaglio": "L'attaccante out anche per sabato contro il Como per noie fisiche. Da valutare in vista del prossimo turno di campionato."
     },
-    "Meret": {
-      "Giocatore": "Meret",
-      "NomeOriginale": "Meret",
+    "Santos A.": {
+      "Giocatore": "Santos A.",
+      "NomeOriginale": "Santos A.",
       "Squadra": "Napoli",
       "Stato": "Infortunato",
-      "Dettaglio": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da gennaio."
+      "Dettaglio": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro. Recuperabile dalla prima metà di dicembre."
+    },
+    "De Bruyne": {
+      "Giocatore": "De Bruyne",
+      "NomeOriginale": "De Bruyne",
+      "Squadra": "Napoli",
+      "Stato": "Infortunato",
+      "Dettaglio": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e fuori contro Sassuolo e Lecce. Da valutare in vista della 15a giornata di campionato."
+    },
+    "Vergara": {
+      "Giocatore": "Vergara",
+      "NomeOriginale": "Vergara",
+      "Squadra": "Napoli",
+      "Stato": "Infortunato",
+      "Dettaglio": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
     },
     "Buongiorno": {
       "Giocatore": "Buongiorno",
@@ -364,33 +392,12 @@
       "Stato": "Infortunato",
       "Dettaglio": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla seconda metà di dicembre."
     },
-    "Vergara": {
-      "Giocatore": "Vergara",
-      "NomeOriginale": "Vergara",
+    "Meret": {
+      "Giocatore": "Meret",
+      "NomeOriginale": "Meret",
       "Squadra": "Napoli",
       "Stato": "Infortunato",
-      "Dettaglio": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
-    },
-    "De Bruyne": {
-      "Giocatore": "De Bruyne",
-      "NomeOriginale": "De Bruyne",
-      "Squadra": "Napoli",
-      "Stato": "Infortunato",
-      "Dettaglio": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e fuori contro Sassuolo e Lecce. Da valutare in vista della 15a giornata di campionato."
-    },
-    "Santos A.": {
-      "Giocatore": "Santos A.",
-      "NomeOriginale": "Santos A.",
-      "Squadra": "Napoli",
-      "Stato": "Infortunato",
-      "Dettaglio": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro. Recuperabile dalla prima metà di dicembre."
-    },
-    "Drobnic": {
-      "Giocatore": "Drobnic",
-      "NomeOriginale": "Drobnic",
-      "Squadra": "Parma",
-      "Stato": "Infortunato",
-      "Dettaglio": "Il difensore in lento recupero da un problema al piede e rimane da valutare in vista della 15a giornata di campionato."
+      "Dettaglio": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da gennaio."
     },
     "Britschgi": {
       "Giocatore": "Britschgi",
@@ -405,6 +412,13 @@
       "Squadra": "Parma",
       "Stato": "Infortunato",
       "Dettaglio": "l'attaccante KO il 7 novembre contro il Bologna vittima in campo di una lussazione acromion-claveare della spalla destra. Recuperabile dalla metà di dicembre."
+    },
+    "Drobnic": {
+      "Giocatore": "Drobnic",
+      "NomeOriginale": "Drobnic",
+      "Squadra": "Parma",
+      "Stato": "Infortunato",
+      "Dettaglio": "Il difensore in lento recupero da un problema al piede e rimane da valutare in vista della 15a giornata di campionato."
     },
     "Troilo": {
       "Giocatore": "Troilo",
@@ -462,13 +476,6 @@
       "Stato": "Infortunato",
       "Dettaglio": "il difensore KO l'11 ottobre contro il Milan vittima di una lesione al crociato anteriore del ginocchio sinistro. Lungo stop, ipotesi rientro in campo da aprile."
     },
-    "Ismajli": {
-      "Giocatore": "Ismajli",
-      "NomeOriginale": "Ismajli",
-      "Squadra": "Torino",
-      "Stato": "Infortunato",
-      "Dettaglio": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra, tentativo di rientro dalla seconda metà di dicembre."
-    },
     "Cacciamani": {
       "Giocatore": "Cacciamani",
       "NomeOriginale": "Cacciamani",
@@ -483,19 +490,19 @@
       "Stato": "Infortunato",
       "Dettaglio": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre. Da valutare per domenica a Genova."
     },
-    "Gueye": {
-      "Giocatore": "Gueye",
-      "NomeOriginale": "Gueye",
-      "Squadra": "Udinese",
+    "Ismajli": {
+      "Giocatore": "Ismajli",
+      "NomeOriginale": "Ismajli",
+      "Squadra": "Torino",
       "Stato": "Infortunato",
-      "Dettaglio": "L'attaccante vittima di un problema alla caviglia a fine settembre. Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio."
+      "Dettaglio": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra, tentativo di rientro dalla seconda metà di dicembre."
     },
-    "Davis K.": {
-      "Giocatore": "Davis K.",
-      "NomeOriginale": "Davis K.",
+    "Bertola": {
+      "Giocatore": "Bertola",
+      "NomeOriginale": "Bertola",
       "Squadra": "Udinese",
       "Stato": "Infortunato",
-      "Dettaglio": "l'attaccante condizionato da noie muscolari all'adduttore e, dopo aver saltato le sfide contro Bologna e Fiorentina, rischia di star fuori anche nel prossimo turno di campionato contro la Juventus. Da valutare, nel mirino la convocazione nella sfida dell'11 dicembre contro il Frosinone."
+      "Dettaglio": "Il difensore alle prese con un problema muscolare alla coscia destra dalla metà di novembre, condizioni da valutare ma sarà out nel prossimo turno di campionato."
     },
     "Piotrowski": {
       "Giocatore": "Piotrowski",
@@ -504,12 +511,19 @@
       "Stato": "Infortunato",
       "Dettaglio": "il centrocampista non al meglio per un trauma distrattivo al polpaccio sinistro e recuperabile dalla seconda metà di dicembre."
     },
-    "Bertola": {
-      "Giocatore": "Bertola",
-      "NomeOriginale": "Bertola",
+    "Davis K.": {
+      "Giocatore": "Davis K.",
+      "NomeOriginale": "Davis K.",
       "Squadra": "Udinese",
       "Stato": "Infortunato",
-      "Dettaglio": "Il difensore alle prese con un problema muscolare alla coscia destra dalla metà di novembre, condizioni da valutare ma sarà out nel prossimo turno di campionato."
+      "Dettaglio": "l'attaccante condizionato da noie muscolari all'adduttore e, dopo aver saltato le sfide contro Bologna e Fiorentina, rischia di star fuori anche nel prossimo turno di campionato contro la Juventus. Da valutare, nel mirino la convocazione nella sfida dell'11 dicembre contro il Frosinone."
+    },
+    "Gueye": {
+      "Giocatore": "Gueye",
+      "NomeOriginale": "Gueye",
+      "Squadra": "Udinese",
+      "Stato": "Infortunato",
+      "Dettaglio": "L'attaccante vittima di un problema alla caviglia a fine settembre. Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio."
     },
     "Karlstrom": {
       "Giocatore": "Karlstrom",
@@ -863,5 +877,5 @@
     }
   },
   "manual_overrides": {},
-  "last_updated": "2026-12-04 16:37:03"
+  "last_updated": "2026-12-04 17:33:20"
 }

@@ -1,6 +1,7 @@
 {
   "source": "FotMob (Opta)",
-  "fetched_at": "2026-12-04 16:37:11",
+  "fetched_at": "2026-12-04 17:33:25",
+  "max_matches_played": 13,
   "standings": [
     {
       "team_id": 8543,
@@ -1890,7 +1891,7 @@
     {
       "id": 541820,
       "player_name": "Nicolò Barella",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 964,
       "matches": 12,
       "xG": 1.2,
@@ -2078,7 +2079,7 @@
     {
       "id": 521318,
       "player_name": "Manuel Akanji",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 934,
       "matches": 12,
       "xG": 1.4,
@@ -2350,7 +2351,7 @@
     {
       "id": 805451,
       "player_name": "Alessandro Bastoni",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 910,
       "matches": 11,
       "xG": 0.8,
@@ -2431,7 +2432,7 @@
     {
       "id": 772168,
       "player_name": "Josep Martínez",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 900,
       "matches": 10,
       "xA": 0.0,
@@ -2448,7 +2449,7 @@
     {
       "id": 621562,
       "player_name": "Marcus Thuram",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 896,
       "matches": 12,
       "xG": 5.9,
@@ -3172,7 +3173,7 @@
     {
       "id": 605224,
       "player_name": "Federico Dimarco",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 804,
       "matches": 13,
       "xG": 1.6,
@@ -3298,7 +3299,7 @@
     {
       "id": 1254297,
       "player_name": "Andy Diouf",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 784,
       "matches": 11,
       "xG": 0.4,
@@ -3340,7 +3341,7 @@
     {
       "id": 940829,
       "player_name": "Carlos Augusto",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 774,
       "matches": 11,
       "xG": 1.9,
@@ -3361,7 +3362,7 @@
     {
       "id": 889535,
       "player_name": "Yann Aurel Bisseck",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 766,
       "matches": 10,
       "xG": 0.7,
@@ -3812,7 +3813,7 @@
     {
       "id": 1367618,
       "player_name": "Francesco Pio Esposito",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 687,
       "matches": 13,
       "xG": 5.6,
@@ -3999,7 +4000,7 @@
     {
       "id": 1382000,
       "player_name": "Petar Sučić",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 665,
       "matches": 12,
       "xG": 2.7,
@@ -4124,7 +4125,7 @@
     {
       "id": 362212,
       "player_name": "Piotr Zieliński",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 655,
       "matches": 11,
       "xG": 1.5,
@@ -5191,7 +5192,7 @@
     {
       "id": 304733,
       "player_name": "Hakan Çalhanoğlu",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 518,
       "matches": 10,
       "xG": 1.2,
@@ -5975,7 +5976,7 @@
     {
       "id": 690230,
       "player_name": "Lautaro Martínez",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 424,
       "matches": 7,
       "xG": 5.2,
@@ -6451,7 +6452,7 @@
     {
       "id": 73167,
       "player_name": "Henrikh Mkhitaryan",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 354,
       "matches": 7,
       "xG": 0.8,
@@ -6877,7 +6878,7 @@
     {
       "id": 611223,
       "player_name": "Benjamin Pavard",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 300,
       "matches": 5,
       "xG": 0.0,
@@ -6993,7 +6994,7 @@
     {
       "id": 894803,
       "player_name": "Djed Spence",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 291,
       "matches": 5,
       "xG": 0.1,
@@ -7207,7 +7208,7 @@
     {
       "id": 364822,
       "player_name": "Ivan Provedel",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 270,
       "matches": 3,
       "xA": 0.0,
@@ -7244,7 +7245,7 @@
     {
       "id": 933768,
       "player_name": "Curtis Jones",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 268,
       "matches": 6,
       "xG": 0.1,
@@ -7426,7 +7427,7 @@
     {
       "id": 1199383,
       "player_name": "Ange-Yoan Bonny",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 246,
       "matches": 10,
       "xG": 3.5,
@@ -7699,7 +7700,7 @@
     {
       "id": 1114635,
       "player_name": "Luis Henrique",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 216,
       "matches": 6,
       "xG": 0.2,
@@ -8402,7 +8403,7 @@
     {
       "id": 263653,
       "player_name": "John Stones",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 130,
       "matches": 4,
       "xG": 0.1,
@@ -8617,7 +8618,7 @@
     {
       "id": 1410437,
       "player_name": "Aleksandar Stanković",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 102,
       "matches": 5,
       "xG": 0.2,
@@ -9196,7 +9197,7 @@
     {
       "id": 1682320,
       "player_name": "Matteo Lavelli",
-      "team": "Internazionale",
+      "team": "Inter",
       "minutes": 12,
       "matches": 2,
       "xG": 0.2,
