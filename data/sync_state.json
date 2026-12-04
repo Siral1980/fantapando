@@ -1,10 +1,10 @@
 {
-  "last_sync_timestamp": 1793715538.7559648,
-  "last_sync_datetime": "03/11/2026 15:18:58",
+  "last_sync_timestamp": 1796398630.5154889,
+  "last_sync_datetime": "04/12/2026 16:37:10",
   "status": "success",
-  "details": "Sincronizzati 603 calciatori con statistiche ufficiali live da Fantacalcio.it (Giornata 10), Understat e voti reali.",
-  "source": "manual_verify",
-  "roster_imported": false,
-  "roster_details": "",
+  "details": "Rose aggiornate con successo dall'export 'Fantacalcio.it API Live'. Sincronizzati tutti i dati ufficiali. (607 calciatori Serie A sincronizzati live fino alla 13ª giornata).",
+  "source": "fotmob_opta_migration",
+  "roster_imported": true,
+  "roster_details": "Rose aggiornate con successo dall'export 'Fantacalcio.it API Live'. Sincronizzati tutti i dati ufficiali.",
   "interval_hours": 12.0
 }
