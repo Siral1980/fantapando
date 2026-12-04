@@ -136,12 +136,15 @@ def create_radar_figure(skill_data):
     return fig
 
 
-def render_player_profile_content(player_name_or_row, df_master, calendar=None, matchday=8, df_roster=None):
+def render_player_profile_content(player_name_or_row, df_master, calendar=None, matchday=None, df_roster=None):
     """
     Renders the full interactive Player Profile Card into Streamlit.
     Optimized to fit on PC desktop screens without scrolling, and automatically
     stacks vertically on mobile.
     """
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
     if calendar is None:
         calendar = get_or_create_calendar()
 
@@ -507,7 +510,7 @@ def render_player_profile_content(player_name_or_row, df_master, calendar=None, 
 
 
 @st.dialog(" Scheda Profilo Calciatore", width="medium")
-def show_player_profile_dialog(player_name, df_master, calendar=None, matchday=8, df_roster=None):
+def show_player_profile_dialog(player_name, df_master, calendar=None, matchday=None, df_roster=None):
     """
     Displays the player profile as an interactive modal dialog overlay.
     """

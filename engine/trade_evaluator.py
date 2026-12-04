@@ -240,7 +240,7 @@ def evaluate_trade(
     give_names, 
     receive_names, 
     df_master, 
-    start_matchday=10, 
+    start_matchday=None, 
     horizon=None, 
     calendar=None, 
     weight_mode='rank_decay'
@@ -249,6 +249,9 @@ def evaluate_trade(
     Evaluates an exchange between two packages of players using the 4-Pillar Hybrid Model
     across the remainder of the season through matchday 38.
     """
+    if start_matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        start_matchday, _ = get_matchday_from_date()
     if calendar is None:
         calendar = get_or_create_calendar()
 

@@ -87,16 +87,31 @@ def format_match_3letter(pl_or_sq, opp_name=None, is_home=True) -> str:
     return f"{s_code} - {opp_code}" if is_home else f"{opp_code} - {s_code}"
 
 _STANDINGS_CACHE = None
+_STANDINGS_CACHE_TS = 0.0
 _RATINGS_CACHE = {}
+_RATINGS_CACHE_TS = {}
+_CALENDAR_CACHE_TTL_SECONDS = 21600  # 6 hours max in-memory cache (prevents fossilized standings/FDR)
+
+
+def clear_calendar_caches():
+    """Clears in-memory standings and dynamic team rating caches after a fresh sync."""
+    global _STANDINGS_CACHE, _STANDINGS_CACHE_TS, _RATINGS_CACHE, _RATINGS_CACHE_TS
+    _STANDINGS_CACHE = None
+    _STANDINGS_CACHE_TS = 0.0
+    _RATINGS_CACHE = {}
+    _RATINGS_CACHE_TS = {}
+
 
 def compute_current_standings(refresh=False):
     """
-    Computes current Serie A league table from the actual match records in voti_dettaglio.csv.
+    Computes current Serie A league table from live FotMob (Opta) standings (with fallbacks).
     Returns:
       df_standings: DataFrame with columns [Posizione, Squadra, Punti, V, N, P, GF, GS, DR, PPG]
     """
-    global _STANDINGS_CACHE
-    if _STANDINGS_CACHE is not None and not refresh:
+    import time
+    global _STANDINGS_CACHE, _STANDINGS_CACHE_TS
+    now = time.time()
+    if _STANDINGS_CACHE is not None and not refresh and (now - _STANDINGS_CACHE_TS) < _CALENDAR_CACHE_TTL_SECONDS:
         return _STANDINGS_CACHE
 
     # 0. Primary source: live FotMob (Opta) Serie A standings (updated to latest matchday)
@@ -105,6 +120,7 @@ def compute_current_standings(refresh=False):
         df_fm_stand = get_fotmob_standings_df(force_refresh=refresh)
         if df_fm_stand is not None and len(df_fm_stand) >= 18:
             _STANDINGS_CACHE = df_fm_stand
+            _STANDINGS_CACHE_TS = now
             return df_fm_stand
     except Exception as e_fm:
         print(f"FotMob standings calculation notice: {e_fm}")
@@ -194,15 +210,23 @@ def compute_current_standings(refresh=False):
     _STANDINGS_CACHE = df_stand
     return df_stand
 
-def compute_dynamic_team_ratings(matchday=6, refresh=False):
+def compute_dynamic_team_ratings(matchday=None, refresh=False):
     """
     Computes dynamic power ratings (0-100) blending:
       1. Live Current Serie A Standings (PPG, Goal Difference)
       2. 3-Year Historical Standings Pedigree
     The weight dynamically evolves with matchdays played.
     """
-    global _RATINGS_CACHE
-    if matchday in _RATINGS_CACHE and not refresh:
+    import time
+    global _RATINGS_CACHE, _RATINGS_CACHE_TS
+    if matchday is None:
+        matchday, _ = get_matchday_from_date()
+    now = time.time()
+    if (
+        matchday in _RATINGS_CACHE
+        and not refresh
+        and (now - _RATINGS_CACHE_TS.get(matchday, 0.0)) < _CALENDAR_CACHE_TTL_SECONDS
+    ):
         return _RATINGS_CACHE[matchday]
 
     df_standings = compute_current_standings(refresh=refresh)
@@ -247,6 +271,7 @@ def compute_dynamic_team_ratings(matchday=6, refresh=False):
         
     df_ratings = pd.DataFrame(rating_rows).sort_values(by='Power_Dinamico', ascending=False)
     _RATINGS_CACHE[matchday] = (ratings, df_ratings)
+    _RATINGS_CACHE_TS[matchday] = now
     return ratings, df_ratings
 
 def generate_round_robin_schedule(teams=TEAMS):
@@ -334,13 +359,15 @@ def get_or_create_calendar(force_refresh=False):
         json.dump(calendar, f, indent=2)
     return calendar
 
-def calculate_dynamic_fdr(squadra, avversario, is_home, matchday=6, ratings_cache=None):
+def calculate_dynamic_fdr(squadra, avversario, is_home, matchday=None, ratings_cache=None):
     """
     Calculates the Dynamic Fixture Difficulty Rating (1 to 5) for a match.
     Centered on FDR 3 (Neutral) when two teams are of equal strength, driven primarily
     by the relative power rating gap (delta) between the opponent and the team,
     modulated by opponent quality tier and home/away factor.
     """
+    if matchday is None:
+        matchday, _ = get_matchday_from_date()
     if ratings_cache is None:
         ratings_cache, _ = compute_dynamic_team_ratings(matchday)
         
@@ -434,8 +461,12 @@ def get_fixture_info(squadra, giornata, calendar=None, ratings_cache=None):
         'Opp_xG_Attack': 1.3
     }
 
-def get_schedule_matrix(start_giornata=6, end_giornata=15, calendar=None):
+def get_schedule_matrix(start_giornata=None, end_giornata=None, calendar=None):
     """Generates a dynamic FDR schedule matrix for all 20 teams across upcoming matchdays."""
+    if start_giornata is None:
+        start_giornata, _ = get_matchday_from_date()
+    if end_giornata is None:
+        end_giornata = min(38, start_giornata + 9)
     if calendar is None:
         calendar = get_or_create_calendar()
         

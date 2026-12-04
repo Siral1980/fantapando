@@ -760,13 +760,16 @@ def is_tradable_asset(p, team_name, release_names, loan_map=None):
 
 
 
-def analyze_squad_weaknesses(team_name, league_data, df_master, matchday=8, df_all_proj=None, league_type=None):
+def analyze_squad_weaknesses(team_name, league_data, df_master, matchday=None, df_all_proj=None, league_type=None):
     """
     Performs a deep diagnostic analysis of a fantasy team's roster:
     1. Evaluates departmental depth vs recommended Mantra quotas (filtering by active players).
     2. Measures starting quality (xFV), sufficiency reliability (D-Factor impact), and bonus threat.
     3. Identifies critical bottlenecks (Punti Deboli) and structural surpluses (Asset di Scambio).
     """
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
     if team_name not in league_data:
         return {'error': f"Squadra '{team_name}' non trovata nella lega."}
 
@@ -1538,11 +1541,14 @@ def is_trade_role_parity_credible(give_dict, receive_dict):
 
 
 def find_win_win_trades(
-    my_team_name, league_data, df_master, matchday=8, 
+    my_team_name, league_data, df_master, matchday=None, 
     target_role_filter=None, give_player_filter=None, opp_team_filter=None, 
     min_starter_filter='TITOLARI_E_CO', trade_format_filter='TUTTI',
     df_all_proj=None, max_proposals=30, league_type=None, **kwargs
 ):
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
     if 'trade_format_filter' in kwargs:
         trade_format_filter = kwargs['trade_format_filter']
     """
@@ -2437,7 +2443,7 @@ def find_trades_for_target_players(
     target_player_names,
     league_data,
     df_master,
-    matchday=8,
+    matchday=None,
     allow_starters=True,
     package_types='ALL',
     df_all_proj=None,
@@ -2454,6 +2460,10 @@ def find_trades_for_target_players(
     import numpy as np
     import pandas as pd
     from engine.injuries_manager import classify_injury_status
+
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
 
     if not target_player_names or opp_team_name == my_team_name:
         return []

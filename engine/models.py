@@ -50,10 +50,14 @@ def calculate_expected_dfactor(ratings_list):
     ev_dfactor = (p_ge_600 * 1.0) + (p_ge_625 * 1.0) + (p_ge_650 * 1.0) + (p_ge_675 * 1.0) + (p_ge_700 * 1.0)
     return round(ev_dfactor, 2), round(mu_unit, 2)
 
-def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None, prob_lineups_cache=None, tot_matchdays=None):
+def predict_player_xfv(player_row, matchday=None, calendar=None, ratings_cache=None, prob_lineups_cache=None, tot_matchdays=None):
     """
     Calculates detailed expected performance and xFV for a player at a specific matchday.
+    Dynamically resolves matchday from the live Serie A calendar if omitted.
     """
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
     base_dict = player_row.to_dict() if hasattr(player_row, 'to_dict') else dict(player_row)
     squadra = str(player_row.get('Squadra', '')).strip()
     giocatore = str(player_row.get('Giocatore', '')).strip()
@@ -598,8 +602,13 @@ def predict_player_xfv(player_row, matchday=6, calendar=None, ratings_cache=None
 
     return details
 
-def batch_predict_xfv(df_players, matchday=6, calendar=None, ratings_cache=None, prob_lineups_cache=None, tot_matchdays=None):
+def batch_predict_xfv(df_players, matchday=None, calendar=None, ratings_cache=None, prob_lineups_cache=None, tot_matchdays=None):
     """Computes projections for a collection of players for a specific matchday."""
+    if df_players is None or (hasattr(df_players, 'empty') and df_players.empty):
+        return pd.DataFrame()
+    if matchday is None:
+        from engine.fanta_calendar import get_matchday_from_date
+        matchday, _ = get_matchday_from_date()
     if calendar is None:
         calendar = get_or_create_calendar()
     if ratings_cache is None:
@@ -633,6 +642,8 @@ def batch_predict_xfv(df_players, matchday=6, calendar=None, ratings_cache=None,
         except Exception as e:
             pass
             
+    if not results:
+        return pd.DataFrame()
     df_res = pd.DataFrame(results).sort_values(by='xFV', ascending=False)
     return df_res
 

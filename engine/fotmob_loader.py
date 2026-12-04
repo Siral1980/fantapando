@@ -37,6 +37,9 @@ FOTMOB_TO_FANTACALCIO_TEAM = {
     'Hellas Verona': 'Verona',
     'Verona': 'Verona',
     'Inter': 'Inter',
+    'Internazionale': 'Inter',
+    'Inter Milan': 'Inter',
+    'FC Internazionale Milano': 'Inter',
     'Juventus': 'Juventus',
     'Roma': 'Roma',
     'Lazio': 'Lazio',
@@ -58,6 +61,18 @@ FOTMOB_TO_FANTACALCIO_TEAM = {
     'Cremonese': 'Cremonese',
     'Pisa': 'Pisa'
 }
+
+# Explicit nickname/short-name aliases between FotMob (Opta) and Fantacalcio master liston
+# Keyed by (transliterated_fotmob_name, fantacalcio_team) -> exact Fantacalcio 'Giocatore' name
+FOTMOB_PLAYER_ALIASES = {
+    ('valde', 'Fiorentina'): 'Valdepenas',
+    ('pote', 'Fiorentina'): 'Goncalves P.',
+    ('enrico del prato', 'Parma'): 'Delprato',
+    ("evan n'dicka", 'Roma'): 'Ndicka',
+}
+
+# Max cache age before FotMob auto-refreshes live data (prevents fossilized matchdays)
+FOTMOB_CACHE_TTL_HOURS = 12
 
 PLAYER_STAT_KEYS = [
     "mins_played",
@@ -84,6 +99,27 @@ TEAM_STAT_KEYS = [
 ]
 
 _MEM_FOTMOB_CACHE = None
+_MEM_FOTMOB_CACHE_TS = None
+
+
+def _is_cache_fresh(cached_payload: dict, max_age_hours: float = FOTMOB_CACHE_TTL_HOURS) -> bool:
+    """Checks whether a FotMob cached payload is within max_age_hours."""
+    if not cached_payload or not cached_payload.get("players"):
+        return False
+    fetched_str = str(cached_payload.get("fetched_at") or "").strip()
+    if not fetched_str:
+        return False
+    try:
+        fetched_dt = datetime.datetime.strptime(fetched_str, "%Y-%m-%d %H:%M:%S")
+        age_hours = (datetime.datetime.now() - fetched_dt).total_seconds() / 3600.0
+        return 0.0 <= age_hours <= max_age_hours
+    except Exception:
+        return False
+
+
+def _compact_name(name: str) -> str:
+    """Strips spaces, apostrophes, dots, and hyphens (e.g. \"Evan N'Dicka\" -> 'evanndicka', 'Del Prato' -> 'delprato')."""
+    return re.sub(r'[^a-z0-9]', '', _transliterate_name(name))
 
 
 def _transliterate_name(name: str) -> str:
@@ -117,21 +153,23 @@ def _fetch_stat_json(stat_key: str, url: str) -> tuple:
     return stat_key, []
 
 
-def fetch_fotmob_serie_a(force_refresh: bool = False) -> dict:
+def fetch_fotmob_serie_a(force_refresh: bool = False, max_age_hours: float = FOTMOB_CACHE_TTL_HOURS) -> dict:
     """
     Downloads live Serie A 2026/27 standings, player Opta stats, and team Opta stats from FotMob.
-    Caches to data/fotmob_serie_a_2026.json and falls back to cache if offline.
+    Caches to data/fotmob_serie_a_2026.json with automatic TTL expiration (default 12h)
+    and falls back to cache only if offline.
     """
-    global _MEM_FOTMOB_CACHE
-    if not force_refresh and _MEM_FOTMOB_CACHE is not None:
+    global _MEM_FOTMOB_CACHE, _MEM_FOTMOB_CACHE_TS
+    if not force_refresh and _MEM_FOTMOB_CACHE is not None and _is_cache_fresh(_MEM_FOTMOB_CACHE, max_age_hours):
         return _MEM_FOTMOB_CACHE
 
     if not force_refresh and os.path.exists(FOTMOB_CACHE_FILE):
         try:
             with open(FOTMOB_CACHE_FILE, "r", encoding="utf-8") as f:
                 cached = json.load(f)
-                if cached and cached.get("players"):
+                if _is_cache_fresh(cached, max_age_hours):
                     _MEM_FOTMOB_CACHE = cached
+                    _MEM_FOTMOB_CACHE_TS = datetime.datetime.now()
                     return cached
         except Exception as e:
             print(f"[FotMob] Cache read warning: {e}")
@@ -314,9 +352,11 @@ def fetch_fotmob_serie_a(force_refresh: bool = False) -> dict:
         for sq, td in teams_metrics.items():
             td["xG_Diff"] = round(td["xG_per_game"] - td["xGA_per_game"], 2)
 
+        max_matches_played = max([int(r.get("Partite", 0) or 0) for r in standings], default=0)
         payload = {
             "source": "FotMob (Opta)",
             "fetched_at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "max_matches_played": max_matches_played,
             "standings": standings,
             "teams_metrics": teams_metrics,
             "players": list(players_by_id.values())
@@ -327,7 +367,8 @@ def fetch_fotmob_serie_a(force_refresh: bool = False) -> dict:
             with open(FOTMOB_CACHE_FILE, "w", encoding="utf-8") as f:
                 json.dump(payload, f, ensure_ascii=False, indent=2)
             _MEM_FOTMOB_CACHE = payload
-            print(f"[FotMob] Synced {len(payload['players'])} players & {len(teams_metrics)} teams (Opta live).")
+            _MEM_FOTMOB_CACHE_TS = datetime.datetime.now()
+            print(f"[FotMob] Synced {len(payload['players'])} players & {len(teams_metrics)} teams (Opta live, G{max_matches_played}).")
             return payload
     except Exception as e:
         print(f"[FotMob] Fetch warning: {e}")
@@ -344,16 +385,33 @@ def fetch_fotmob_serie_a(force_refresh: bool = False) -> dict:
     return {}
 
 
-def _match_fotmob_to_master(fm_name: str, candidates: list, norm_to_orig: dict) -> str:
+def _match_fotmob_to_master(
+    fm_name: str,
+    candidates: list,
+    norm_to_orig: dict,
+    is_gk_hint=None,
+    master_gk_map: dict = None
+) -> str:
     """
-    Matches a FotMob full name (e.g., 'Francesco Pio Esposito', 'Albert Guðmundsson', 'Matteo Politano')
-    against Fantacalcio master names within the same Serie A team (e.g., 'Esposito F.P.', 'Gudmundsson A.', 'Politano').
+    Matches a FotMob full name (e.g., 'Francesco Pio Esposito', 'Albert Guðmundsson', 'Enrico Del Prato',
+    'Josep Martínez', 'Lautaro Martínez', "Evan N'Dicka") against Fantacalcio master names within the
+    same Serie A team (e.g., 'Esposito F.P.', 'Gudmundsson A.', 'Delprato', 'Martinez Jo.', 'Martinez L.', 'Ndicka').
     """
     if not fm_name or not candidates:
         return None
 
+    def _role_compatible(cand_orig: str) -> bool:
+        if is_gk_hint is None or not master_gk_map:
+            return True
+        cand_gk = master_gk_map.get(cand_orig)
+        if cand_gk is None:
+            return True
+        return bool(cand_gk) == bool(is_gk_hint)
+
     nf = _transliterate_name(fm_name)
-    if nf in norm_to_orig:
+    nf_compact = _compact_name(fm_name)
+
+    if nf in norm_to_orig and _role_compatible(norm_to_orig[nf]):
         return norm_to_orig[nf]
 
     tokens = [t for t in re.split(r'[\s-]+', nf) if t]
@@ -361,35 +419,66 @@ def _match_fotmob_to_master(fm_name: str, candidates: list, norm_to_orig: dict) 
         return None
 
     surname = tokens[-1]
+    surname_compact = re.sub(r'[^a-z0-9]', '', surname)
     first_tokens = tokens[:-1]
 
-    # 1. Exact surname match when unique in team
+    # 1. Exact surname / compact surname match within team
     surname_hits = []
     for c_norm, c_orig in norm_to_orig.items():
         c_parts = [t for t in re.split(r'[\s.]+', c_norm) if t]
         if not c_parts:
             continue
-        # Handle multi-word surnames like 'de winter', 'milinkovic-savic', 'diego carlos', 'van der'
+        c_compact = re.sub(r'[^a-z0-9]', '', c_norm)
+        c_first_compact = re.sub(r'[^a-z0-9]', '', c_parts[0])
         c_base_no_initials = [p for p in c_parts if len(p) > 1]
-        if c_parts[0] == surname or (len(c_base_no_initials) >= 1 and " ".join(c_base_no_initials) in nf):
+        c_base_compact = re.sub(r'[^a-z0-9]', '', "".join(c_base_no_initials))
+
+        matched_surname = (
+            c_parts[0] == surname
+            or c_first_compact == surname_compact
+            or (len(c_base_no_initials) >= 1 and " ".join(c_base_no_initials) in nf)
+            or (len(c_compact) >= 4 and nf_compact.endswith(c_compact))
+            or (len(c_base_compact) >= 5 and nf_compact.endswith(c_base_compact))
+        )
+        if matched_surname:
             surname_hits.append((c_norm, c_orig, c_parts))
 
-    if len(surname_hits) == 1:
+    # Filter by GK/outfield role consistency when available
+    if len(surname_hits) > 1 and is_gk_hint is not None and master_gk_map:
+        role_filtered = [h for h in surname_hits if _role_compatible(h[1])]
+        if role_filtered:
+            surname_hits = role_filtered
+
+    if len(surname_hits) == 1 and _role_compatible(surname_hits[0][1]):
         return surname_hits[0][1]
 
-    # 2. Disambiguate homonyms in same team using initials (e.g., Esposito F.P. vs Esposito S.)
+    # 2. Disambiguate homonyms in same team using initials & 2-letter prefixes
+    #    (e.g., Martinez Jo. vs Martinez L., Esposito F.P. vs Esposito Se., Rrahmani Al. vs Rrahmani)
     if len(surname_hits) > 1 and first_tokens:
-        fm_initials = "".join(t[0] for t in first_tokens)
+        fm_initials = "".join(t[0] for t in first_tokens if t)
+        fm_first = first_tokens[0]
         best_c = None
         best_score = -1
         for c_norm, c_orig, c_parts in surname_hits:
-            c_initials = "".join(p for p in c_parts[1:] if len(p) == 1)
-            if c_initials and fm_initials.startswith(c_initials):
-                score = len(c_initials) + 10
-            elif c_initials and first_tokens[0].startswith(c_initials[0]):
-                score = 5
+            if not _role_compatible(c_orig):
+                continue
+            # Disambiguator tokens are everything after the surname (e.g., ['jo'], ['l'], ['f', 'p'], ['se'])
+            disamb_parts = [p for p in c_parts[1:] if p]
+            c_initials = "".join(p[0] for p in disamb_parts)
+            score = 0
+            if disamb_parts:
+                # 2+ letter prefix match like 'jo' -> 'josep', 'se' -> 'sebastiano', 'al' -> 'albion'
+                if len(disamb_parts[0]) >= 2 and fm_first.startswith(disamb_parts[0]):
+                    score = 20 + len(disamb_parts[0])
+                elif len(disamb_parts) >= 2 and fm_initials.startswith(c_initials):
+                    score = 15 + len(c_initials)
+                elif len(disamb_parts[0]) == 1 and fm_first.startswith(disamb_parts[0]):
+                    score = 10
+                elif c_initials and fm_initials.startswith(c_initials):
+                    score = 8 + len(c_initials)
             else:
-                score = 0
+                # Plain surname with no initial (e.g., 'Rrahmani' vs 'Rrahmani Al.') gets small fallback
+                score = 1
             if score > best_score:
                 best_score = score
                 best_c = c_orig
@@ -397,14 +486,26 @@ def _match_fotmob_to_master(fm_name: str, candidates: list, norm_to_orig: dict) 
             return best_c
 
     # 3. Check if any master candidate's full normalized tokens are a subset of FotMob full name
-    #    (e.g., 'De Winter' inside 'Koni De Winter', 'Diego Carlos' inside 'Diego Carlos', 'Milinkovic-Savic V.' inside 'Vanja Milinkovic-Savic')
     for c_norm, c_orig in norm_to_orig.items():
+        if not _role_compatible(c_orig):
+            continue
         c_words = [w for w in re.split(r'[\s.-]+', c_norm) if len(w) >= 2]
         if c_words and all(w in tokens for w in c_words):
             return c_orig
 
-    # 4. Fallback to fuzzy matcher
-    return match_player_name(nf, candidates)
+    # 4. Compact full-name containment check (handles 'Delprato' inside 'Enrico Del Prato', 'Ndicka' inside "Evan N'Dicka")
+    for c_norm, c_orig in norm_to_orig.items():
+        if not _role_compatible(c_orig):
+            continue
+        c_compact = re.sub(r'[^a-z0-9]', '', c_norm)
+        if len(c_compact) >= 5 and (c_compact in nf_compact or nf_compact in c_compact):
+            return c_orig
+
+    # 5. Fallback to fuzzy matcher (respecting role consistency)
+    fuzzy_hit = match_player_name(nf, candidates)
+    if fuzzy_hit and _role_compatible(fuzzy_hit):
+        return fuzzy_hit
+    return None
 
 
 def sync_fotmob_metrics(df_master: pd.DataFrame, force_refresh: bool = False) -> tuple:
@@ -430,32 +531,61 @@ def sync_fotmob_metrics(df_master: pd.DataFrame, force_refresh: bool = False) ->
     all_master_names = df_master['Giocatore'].tolist()
     all_norm_map = {_transliterate_name(n): n for n in all_master_names}
     master_team_map = {}
+    master_gk_map = {}
 
     for _, r in df_master.iterrows():
         pname = str(r['Giocatore']).strip()
         sq = str(r.get('Squadra', '')).strip()
+        is_gk = ('Por' in str(r.get('RuoloMantra', ''))) or (str(r.get('RuoloClassic', '')) == 'P')
         master_team_map[pname] = sq
+        master_gk_map[pname] = is_gk
         team_master_names.setdefault(sq, []).append(pname)
         team_norm_maps.setdefault(sq, {})[_transliterate_name(pname)] = pname
 
-    # Match FotMob players to master names (strictly team-first to prevent homonym collisions)
+    # Match FotMob players to master names (strictly team-first + role-consistent to prevent homonym collisions)
     matched_data = {}
     for fm_p in fm_players:
         fm_name = fm_p.get("player_name", "")
-        fm_team = fm_p.get("team", "")
+        raw_fm_team = fm_p.get("team", "")
+        fm_team = FOTMOB_TO_FANTACALCIO_TEAM.get(raw_fm_team, raw_fm_team)
+        nf_key = (_transliterate_name(fm_name), fm_team)
+
+        # Infer GK/outfield hint from Opta stat profile
+        if any(k in fm_p for k in ("goals_prevented", "save_pct", "psxg")):
+            is_gk_hint = True
+        elif float(fm_p.get("xG", 0.0) or 0.0) >= 0.25 or float(fm_p.get("shots_90", 0.0) or 0.0) >= 0.4:
+            is_gk_hint = False
+        else:
+            is_gk_hint = None
+
         target = None
-        if fm_team in team_master_names:
-            target = _match_fotmob_to_master(fm_name, team_master_names[fm_team], team_norm_maps[fm_team])
+        if nf_key in FOTMOB_PLAYER_ALIASES and FOTMOB_PLAYER_ALIASES[nf_key] in master_team_map:
+            target = FOTMOB_PLAYER_ALIASES[nf_key]
+        if not target and fm_team in team_master_names:
+            target = _match_fotmob_to_master(
+                fm_name,
+                team_master_names[fm_team],
+                team_norm_maps[fm_team],
+                is_gk_hint=is_gk_hint,
+                master_gk_map=master_gk_map
+            )
         if not target:
-            target = _match_fotmob_to_master(fm_name, all_master_names, all_norm_map)
+            target = _match_fotmob_to_master(
+                fm_name,
+                all_master_names,
+                all_norm_map,
+                is_gk_hint=is_gk_hint,
+                master_gk_map=master_gk_map
+            )
 
         if target:
             if target in matched_data:
                 existing = matched_data[target]
                 m_team = master_team_map.get(target, "")
-                if fm_team == m_team and existing.get("team") != m_team:
+                ex_team = FOTMOB_TO_FANTACALCIO_TEAM.get(existing.get("team", ""), existing.get("team", ""))
+                if fm_team == m_team and ex_team != m_team:
                     matched_data[target] = fm_p
-                elif fm_team == existing.get("team") and fm_p.get("minutes", 0) > existing.get("minutes", 0):
+                elif fm_team == ex_team and fm_p.get("minutes", 0) > existing.get("minutes", 0):
                     matched_data[target] = fm_p
             else:
                 matched_data[target] = fm_p

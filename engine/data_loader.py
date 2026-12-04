@@ -436,6 +436,31 @@ def sync_missing_matchday_votes(voti_file, target_max_giornata=None):
         print(f"Matchday votes auto-sync notice: {e}")
 
 
+def _norm_vote_name(name: str) -> str:
+    """Canonical alphanumeric player key that unifies apostrophe/spacing/accent variants (e.g. N'Dicka == Ndicka, Del Prato == Delprato)."""
+    import unicodedata
+    s = str(name or "").strip().lower()
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii')
+    return re.sub(r'[^a-z0-9]', '', s)
+
+
+def _resolve_target_completed_matchday(df_master) -> int:
+    """Determines the latest completed Serie A matchday dynamically (never hardcoded)."""
+    max_p = 0
+    if df_master is not None and 'Presenze' in df_master.columns and not df_master.empty:
+        try:
+            max_p = int(pd.to_numeric(df_master['Presenze'], errors='coerce').max() or 0)
+        except Exception:
+            max_p = 0
+    try:
+        from engine.fanta_calendar import get_matchday_from_date
+        g_cal, cal_info = get_matchday_from_date()
+        cal_completed = (g_cal - 1) if cal_info.get("status") == "upcoming" else g_cal
+        return max(1, max_p, cal_completed)
+    except Exception:
+        return max(1, max_p)
+
+
 def compute_recent_form_metrics(df_master, voti_file=None):
     """
     Computes genuine recent match-by-match form and streak metrics from voti_reali.csv:
@@ -446,32 +471,23 @@ def compute_recent_form_metrics(df_master, voti_file=None):
     - Forma_Delta_MV / Forma_Delta_FM: delta between recent 3-match form and seasonal average.
     - Forma_Badge: '🟢 In Striscia', '🔴 In Calo', '🟡 Stabile', or '⚪ N/D'.
     """
-    import unicodedata
-
-    def _norm_key(name):
-        s = str(name or "").strip().lower()
-        s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii')
-        return re.sub(r'\s+', ' ', s)
-
     if voti_file is None:
         voti_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voti_reali.csv")
 
-    target_g = int(df_master['Presenze'].max()) if ('Presenze' in df_master.columns and not df_master.empty) else 10
+    target_g = _resolve_target_completed_matchday(df_master)
     sync_missing_matchday_votes(voti_file, target_g)
 
-    history_by_exact = {}
     history_by_norm = {}
 
     if os.path.exists(voti_file):
         try:
             df_vr = pd.read_csv(voti_file)
             df_vr = df_vr[(df_vr['Voto'] > 0.0) & (df_vr['Voto'] <= 10.0) & (df_vr['FantaVoto'] <= 25.0)].copy()
-            df_vr = df_vr.sort_values('Giornata', ascending=True)
-            for pname, grp in df_vr.groupby('Giocatore'):
+            df_vr['_nkey'] = df_vr['Giocatore'].map(_norm_vote_name)
+            df_vr = df_vr.sort_values('Giornata', ascending=True).drop_duplicates(subset=['Giornata', '_nkey'], keep='last')
+            for nkey, grp in df_vr.groupby('_nkey'):
                 recs = list(zip(grp['Giornata'].astype(int), grp['Voto'].astype(float), grp['FantaVoto'].astype(float)))
-                p_exact = str(pname).strip()
-                history_by_exact[p_exact] = recs
-                history_by_norm[_norm_key(p_exact)] = recs
+                history_by_norm[nkey] = recs
         except Exception as e:
             print(f"Recent form load warning: {e}")
 
@@ -490,7 +506,7 @@ def compute_recent_form_metrics(df_master, voti_file=None):
         mv_s = float(r.get('MV_Stagione', 0.0) or 0.0)
         fm_s = float(r.get('FM_Stagione', 0.0) or 0.0)
 
-        recs = history_by_exact.get(pname) or history_by_norm.get(_norm_key(pname)) or []
+        recs = history_by_norm.get(_norm_vote_name(pname)) or []
 
         if recs:
             last3 = recs[-3:]
@@ -558,7 +574,7 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
     if voti_file is None:
         voti_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voti_reali.csv")
         
-    target_g = int(df_master['Presenze'].max()) if ('Presenze' in df_master.columns and not df_master.empty) else 10
+    target_g = _resolve_target_completed_matchday(df_master)
     sync_missing_matchday_votes(voti_file, target_g)
         
     obs_map = {}
@@ -566,27 +582,29 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
     if os.path.exists(voti_file):
         try:
             df_vr = pd.read_csv(voti_file)
-            df_vr = df_vr[(df_vr['Voto'] > 0) & (df_vr['Voto'] <= 10.0)]
-            agg = df_vr.groupby('Giocatore').agg(
+            df_vr = df_vr[(df_vr['Voto'] > 0) & (df_vr['Voto'] <= 10.0)].copy()
+            df_vr['_nkey'] = df_vr['Giocatore'].map(_norm_vote_name)
+            df_vr = df_vr.drop_duplicates(subset=['Giornata', '_nkey'], keep='last')
+            agg = df_vr.groupby('_nkey').agg(
                 n=('Voto', 'count'),
                 ge6=('Voto', lambda x: int((x >= 6.0).sum()))
             ).reset_index()
             for _, r in agg.iterrows():
-                obs_map[r['Giocatore']] = (int(r['n']), int(r['ge6']))
+                obs_map[r['_nkey']] = (int(r['n']), int(r['ge6']))
                 
-            gk_names_set = set(
+            gk_norm_set = set(
                 df_master[
                     (df_master['RuoloClassic'].astype(str) == 'P') |
                     (df_master['RuoloMantra'].astype(str).str.contains('Por', na=False))
-                ]['Giocatore'].astype(str).str.strip()
+                ]['Giocatore'].map(_norm_vote_name)
             )
-            df_pors = df_vr[df_vr['Giocatore'].astype(str).str.strip().isin(gk_names_set)]
+            df_pors = df_vr[df_vr['_nkey'].isin(gk_norm_set)]
             if not df_pors.empty:
-                p_agg = df_pors.groupby('Giocatore').agg(
+                p_agg = df_pors.groupby('_nkey').agg(
                     cs=('GolSubiti', lambda x: int((x == 0).sum()))
                 ).reset_index()
                 for _, r in p_agg.iterrows():
-                    gk_cs_map[r['Giocatore']] = int(r['cs'])
+                    gk_cs_map[r['_nkey']] = int(r['cs'])
         except Exception as e:
             print(f"Sufficiency data load warning: {e}")
             
@@ -609,8 +627,9 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
         bayesian_pct = 0.5 * (1.0 + math.erf(z / math.sqrt(2.0))) * 100.0
         
         n_pres = int(r.get('Presenze', 0) or 0)
-        if pname in obs_map:
-            n, ge6 = obs_map[pname]
+        p_nkey = _norm_vote_name(pname)
+        if p_nkey in obs_map:
+            n, ge6 = obs_map[p_nkey]
             if n_pres > n:
                 rate = ge6 / max(1, n)
                 extra = int(round((n_pres - n) * rate))
@@ -647,7 +666,7 @@ def compute_sufficiency_metrics(df_master, voti_file=None):
                 else:
                     save_pct = 70.0
             existing_cs = int(r.get('Clean_Sheets_Tot', 0) or 0)
-            cs_count = existing_cs if (has_fm_gk and existing_cs > 0) else gk_cs_map.get(pname, existing_cs)
+            cs_count = existing_cs if (has_fm_gk and existing_cs > 0) else gk_cs_map.get(p_nkey, existing_cs)
         else:
             save_pct = 0.0
             cs_count = 0
@@ -689,19 +708,22 @@ def compute_goalkeeper_advanced_metrics(df_master):
     if os.path.exists(voti_reali_path):
         try:
             df_vr = pd.read_csv(voti_reali_path)
-            df_vr = df_vr[(df_vr['Voto'] > 0.0) & (df_vr['Voto'] <= 10.0)]
-            for pname, grp in df_vr.groupby('Giocatore'):
+            df_vr = df_vr[(df_vr['Voto'] > 0.0) & (df_vr['Voto'] <= 10.0)].copy()
+            df_vr['_nkey'] = df_vr['Giocatore'].map(_norm_vote_name)
+            df_vr = df_vr.drop_duplicates(subset=['Giornata', '_nkey'], keep='last')
+            for nkey, grp in df_vr.groupby('_nkey'):
                 b_cnt = int(((grp['Voto'] <= 5.0) & (grp['GolSubiti'] >= 1)).sum())
-                blunders_by_gk[str(pname).strip()] = b_cnt
+                blunders_by_gk[nkey] = b_cnt
         except Exception as e:
             print(f"Goalkeeper voti_reali blunder notice: {e}")
     elif os.path.exists(voti_det_path):
         try:
             df_voti = pd.read_csv(voti_det_path)
-            df_voti_gk = df_voti[df_voti['RuoloClassic'] == 'P']
-            for pname, grp in df_voti_gk.groupby('Giocatore'):
+            df_voti_gk = df_voti[df_voti['RuoloClassic'] == 'P'].copy()
+            df_voti_gk['_nkey'] = df_voti_gk['Giocatore'].map(_norm_vote_name)
+            for nkey, grp in df_voti_gk.groupby('_nkey'):
                 b_cnt = int((((grp['Voto'] <= 5.0) & (grp['GS'] >= 1)) | (grp['AU'] > 0)).sum())
-                blunders_by_gk[str(pname).strip()] = b_cnt
+                blunders_by_gk[nkey] = b_cnt
         except Exception:
             pass
 
@@ -734,7 +756,7 @@ def compute_goalkeeper_advanced_metrics(df_master):
             blunder_rate_list.append(0.0)
             continue
 
-        blunders = int(blunders_by_gk.get(pname, 0))
+        blunders = int(blunders_by_gk.get(_norm_vote_name(pname), 0))
         blunder_rate = round(blunders / pres, 2)
 
         # Keep authentic Opta PSxG & Goals Prevented from FotMob when available

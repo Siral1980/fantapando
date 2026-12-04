@@ -273,14 +273,26 @@ def sync_understat_metrics(df_master, season="2026"):
     return pd.DataFrame(updated_records)
 
 _TEAMS_METRICS_CACHE = {}
+_TEAMS_METRICS_CACHE_TS = {}
+_TEAMS_METRICS_TTL_SECONDS = 21600  # 6 hours max in-memory cache
+
+
+def clear_teams_metrics_cache():
+    """Clears in-memory team xG/xGA cache after a live sync."""
+    global _TEAMS_METRICS_CACHE, _TEAMS_METRICS_CACHE_TS
+    _TEAMS_METRICS_CACHE = {}
+    _TEAMS_METRICS_CACHE_TS = {}
+
 
 def get_understat_teams_metrics(season="2026"):
     """
     Returns team-level xG and xGA per match, useful for team strength / difficulty ranking.
     Uses live FotMob (Opta) team xG/xGA as primary source, with Understat cache as fallback.
     """
-    global _TEAMS_METRICS_CACHE
-    if season in _TEAMS_METRICS_CACHE:
+    import time
+    global _TEAMS_METRICS_CACHE, _TEAMS_METRICS_CACHE_TS
+    now = time.time()
+    if season in _TEAMS_METRICS_CACHE and (now - _TEAMS_METRICS_CACHE_TS.get(season, 0.0)) < _TEAMS_METRICS_TTL_SECONDS:
         return _TEAMS_METRICS_CACHE[season]
 
     try:
@@ -288,6 +300,7 @@ def get_understat_teams_metrics(season="2026"):
         fm_metrics = get_fotmob_teams_metrics()
         if fm_metrics and len(fm_metrics) >= 15:
             _TEAMS_METRICS_CACHE[season] = fm_metrics
+            _TEAMS_METRICS_CACHE_TS[season] = now
             return fm_metrics
     except Exception:
         pass

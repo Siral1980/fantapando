@@ -180,15 +180,21 @@ def get_player_status(player_name, cache_data=None):
     }
 
 
-def parse_injury_details(det, status, current_giornata=10):
+def parse_injury_details(det, status, current_giornata=None):
     """
     Parses verbose medical bulletin text and returns structured fields:
     - Motivo: concise diagnosis (e.g. 'Lesione bicipite femorale', 'Rottura crociato', 'Squalifica')
     - Rientro_Previsto: human return timeframe (e.g. 'Metà Novembre')
-    - Badge_Rientro: badge tied to matchday (e.g. '🟡 Rientro 12ª G.')
+    - Badge_Rientro: badge tied to matchday (e.g. '🟡 Rientro 15ª G.')
     - Giornata_Target: integer target matchday or None
     - Dettaglio_Completo: original full text
     """
+    if current_giornata is None:
+        try:
+            from engine.fanta_calendar import get_matchday_from_date
+            current_giornata, _ = get_matchday_from_date()
+        except Exception:
+            current_giornata = 1
     det_lower = str(det).lower()
     
     # 1. Status specific
@@ -464,11 +470,17 @@ def get_all_unavailable_players(cache_data=None):
     return list(combined.values())
 
 
-def get_all_unavailable_df(df_master=None, current_giornata=10):
+def get_all_unavailable_df(df_master=None, current_giornata=None):
     """
     Returns a clean, sorted pandas DataFrame of all unavailable Serie A players
     with synthetic diagnosis, return date, and target Serie A matchday badge.
     """
+    if current_giornata is None:
+        try:
+            from engine.fanta_calendar import get_matchday_from_date
+            current_giornata, _ = get_matchday_from_date()
+        except Exception:
+            current_giornata = 1
     unavail = get_all_unavailable_players()
     if not unavail:
         return pd.DataFrame(columns=['Giocatore', 'Ruolo', 'Squadra', 'Stato', 'Diagnosi', 'Rientro Stimato', 'Giornata Prevista', 'Giornata_Target', 'Dettaglio Completo'])

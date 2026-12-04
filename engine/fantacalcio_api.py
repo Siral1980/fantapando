@@ -15,6 +15,7 @@ Features:
 import os
 import sys
 import json
+import base64
 import datetime
 import requests
 import pandas as pd
@@ -31,12 +32,81 @@ from engine.league_manager import (
     reconcile_rosters_with_loans,
     sync_user_roster_from_league,
     get_active_my_team,
+    set_active_my_team,
     DATA_DIR
 )
 
 # Official production app_key for leghe.fantacalcio.it client
 PROD_APP_KEY = "ICiELOObd5DF5uJEATi77CRvHiiRuMU0"
 BASE_API_URL = "https://apileague.fantacalcio.it"
+
+
+def _extract_jwt_claims(jwt_token: str) -> dict:
+    """Safely decodes the payload of a Fantacalcio JWT (without signature verification) to extract t_id and user_id."""
+    try:
+        clean = str(jwt_token or "").strip()
+        if clean.startswith("Bearer "):
+            clean = clean[7:].strip()
+        parts = clean.split(".")
+        if len(parts) < 2:
+            return {}
+        payload_b64 = parts[1]
+        padding = "=" * (-len(payload_b64) % 4)
+        decoded = base64.urlsafe_b64decode(payload_b64 + padding).decode("utf-8", errors="ignore")
+        data = json.loads(decoded)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def _detect_user_team_from_api(teams_raw: list, effective_auth: dict) -> tuple:
+    """
+    Identifies the authenticated user's team name and ID in teams_raw using JWT claims (t_id / user_id)
+    and effective_auth['userId']. Handles team renames on Fantacalcio.it automatically.
+    Returns: (team_name: str | None, team_id: int | None)
+    """
+    claims = _extract_jwt_claims(effective_auth.get('jwt', ''))
+    target_tid = None
+    target_uid = None
+    for k in ('t_id', 'teamId', 'team_id', 'idt'):
+        if claims.get(k) is not None:
+            try:
+                target_tid = int(claims[k])
+                break
+            except Exception:
+                pass
+    for k in ('user_id', 'userId', 'sub', 'idu', 'nameid'):
+        if claims.get(k) is not None:
+            try:
+                target_uid = int(claims[k])
+                break
+            except Exception:
+                pass
+    if target_uid is None and effective_auth.get('userId') is not None:
+        try:
+            target_uid = int(effective_auth['userId'])
+        except Exception:
+            pass
+
+    for t in teams_raw:
+        tid = t.get('id')
+        idu = t.get('idu')
+        tname = str(t.get('n') or t.get('name') or t.get('squadra') or '').strip()
+        if not tname:
+            continue
+        if target_tid is not None and tid is not None:
+            try:
+                if int(tid) == target_tid:
+                    return tname, int(tid)
+            except Exception:
+                pass
+        if target_uid is not None and idu is not None:
+            try:
+                if int(idu) == target_uid:
+                    return tname, int(tid) if tid is not None else None
+            except Exception:
+                pass
+    return None, None
 
 
 def _build_browser_headers(jwt_token: str, extra: dict = None) -> dict:
@@ -537,9 +607,27 @@ def sync_league_from_fantacalcio_api(token, league_id=None, df_master=None) -> t
         }
     )
 
-    # Sync user squad if applicable
+    # Auto-detect user's team from API (handles team renames like Bluelock -> Pando F.C.)
+    detected_user_team, detected_user_tid = _detect_user_team_from_api(teams_raw, effective_auth)
     try:
-        active_team = get_active_my_team(league_id=lid)
+        paths = get_league_paths(lid)
+        cfg_file = paths.get('config')
+        stored_my_team = None
+        if cfg_file and os.path.exists(cfg_file):
+            with open(cfg_file, 'r', encoding='utf-8') as f:
+                cfg_data = json.load(f)
+                stored_my_team = cfg_data.get('my_team')
+
+        if detected_user_team and detected_user_team in parsed_league_rosters:
+            # Update persisted my_team whenever missing or stale (team renamed on Fantacalcio.it)
+            if not stored_my_team or stored_my_team not in parsed_league_rosters:
+                set_active_my_team(detected_user_team, persist_disk=True, league_id=lid)
+                active_team = detected_user_team
+            else:
+                active_team = get_active_my_team(league_id=lid)
+        else:
+            active_team = get_active_my_team(league_id=lid)
+
         if active_team and active_team in parsed_league_rosters:
             sync_user_roster_from_league(parsed_league_rosters, team_name=active_team, league_id=lid)
     except Exception:
@@ -551,7 +639,8 @@ def sync_league_from_fantacalcio_api(token, league_id=None, df_master=None) -> t
         'active_loans': len(active_loans_reg),
         'expired_loans': len(terminated_loans_reg),
         'auto_refresh_enabled': bool(effective_auth.get('tokenAuth')),
-        'current_giornata': current_giornata
+        'current_giornata': current_giornata,
+        'detected_user_team': detected_user_team
     }
 
     msg = f"Sincronizzazione API completata: {len(parsed_league_rosters)} squadre, {total_players} calciatori e {len(active_loans_reg)} prestiti attivi (G{current_giornata})."

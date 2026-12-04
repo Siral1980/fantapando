@@ -65,37 +65,71 @@ def get_sync_state() -> dict:
     elapsed_seconds = max(0.0, now - last_ts) if last_ts > 0 else float("inf")
     elapsed_hours = elapsed_seconds / 3600.0 if last_ts > 0 else float("inf")
 
-    # Matchday Staleness Gate:
-    # If the database max presenze is significantly lagging behind the Serie A calendar,
-    # we force is_due = True immediately regardless of elapsed time.
+    # Matchday Staleness Gate (Multi-Source Anti-Fossilization):
+    # Checks players_master.csv (Presenze), voti_reali.csv (Giornata), and fotmob_serie_a_2026.json (max_matches_played)
+    # against the live Serie A calendar. If ANY source lags behind the completed matchday, flags stale_matchday
+    # and triggers automatic re-sync (throttled by RETRY_INTERVAL_SECONDS to prevent infinite loops while votes publish).
     is_stale_matchday = False
+    stale_sources = []
     max_presenze = 0
+    max_voti_giornata = 0
+    fotmob_max_mp = 0
     expected_completed_matchday = 0
     current_giornata = 0
     try:
-        if os.path.exists(MASTER_CSV):
-            import pandas as pd
-            from engine.fanta_calendar import get_matchday_from_date
-            g_cal, cal_info = get_matchday_from_date()
-            current_giornata = g_cal
-            expected_completed_matchday = (g_cal - 1) if cal_info.get("status") == "upcoming" else g_cal
-            expected_min_presenze = max(1, expected_completed_matchday - 1)
+        import pandas as pd
+        from engine.fanta_calendar import get_matchday_from_date
+        g_cal, cal_info = get_matchday_from_date()
+        current_giornata = g_cal
+        expected_completed_matchday = (g_cal - 1) if cal_info.get("status") == "upcoming" else g_cal
 
+        if os.path.exists(MASTER_CSV):
             df_check = pd.read_csv(MASTER_CSV, usecols=["Presenze"])
             if len(df_check) > 0 and "Presenze" in df_check.columns:
                 max_presenze = int(df_check["Presenze"].max())
-                if max_presenze < expected_min_presenze:
+                if max_presenze < expected_completed_matchday:
                     is_stale_matchday = True
+                    stale_sources.append(f"Master G{max_presenze}")
+        else:
+            is_stale_matchday = True
+            stale_sources.append("Master mancante")
+
+        voti_csv = os.path.join(APP_DIR, "voti_reali.csv")
+        if os.path.exists(voti_csv):
+            df_v = pd.read_csv(voti_csv, usecols=["Giornata"])
+            if len(df_v) > 0:
+                max_voti_giornata = int(df_v["Giornata"].max())
+                if max_voti_giornata < expected_completed_matchday:
+                    is_stale_matchday = True
+                    stale_sources.append(f"Voti G{max_voti_giornata}")
+        else:
+            is_stale_matchday = True
+            stale_sources.append("Voti mancanti")
+
+        fotmob_json = os.path.join(DATA_DIR, "fotmob_serie_a_2026.json")
+        if os.path.exists(fotmob_json):
+            with open(fotmob_json, "r", encoding="utf-8") as ff:
+                fm_d = json.load(ff)
+            fotmob_max_mp = int(fm_d.get("max_matches_played") or 0)
+            if fotmob_max_mp <= 0 and fm_d.get("standings"):
+                fotmob_max_mp = max([int(r.get("Partite", 0) or 0) for r in fm_d["standings"]], default=0)
+            if fotmob_max_mp < expected_completed_matchday:
+                is_stale_matchday = True
+                stale_sources.append(f"FotMob G{fotmob_max_mp}")
+        else:
+            is_stale_matchday = True
+            stale_sources.append("FotMob mancante")
     except Exception as e_check:
         print(f"[SyncManager] Matchday staleness check notice: {e_check}")
 
-    # Active interval: use 5-minute retry if previous sync failed/degraded or was stale
-    active_interval = RETRY_INTERVAL_SECONDS if status in ["error", "degraded", "partial", "stale_matchday"] else AUTO_SYNC_INTERVAL_SECONDS
-    is_due = (elapsed_seconds >= active_interval) or is_stale_matchday
+    # Active interval: use 5-minute retry if previous sync failed/degraded or any source lags behind calendar
+    active_interval = RETRY_INTERVAL_SECONDS if (is_stale_matchday or status in ["error", "degraded", "partial", "stale_matchday"]) else AUTO_SYNC_INTERVAL_SECONDS
+    is_due = (elapsed_seconds >= active_interval)
 
     due_reason = "time_elapsed" if is_due else "none"
     if is_stale_matchday:
-        due_reason = f"Dati fermi alla {max_presenze}ª giornata (attese {expected_completed_matchday}+ per Giornata {current_giornata})"
+        src_lbl = ", ".join(stale_sources) if stale_sources else f"G{max_presenze}"
+        due_reason = f"Dati non allineati ({src_lbl} vs attesa G{expected_completed_matchday} per Giornata {current_giornata})"
         status = "stale_matchday"
     elif status in ["error", "degraded"]:
         due_reason = "retry_after_error"
@@ -218,6 +252,18 @@ def run_full_sync_pipeline(force_live_scrape: bool = True, source: str = "auto",
         # Step 2: Database master stats, FotMob (Opta), Sufficiency, Recent Form
         print(f"[SyncManager] Step 2/3: Building master database with live stats and FotMob (Opta)...")
         df_master, _, live_ok, live_err = sync_and_build_database(force_live_scrape=force_live_scrape, return_status=True)
+
+        # Invalidate in-memory standings/ratings/team-xG caches so UI never displays stale matchday data
+        try:
+            from engine.fanta_calendar import clear_calendar_caches
+            clear_calendar_caches()
+        except Exception:
+            pass
+        try:
+            from engine.understat_loader import clear_teams_metrics_cache
+            clear_teams_metrics_cache()
+        except Exception:
+            pass
 
         # Step 3: Synchronize all league rosters and user squads with master data
         print("[SyncManager] Step 3/3: Synchronizing all league rosters and squads with master data...")

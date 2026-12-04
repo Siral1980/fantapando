@@ -447,7 +447,7 @@ def get_roster_dataframe(df_master, player_names=None, league_id=None):
                 elif not desc_val and p_prob is not None and p_prob.get('Status_Badge'):
                     desc_val = p_prob.get('Status_Badge')
 
-            parsed_inj = parse_injury_details(desc_val, st_val, current_giornata=10)
+            parsed_inj = parse_injury_details(desc_val, st_val, current_giornata=None)
             motivi_indisp.append(parsed_inj['Motivo'])
             rientri_previsti.append(parsed_inj['Rientro_Previsto'])
             badge_rientri.append(parsed_inj['Badge_Rientro'])
